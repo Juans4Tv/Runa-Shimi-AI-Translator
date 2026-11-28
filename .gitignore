@@ -33,8 +33,9 @@ frontend/.env
 
 # Docs de trabajo del plan (los .md del plan se versionan)
 
-# Generados / reproducibles (NO versionar)
-data/processed/rag/index.pkl
-data/eval/exp6/adapter/
+# Cachés locales (no forman parte del proyecto)
 .pytest_cache/
 .eval_tmp/
+
+# El adaptador del experimento 6 sí se conserva (evidencia, via Git LFS)
+!data/eval/exp6/adapter/*.safetensors
