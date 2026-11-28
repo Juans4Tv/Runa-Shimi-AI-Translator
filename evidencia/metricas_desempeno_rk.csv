@@ -1,0 +1,81 @@
+id,direccion,fuente,referencia,capa_resolucion,metodo,acierto,latencia_ms,latencia_http_ms,evidence_top1_score,evidence_top1_relevante,p_at_1,p_at_3,p_at_5,r_at_1,r_at_3,r_at_5
+CAQ-001-KE,kch_es,"rinri-illak, uparinri",sordo,sin_match_o_bajo_umbral,inferencia,0,579.3,640.02,0.8752,1,1.0,0.3333,0.2,1,1,1
+CAQ-001-EK,es_kch,sordo,"rinri-illak, uparinri",regla_determinista,dict_personalizado,0,0.1,66.33,0.3609,1,1.0,0.3333,0.2,1,1,1
+CAQ-002-KE,kch_es,boca arriba: wichay shimi,boca,regla_determinista,dict_personalizado,0,245.8,291.69,0.7427,1,1.0,0.3333,0.2,1,1,1
+CAQ-002-EK,es_kch,boca,boca arriba: wichay shimi,regla_determinista,dict_personalizado,0,0.1,43.59,0.5426,1,1.0,0.3333,0.2,1,1,1
+CAQ-003-KE,kch_es,ñakarina,lamentarse,regla_determinista,canonico,0,0.1,46.36,0.5935,1,1.0,0.3333,0.2,1,1,1
+CAQ-003-EK,es_kch,lamentarse,ñakarina,regla_determinista,lexico,0,0.2,78.95,0.6697,1,1.0,0.3333,0.2,1,1,1
+CAQ-004-KE,kch_es,"asha, ansa, aslla, pishi",poco,regla_determinista,dict_personalizado,0,698.8,743.28,0.8629,1,1.0,0.3333,0.2,1,1,1
+CAQ-004-EK,es_kch,poco,"asha, ansa, aslla, pishi",regla_determinista,dict_personalizado,0,0.1,45.09,0.7783,0,0.0,0.0,0.2,0,0,1
+CAQ-005-KE,kch_es,willak,verbo,regla_determinista,canonico,0,0.1,43.64,0.388,1,1.0,0.3333,0.2,1,1,1
+CAQ-005-EK,es_kch,verbo,willak,regla_determinista,dict_personalizado,0,0.1,44.92,0.436,1,1.0,0.3333,0.2,1,1,1
+CAQ-006-KE,kch_es,chiknina,despreciar,regla_determinista,dict_personalizado,0,0.1,44.21,0.6626,0,0.0,0.3333,0.2,0,1,1
+CAQ-006-EK,es_kch,despreciar,chiknina,regla_determinista,canonico,1,0.1,43.92,0.6904,1,1.0,0.3333,0.2,1,1,1
+CAQ-007-KE,kch_es,"hacer leñar: yantay. lerdo, -da, adj. sampa",leña,regla_determinista,canonico,0,1307.8,2100.66,0.7285,1,1.0,0.3333,0.2,1,1,1
+CAQ-007-EK,es_kch,leña,"hacer leñar: yantay. lerdo, -da, adj. sampa",regla_determinista,dict_personalizado,0,0.1,43.19,0.3385,0,0.0,0.3333,0.2,0,1,1
+CAQ-008-KE,kch_es,kanchis chunka,setenta,regla_determinista,caquiona_frase,0,0.0,44.29,0.6423,1,1.0,0.3333,0.2,1,1,1
+CAQ-008-EK,es_kch,setenta,kanchis chunka,regla_determinista,caquiona_regla,1,0.1,45.35,0.6607,1,1.0,0.3333,0.2,1,1,1
+CAQ-009-KE,kch_es,muruchu,morocho,regla_determinista,dict_personalizado,0,0.1,44.26,0.5942,1,1.0,0.3333,0.2,1,1,1
+CAQ-009-EK,es_kch,morocho,muruchu,regla_determinista,dict_personalizado,0,0.1,43.91,0.6451,1,1.0,0.3333,0.2,1,1,1
+CAQ-010-KE,kch_es,intillama,perico ligero,regla_determinista,canonico,0,0.1,43.18,0.5233,1,1.0,0.3333,0.2,1,1,1
+CAQ-010-EK,es_kch,perico ligero,intillama,regla_determinista,expresion,1,0.1,43.81,0.7572,1,1.0,0.3333,0.2,1,1,1
+CAQ-011-KE,kch_es,(<*chakiqiru),escritorio,sin_match_o_bajo_umbral,inferencia,0,244.3,289.26,0.7726,1,1.0,0.3333,0.2,1,1,1
+CAQ-011-EK,es_kch,escritorio,(<*chakiqiru),regla_determinista,caquiona,0,0.0,44.9,0.5351,1,1.0,0.3333,0.2,1,1,1
+CAQ-012-KE,kch_es,tiempo presente: kunan pacha,presente,regla_determinista,dict_personalizado,0,247.0,293.27,0.9267,1,1.0,0.3333,0.2,1,1,1
+CAQ-012-EK,es_kch,presente,tiempo presente: kunan pacha,regla_determinista,dict_personalizado,0,0.1,66.68,0.6229,1,1.0,0.3333,0.2,1,1,1
+CAQ-013-KE,kch_es,"nuyuna, yakuyana",desleirse,sin_match_o_bajo_umbral,inferencia,0,455.5,500.68,0.6286,1,1.0,0.3333,0.2,1,1,1
+CAQ-013-EK,es_kch,desleirse,"nuyuna, yakuyana",regla_determinista,lexico,0,0.2,44.75,0.7001,1,1.0,0.3333,0.2,1,1,1
+CAQ-014-KE,kch_es,tanta,pan,regla_determinista,caquiona,1,0.0,44.11,0.5873,1,1.0,0.3333,0.2,1,1,1
+CAQ-014-EK,es_kch,pan,tanta,regla_determinista,caquiona,1,0.0,65.6,0.3252,0,0.0,0.3333,0.2,0,1,1
+CAQ-015-KE,kch_es,"apu, kamachik",autoridad,regla_determinista,dict_personalizado,0,244.5,288.69,0.5961,1,1.0,0.3333,0.2,1,1,1
+CAQ-015-EK,es_kch,autoridad,"apu, kamachik",regla_determinista,dict_personalizado,0,0.1,44.49,0.6662,1,1.0,0.3333,0.2,1,1,1
+CAQ-016-KE,kch_es,challi,pícaro,regla_determinista,morfologia,0,0.2,45.6,0.4133,0,0.0,0.3333,0.2,0,1,1
+CAQ-016-EK,es_kch,pícaro,challi,regla_determinista,lexico,1,0.2,44.64,0.7749,1,1.0,0.3333,0.2,1,1,1
+CAQ-017-KE,kch_es,<*tuylla. En lugar o espacio: ishkayniki,"segundo, tiempo",sin_match_o_bajo_umbral,inferencia,0,1075.1,1119.98,0.8141,1,1.0,0.3333,0.2,1,1,1
+CAQ-017-EK,es_kch,"segundo, tiempo",<*tuylla. En lugar o espacio: ishkayniki,regla_determinista,expresion,0,0.1,69.34,0.5147,1,1.0,0.3333,0.2,1,1,1
+CAQ-018-KE,kch_es,"hatuku mama, hatunmama",abuela,regla_determinista,dict_personalizado,0,366.0,410.8,0.8049,1,1.0,0.3333,0.2,1,1,1
+CAQ-018-EK,es_kch,abuela,"hatuku mama, hatunmama",regla_determinista,caquiona,0,0.0,45.15,0.4736,1,1.0,0.3333,0.2,1,1,1
+CAQ-019-KE,kch_es,rikurina,asomarse,regla_determinista,canonico,1,0.1,67.78,0.5078,0,0.0,0.3333,0.2,0,1,1
+CAQ-019-EK,es_kch,asomarse,rikurina,regla_determinista,dict_personalizado,0,0.1,68.98,0.7495,1,1.0,0.3333,0.2,1,1,1
+CAQ-020-KE,kch_es,"dios de los incas: wirakucha, pachakamak",dios,regla_determinista,canonico,0,860.0,904.13,0.7213,1,1.0,0.3333,0.2,1,1,1
+CAQ-020-EK,es_kch,dios,"dios de los incas: wirakucha, pachakamak",regla_determinista,dict_personalizado,0,0.1,43.67,0.528,1,1.0,0.3333,0.2,1,1,1
+CAQ-021-KE,kch_es,"yuyana. sur, (punto cardinal), s. hanansuyu",suponer,sin_match_o_bajo_umbral,inferencia,0,1427.3,1473.39,0.7188,1,1.0,0.3333,0.2,1,1,1
+CAQ-021-EK,es_kch,suponer,"yuyana. sur, (punto cardinal), s. hanansuyu",regla_determinista,dict_personalizado,0,0.1,44.76,0.2886,1,1.0,0.3333,0.2,1,1,1
+CAQ-022-KE,kch_es,wakayana,desigualarse,regla_determinista,canonico,1,0.1,45.39,0.4564,1,1.0,0.3333,0.2,1,1,1
+CAQ-022-EK,es_kch,desigualarse,wakayana,regla_determinista,canonico,1,0.1,45.33,0.7906,1,1.0,0.3333,0.2,1,1,1
+CAQ-023-KE,kch_es,piruru,tortero para hilar,regla_determinista,dict_personalizado,0,0.1,44.26,0.5381,0,0.0,0.3333,0.2,0,1,1
+CAQ-023-EK,es_kch,tortero para hilar,piruru,regla_determinista,expresion,1,0.1,44.32,0.7825,1,1.0,0.3333,0.2,1,1,1
+CAQ-024-KE,kch_es,tiyarina,silla,regla_determinista,dict_personalizado,0,0.1,66.94,0.6842,1,1.0,0.3333,0.2,1,1,1
+CAQ-024-EK,es_kch,silla,tiyarina,regla_determinista,caquiona,0,0.0,68.13,0.5127,1,1.0,0.3333,0.2,1,1,1
+CAQ-025-KE,kch_es,"el que sirve las comidas en las fiestas: rakik, awalahanu",servidor,sin_match_o_bajo_umbral,inferencia,0,2139.4,2207.38,0.8663,1,1.0,0.3333,0.2,1,1,1
+CAQ-025-EK,es_kch,servidor,"el que sirve las comidas en las fiestas: rakik, awalahanu",regla_determinista,lexico,0,0.2,44.19,0.413,0,0.0,0.3333,0.2,0,1,1
+CAQ-026-KE,kch_es,de barro: puru,objeto,regla_determinista,dict_personalizado,0,366.2,410.67,0.5757,0,0.0,0.3333,0.2,0,1,1
+CAQ-026-EK,es_kch,objeto,de barro: puru,regla_determinista,dict_personalizado,0,0.1,45.05,0.5861,0,0.0,0.3333,0.2,0,1,1
+CAQ-027-KE,kch_es,"kuchuna, waktana",talar,regla_determinista,canonico,0,245.8,313.12,0.7775,1,1.0,0.3333,0.2,1,1,1
+CAQ-027-EK,es_kch,talar,"kuchuna, waktana",regla_determinista,lexico,0,0.2,44.32,0.4399,1,1.0,0.3333,0.2,1,1,1
+CAQ-028-KE,kch_es,wikaw,cintura,sin_match_o_bajo_umbral,inferencia,0,315.9,360.44,0.6419,1,1.0,0.3333,0.2,1,1,1
+CAQ-028-EK,es_kch,cintura,wikaw,regla_determinista,dict_personalizado,0,0.1,69.23,0.6183,1,1.0,0.3333,0.2,1,1,1
+CAQ-029-KE,kch_es,luwana,declamar,sin_match_o_bajo_umbral,inferencia,0,244.3,313.63,0.5749,1,1.0,0.3333,0.2,1,1,1
+CAQ-029-EK,es_kch,declamar,luwana,regla_determinista,dict_personalizado,0,0.1,43.75,0.6848,1,1.0,0.3333,0.2,1,1,1
+CAQ-030-KE,kch_es,"punchalla, hakan, palanikuk",brillante,regla_determinista,canonico,0,496.0,565.0,0.8191,1,1.0,0.3333,0.2,1,1,1
+CAQ-030-EK,es_kch,brillante,"punchalla, hakan, palanikuk",regla_determinista,dict_personalizado,0,0.1,45.11,0.4903,1,1.0,0.3333,0.2,1,1,1
+CAQ-031-KE,kch_es,puncha,día,regla_determinista,dict_personalizado,1,0.1,70.13,0.54,0,0.0,0.0,0.0,0,0,0
+CAQ-031-EK,es_kch,día,puncha,regla_determinista,dict_personalizado,1,0.1,45.68,0.4871,1,1.0,0.3333,0.2,1,1,1
+CAQ-032-KE,kch_es,yuyu,verduras,regla_determinista,dict_personalizado,0,0.1,44.48,0.408,0,0.0,0.0,0.0,0,0,0
+CAQ-032-EK,es_kch,verduras,yuyu,regla_determinista,canonico,1,0.1,44.14,0.684,1,1.0,0.3333,0.2,1,1,1
+CAQ-033-KE,kch_es,"muru, muru muru","bicolor, de pintas negras con blancas",regla_determinista,dict_personalizado,0,243.2,310.48,0.3806,1,1.0,0.3333,0.2,1,1,1
+CAQ-033-EK,es_kch,"bicolor, de pintas negras con blancas","muru, muru muru",regla_determinista,expresion,0,0.1,66.86,0.7089,1,1.0,0.3333,0.2,1,1,1
+CAQ-034-KE,kch_es,iskun waranka,nueve mil,regla_determinista,caquiona_regla,0,0.1,66.73,0.6359,1,1.0,0.3333,0.2,1,1,1
+CAQ-034-EK,es_kch,nueve mil,iskun waranka,regla_determinista,caquiona_regla,1,0.1,44.13,0.632,1,1.0,0.3333,0.2,1,1,1
+CAQ-035-KE,kch_es,kallpana,trotar,regla_determinista,caquiona,0,0.0,44.68,0.5842,1,1.0,0.3333,0.2,1,1,1
+CAQ-035-EK,es_kch,trotar,kallpana,regla_determinista,lexico,1,0.2,67.19,0.6699,1,1.0,0.3333,0.2,1,1,1
+CAQ-036-KE,kch_es,purina,cazar,regla_determinista,caquiona,0,0.0,44.78,0.5465,0,0.0,0.0,0.0,0,0,0
+CAQ-036-EK,es_kch,cazar,purina,regla_determinista,dict_personalizado,0,0.1,44.29,0.3516,1,1.0,0.3333,0.2,1,1,1
+CAQ-037-KE,kch_es,tarinakurina,encontrarse (con alguien),sin_match_o_bajo_umbral,inferencia,0,244.4,288.76,0.4059,1,1.0,0.3333,0.2,1,1,1
+CAQ-037-EK,es_kch,encontrarse (con alguien),tarinakurina,regla_determinista,expresion,1,0.1,67.81,0.8107,1,1.0,0.3333,0.2,1,1,1
+CAQ-038-KE,kch_es,kurumama,mosca,regla_determinista,canonico,0,0.1,44.16,0.4516,1,1.0,0.3333,0.2,1,1,1
+CAQ-038-EK,es_kch,mosca,kurumama,regla_determinista,caquiona,0,0.0,68.58,0.3723,1,1.0,0.3333,0.2,1,1,1
+CAQ-039-KE,kch_es,"palu, sacharuna, tsalakulun, tsilinkitsi, tulipa, waksa, yaku palu",lagartija,regla_determinista,dict_personalizado,0,1065.1,1112.48,0.9031,1,1.0,0.3333,0.2,1,1,1
+CAQ-039-EK,es_kch,lagartija,"palu, sacharuna, tsalakulun, tsilinkitsi, tulipa, waksa, yaku palu",regla_determinista,dict_personalizado,0,0.1,45.05,0.3814,0,0.0,0.3333,0.2,0,1,1
+CAQ-040-KE,kch_es,kallarishka,empezado,regla_determinista,caquiona_regla,1,0.5,45.27,0.5513,1,1.0,0.3333,0.2,1,1,1
+CAQ-040-EK,es_kch,empezado,kallarishka,regla_determinista,lexico,0,0.2,44.41,0.7248,1,1.0,0.3333,0.2,1,1,1

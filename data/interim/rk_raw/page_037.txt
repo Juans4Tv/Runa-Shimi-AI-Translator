@@ -1,0 +1,91 @@
+39
+con.
+conector (chaymanta, shinaka, shina kaspaka)
+CV.
+consonante y vocal
+CVC.
+Consonante- vocal-consonante
+dem.
+demostrativo
+det.
+determinante (wakin, ñukapa, pi)
+excl.
+exclamación (añañaw, alalay, imanash)
+gen.
+Genitivo (-pa: ñuqapa, paypa)
+indef.
+Indefinido
+Interj.
+Interjección
+int.
+Interrogativo, interrogación
+N.
+núcleo
+num.
+numeral, número (shuk, ishkay, pichka)
+onom.
+onomatopeya (kulun, tulun, tuntún)
+ord.
+ordinal (ñawpaniki, shukniki, ishkayniki)
+preg.
+pregunta
+pron.
+pronombre (ñuka, kan, pay, kay, chay)
+s. 
+sustantivo, nombre (urku, wayku, inti, killa)
+S. 
+sujeto
+SCV.
+sujeto, complemento y verbo
+sin.
+Sinónimo (kucha, walun)
+v.
+verbo (kawsay, puriy, wañuy)
+var.
+variante, alternancia (chimpalu, tsimpalu, simpalu)
+V.
+vocal (a, i, u)
+VC.
+Vocal-consonante
+3. Siglas
+ALKI
+Academia de la Lengua Kichwa (ver KAMAK)
+ANAZPPA
+Asociación Nacional Zápara de la Provincia de Pastaza
+CEE
+Conferencia Episcopal Ecuatoriana
+CIEI
+Centro de Investigaciones Educativas Indígenas
+CNV-Q
+Campamento Nueva Vida - Quito
+CONAIE
+Confederación de Nacionalidades Indígenas del Ecuador
+CONPLADEIN 
+Consejo de Planificación y Desarrollo de los Pueblos Indígenas
+DINEIB
+Dirección Nacional de Educación Intercultural Bilingüe
+DINSE
+Dirección Nacional de Servicios Educativos
+DIPEIB
+Dirección Provincial de Educación Intercultural Bilingüe
+EBI
+Educación Bilingüe Intercultural
+EIB
+Educación Intercultural Bilingüe 
+ECUARUNARI
+Ecuador runakunapak rikcharimuy
+EIBAMAZ
+Educación Intercultural Bilingüe para la Amazonía
+FEINE
+Federación de Evangélicos Indígenas del Ecuador.
+FENOCIN-E
+Federación Nacional de Organizaciones Campesinas, Indígenas y Ne-
+gras del Ecuador.
+GTZ
+Agencia Técnica de Cooperación Alemana
+IEQ
+Instituto de Estudios Qichwas
+ILL/PUCE
+Instituto de Lenguas y Lingüística-PUCE
+ILV
+Instituto Lingüístico de Verano

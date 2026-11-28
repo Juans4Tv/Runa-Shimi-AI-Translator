@@ -1,0 +1,59 @@
+============================================================
+EJEMPLOS PARA REVISIÓN HUMANA (Experiment 1) - kichwa_ecuador
+============================================================
+
+[PARTE A] formas flexionadas -> glosa de raíz (híbrido):
+  achikka                      -> luz, claridad, claro                          | ref: luz, claridad, claro
+  achikllachu                  -> lúcido, claro, nítido                         | ref: lúcido, claro, nítido
+  achikmamaka                  -> madrina                                       | ref: madrina
+  achikwanmi                   -> luz, claridad, claro (-wan=con (instrumental) | ref: luz, claridad, claro
+  achikyayaman                 -> padrino (-man=hacia (alativo))                | ref: padrino
+  achikyayami                  -> padrino                                       | ref: padrino
+  achirataka                   -> achera                                        | ref: achera
+  achkamanta                   -> bastante, harto, mucho                        | ref: bastante, harto, mucho
+  achkami                      -> bastante, harto, mucho                        | ref: bastante, harto, mucho
+  achkapura                    -> bastante, harto, mucho                        | ref: bastante, harto, mucho
+  achkata                      -> bastante, harto, mucho                        | ref: bastante, harto, mucho
+  achkatami                    -> bastante, harto, mucho                        | ref: bastante, harto, mucho
+  achkayay                     -> bastante, harto, mucho (-yay=transformativo ( | ref: bastante, harto, mucho
+  achupallashina               -> s. achupalla                                  | ref: s. achupalla
+  akapanami                    -> Júpiter. Intipa ayllupi tiyak rumpu           | ref: Júpiter. Intipa ayllupi tiyak rumpu
+  akchapi                      -> pelo, cabello (-pi=en (locativo))             | ref: pelo, cabello
+  akchashina                   -> pelo, cabello                                 | ref: pelo, cabello
+  akchata                      -> pelo, cabello                                 | ref: pelo, cabello
+  akchataka                    -> pelo, cabello                                 | ref: pelo, cabello
+  akmay                        -> Que no se cocina                              | ref: Que no se cocina
+  aksutami                     -> tipo de falda                                 | ref: tipo de falda
+  akwasmi                      -> sarna. Karapi llukshik unkuy                  | ref: sarna. Karapi llukshik unkuy
+  alamaka                      -> Trato entre amigos y compañeros               | ref: Trato entre amigos y compañeros
+  alapanakurka                 -> snc. liar, rematar                            | ref: snc. liar, rematar
+  alata                        -> hongo. Sisashina, wanukunapi, ismu kaspiku na | ref: hongo. Sisashina, wanukunapi, ismu kaspiku na
+
+[PARTE B] oraciones alineadas kch->es (híbrido):
+  ¿Ñachu shamunki?                         -> ¿ñachu shamunki?                              | ref: ¿ya vienes)
+  ¿Ñachu rikunki?                          -> ¿ñachu rikunki?                               | ref: ¿ya te vas?
+  ¿Ñachu purikunki?                        -> ¿ñachu purikunki?                             | ref: ¿ya estás caminando?
+  ¿Ñachu muyumunki?                        -> ¿ñachu muyumunki?                             | ref: ¿ya vienes de cuidar (chakra)?
+  ¿Ñachu tikramunki?                       -> ¿ñachu tikramunki?                            | ref: ¿ya estás de regreso?
+  ¿Ñachu rurakunki?                        -> ¿ñachu rurakunki?                             | ref: ¿ya estás trabajando?
+  ¿Ñachu llamkakunki?                      -> ¿ñachu llamkakunki?                           | ref: ¿ya estás trabajando?
+  Wasiyuk, ¿kaypichu kanki?                -> wasiyuk, ¿kaypichu kanki?                     | ref: ¿estás aquí dueño de casa?
+  Yapata rukuyakunki                       -> demasiado, mucho, muy (-ta=acusativo/CD) ruku | ref: Estás envejeciendo demasiado
+  Haku wichayman                           -> Vámos wichayman                               | ref: vámos hacia arriba
+  Haku urayman                             -> Vámos abajo (-man=hacia (alativo))            | ref: vámos hacia abajo
+  Haku kinrayman                           -> Vámos horizontalmente (-man=hacia (alativo))  | ref: vámos adelante (espacio plano)
+  Haku ñukawan                             -> Vámos yo (-wan=con (instrumental))            | ref: vámos conmigo
+  Imanalla                                 -> hola                                          | ref: hola, ¿que tal?, ¿cómo estás?
+  Kayka                                    -> toma, he aquí                                 | ref: ¡ten, toma, he aquí!
+
+[PARTE C] held-out headwords es->kch (híbrido):
+  mancha                         -> del rostro o paño: mirka                 | ref: tiílla, mapa
+  mancha                         -> del rostro o paño: mirka                 | ref: mapa, tiklla
+  mancha                         -> del rostro o paño: mirka                 | ref: del rostro o paño: mirka
+  emperrado                      -> llumi, llumiyashka                       | ref: llumi, llumiyashka
+  puente                         -> chaka                                    | ref: chaka
+  barba                          -> sunka                                    | ref: sunka
+  cosecha                        -> pallay                                   | ref: pallay
+  reglamento                     -> kamachiy                                 | ref: kamachiy
+  abandonar                      -> sakina, hichuna, shitana                 | ref: sakina, hichuna, shitana
+  corte del cabello              -> rutuchikuy, rutuy. cortesía, dirijida a  | ref: rutuchikuy, rutuy. cortesía, dirijida a 

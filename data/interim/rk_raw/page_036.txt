@@ -1,0 +1,67 @@
+38
+38
+Abreviaturas
+1. Topónimos
+amz.
+Amazonía
+az.
+Azuay
+bo.
+Bolívar
+Bol.
+Bolivia
+ca.
+Cañar
+chi.
+Chimborazo
+co.
+Cotopaxi
+gua.
+Guayas
+im.
+Imbabura
+lo.
+Loja
+na.
+Napo
+or. 
+El Oro
+ore.
+Orellana
+pa.
+Pastaza
+Pe.
+Perú
+pi.
+Pichincha
+S.
+Sierra
+sc.
+Sierra centro (Cotopaxi, Tungurahua, Chimborazo, Bolívar)
+sn.
+Sierra norte (Pichincha, Imbabura)
+ss. 
+Sierra sur (Cañar, Azuay, Loja)
+suc.
+Sucumbíos
+tu.
+Tungurahua
+za.
+Zamora
+2. Gramaticales
+adj.
+adjetivo (puka, alli, sumak)
+adv.
+adverbio (kunan, karu, allimanta)
+C. 
+complemento
+C.
+consonante
+cant.
+cantidad
+CC. 
+complemento circunstancial
+CD. 
+complemento directo
+CI.
+complemento Indirecto

@@ -1,0 +1,23 @@
+{
+  "es_kch": {
+    "train": 2609,
+    "val": 332,
+    "test": 320,
+    "total": 3261,
+    "overlap_src_test_vs_rest": 0
+  },
+  "kch_es": {
+    "train": 2488,
+    "val": 326,
+    "test": 307,
+    "total": 3121,
+    "overlap_src_test_vs_rest": 0
+  },
+  "gloss_kch_es": {
+    "train": 1567,
+    "val": 197,
+    "test": 201,
+    "total": 1965,
+    "overlap_src_test_vs_rest": 0
+  }
+}

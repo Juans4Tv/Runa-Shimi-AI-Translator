@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-08-21",
+  "notes": "Inventario de fuentes. Ninguna fuente se convierte en dato de entrenamiento sin aprobación. El objetivo es la variedad Yanakona de Caquiona; Inga y kichwa ecuatoriano son solo referencia/comparación.",
+  "sources": [
+    {
+      "id": "S01",
+      "que_es": "RK Diccionario Kichwa-Castellano (bidireccional)",
+      "procedencia": "Ecuador",
+      "variante": "kichwa_ecuador",
+      "autor_institucion": "ALKI / DINEIB / SEPDI",
+      "anio": 2007,
+      "disponibilidad": "Local (PDF en el proyecto)",
+      "utilidad_potencial": "Diccionario estructurado con fonética, POS, definiciones, ejemplos y sinónimos; variantes provinciales",
+      "licencia": "Copyright; uso interno",
+      "uso": "referencia_transferencia"
+    },
+    {
+      "id": "S02",
+      "que_es": "Diccionario Castellano-Kichwa (ALKI)",
+      "procedencia": "Ecuador",
+      "variante": "kichwa_ecuador",
+      "autor_institucion": "ALKI",
+      "anio": null,
+      "disponibilidad": "Local (PDF en el proyecto, requiere OCR)",
+      "utilidad_potencial": "Diccionario Castellano→Kichwa",
+      "licencia": "Copyright; uso interno",
+      "uso": "referencia_transferencia"
+    },
+    {
+      "id": "S03",
+      "que_es": "Gramática Kichwa",
+      "procedencia": "Ecuador",
+      "variante": "kichwa_ecuador",
+      "autor_institucion": "Raúl Yunga",
+      "anio": null,
+      "disponibilidad": "Local (PDF en el proyecto, requiere OCR)",
+      "utilidad_potencial": "Gramática/morfología del kichwa ecuatoriano",
+      "licencia": "Copyright; uso interno",
+      "uso": "referencia"
+    },
+    {
+      "id": "S04",
+      "que_es": "Diccionario Inga (edición interina, nuevo alfabeto)",
+      "procedencia": "Colombia (Sibundoy/Putumayo)",
+      "variante": "inga",
+      "autor_institucion": "F. Tandioy Jansasoy, S. Levinsohn, D. Tandioy Chasoy; Comité de Educación Inga, Org. Musu Runakuna",
+      "anio": 1997,
+      "disponibilidad": "Internet Archive (ingadiccionario; PDF + texto OCR), Academia.edu, vdoc.pub",
+      "utilidad_potencial": "Diccionario Inga-Español; clave para ortografía comparada; pariente cercano (NO objetivo)",
+      "licencia": "Copyright 1997 ('Todos los derechos reservados'); solo análisis/investigación",
+      "uso": "referencia_comparativa"
+    },
+    {
+      "id": "S05",
+      "que_es": "Diccionario Inga del Valle de Sibundoy",
+      "procedencia": "Colombia",
+      "variante": "inga",
+      "autor_institucion": "D. Tandioy Chasoy, S. Levinsohn, A. Maffla Bilbao",
+      "anio": 1978,
+      "disponibilidad": "Stanford catalog, HathiTrust",
+      "utilidad_potencial": "Diccionario histórico Inga",
+      "licencia": "Copyright",
+      "uso": "referencia_comparativa"
+    },
+    {
+      "id": "S06",
+      "que_es": "Capítulo 'INGA' en Lenguas indígenas de Colombia: una visión descriptiva",
+      "procedencia": "Colombia",
+      "variante": "inga",
+      "autor_institucion": "S. Levinsohn, F. Tandioy; Instituto Caro y Cuervo",
+      "anio": 2000,
+      "disponibilidad": "Catálogo ICC (ISBN 958-611-083-4)",
+      "utilidad_potencial": "Descripción gramatical del Inga",
+      "licencia": "Copyright",
+      "uso": "referencia_comparativa"
+    },
+    {
+      "id": "S07",
+      "que_es": "The Historical-Comparative Classification of Colombian Inga (Quechua)",
+      "procedencia": "EE.UU.",
+      "variante": "inga",
+      "autor_institucion": "Roger Parks, Kansas Working Papers in Linguistics 15(2)",
+      "anio": 1990,
+      "disponibilidad": "kuscholarworks.ku.edu (PDF)",
+      "utilidad_potencial": "Clasificación y ortografía del Inga",
+      "licencia": "Académico",
+      "uso": "referencia"
+    },
+    {
+      "id": "S08",
+      "que_es": "Fichas enciclopédicas (Quichua inga / Inga Kichwa), Glottolog, ISO",
+      "procedencia": "Enciclopédica",
+      "variante": "inga",
+      "autor_institucion": "Wikipedia, Glottolog (inga1252), SIL (inb/inj)",
+      "anio": null,
+      "disponibilidad": "En línea",
+      "utilidad_potencial": "Clasificación, hablantes (~11.200), ISO",
+      "licencia": "CC BY-SA / libre",
+      "uso": "referencia"
+    },
+    {
+      "id": "S09",
+      "que_es": "Fuentes sobre Caquiona (CRIC, Centro de Memoria Histórica, tesis Cajiao 1979, comunicados del resguardo)",
+      "procedencia": "Colombia (Cauca)",
+      "variante": "yanacona",
+      "autor_institucion": "CRIC; Centro Nacional de Memoria Histórica; L. Cajiao (Univ. del Cauca); Cabildo de Caquiona",
+      "anio": "1979-2025",
+      "disponibilidad": "En línea",
+      "utilidad_potencial": "Identificación de la comunidad como Yanakona; NO es material lingüístico",
+      "licencia": "Varias (no para entrenamiento)",
+      "uso": "identificacion_fuentes"
+    }
+  ]
+}

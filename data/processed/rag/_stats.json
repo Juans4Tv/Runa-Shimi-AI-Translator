@@ -1,0 +1,11 @@
+{
+  "n_docs": 4881,
+  "n_features": 26380,
+  "kinds": {
+    "diccionario_k2c": 2030,
+    "diccionario_c2k": 2755,
+    "morfologia": 54,
+    "gramatica": 28,
+    "gramatica_rk": 14
+  }
+}

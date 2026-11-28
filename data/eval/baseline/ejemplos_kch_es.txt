@@ -1,0 +1,33 @@
+=== ACIERTOS ===
+  fuera: karkuna  ->  e char
+  <**allpapimuruk  ->  tubérculo
+  wirana  ->  impermeabilizar (objetos de barro)
+  de barro: puru  ->  objeto
+  kushma  ->  camiseta
+  upina, yukuna, yumana  ->  copular
+  <*yawarikuy, mapakuna  ->  menstruar
+  que se da en las fiestas: hucha  ->  regalo
+  rakina  ->  distribuir
+  chushik, pullukuku  ->  lechuza
+  boca arriba: wichay shimi  ->  boca
+  hatuku mama, hatunmama  ->  abuela
+  (<*surqan), surkan  ->  pulmón
+  nuyuna, yakuyana  ->  desleirse
+  tiempo presente: kunan pacha  ->  presente
+
+=== ERRORES ===
+  kushma  ->  pred=camiseta | ref=túnica, especie de
+  rakina  ->  pred=distribuir | ref=repartir (alimentos, objetos)
+  tiempo presente: kunan pacha  ->  pred=presente | ref=tiempo
+  wakana  ->  pred=emitir sonidos (los animales) | ref=llorar
+  chapak  ->  pred=agente | ref=policía
+  chapak  ->  pred=agente | ref=vigilante
+  rawmana  ->  pred=magullarse | ref=remellarse
+  mirana, muruna  ->  pred=reproducir | ref=reprodución
+  ñakcha  ->  pred=peine | ref=peinilla
+  chiknina  ->  pred=despreciar | ref=odiar
+  luwana  ->  pred=declamar | ref=discursar
+  sapi  ->  pred=origen | ref=principio
+  sapi  ->  pred=origen | ref=raíz
+  iñu  ->  pred=diminuta, cosa | ref=punto
+  challi  ->  pred=embustero | ref=pícaro

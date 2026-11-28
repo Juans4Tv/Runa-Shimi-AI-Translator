@@ -1,0 +1,24 @@
+=== kch_es ACIERTOS (LoRA) ===
+  Kuri Sisa mashika paypa kuyashkata lla | ref: Kuri Sisa acaricia a su amado | lora: Kuri Sisa | chrF 29.5
+  Tukuy mashikuna tantanakushun | ref: Reunámonos todos los compañeros | lora: Todos los barcos son tancos | chrF 27.3
+  May chika punchawmi? | ref: ¿qué hora es? | lora: ¿Puedes hacer el día? | chrF 12.2
+  May chika intim? | ref: ¿qué hora es? | lora: ¿Puedes hacer una cosa íntima? | chrF 12.0
+  papata mikunkichik | ref: comerán papas | lora: Papata mikunkichik | chrF 12.0
+=== kch_es ERRORES (LoRA) ===
+  Achachay | ref: ¡qué frío! | lora: Achachay | chrF 0.0
+  yanushpa | ref: cocinando | lora: el agua | chrF 2.0
+  mikushkani | ref: he comido | lora: el agua | chrF 2.2
+  wasiman riychik | ref: váyanse a la casa | lora: el hombre | chrF 2.6
+  Ñukaka pay killkachun munasha | ref: Yo desearé que él escriba | lora: ¡Puyos! | chrF 2.7
+=== es_kch ACIERTOS (LoRA) ===
+  Reunámonos todos los compañeros | ref: Tukuy mashikuna tantanakushun | lora: Llapankuna tantanakunchik | chrF 49.5
+  comeremos papas | ref: papata mikushunchik | lora: mikhunchik | chrF 37.7
+  he comido | ref: mikushkani | lora: Paymi kusikun | chrF 34.6
+  ¿estás vivo?, ¿existes? | ref: ¿Kawsankichu, tiyankichu? | lora: ¿maykapas kawsarqankichu? | chrF 34.5
+  ¿todavía vives? (después de largo tiem | ref: ¿chayrak kawsakunkichu? | lora: ¿Wawpaq tiempomantapas kawsarqankichu? | chrF 33.1
+=== es_kch ERRORES (LoRA) ===
+  ustedes bailan | ref: tushunkichik | lora:  | chrF 0.0
+  vámos adelante (espacio plano) | ref: Haku kinrayman | lora: q'uchun | chrF 2.8
+  comer es bueno | ref: Micui alli | lora: mikhunakuy | chrF 5.4
+  ceñirse con la faja | ref: Chumpillina | lora: ch'aki-ch'aki | chrF 5.8
+  cocinando | ref: yanushpa | lora: cocinando | chrF 6.4

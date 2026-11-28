@@ -1,0 +1,896 @@
+{
+  "provenance": "kichwa_ecuador (167 reales congeladas); nunca caquiona/yanacona/sintetico",
+  "metricas": {
+    "kch_es": {
+      "antes": {
+        "n": 167,
+        "bleu": 3.33,
+        "chrf2": 32.08,
+        "exact_match_pct": 0.0
+      },
+      "despues": {
+        "n": 167,
+        "bleu": 9.82,
+        "chrf2": 39.14,
+        "exact_match_pct": 1.2
+      }
+    },
+    "es_kch": {
+      "antes": {
+        "n": 167,
+        "bleu": 2.27,
+        "chrf2": 23.82,
+        "exact_match_pct": 0.0
+      },
+      "despues": {
+        "n": 167,
+        "bleu": 1.72,
+        "chrf2": 34.88,
+        "exact_match_pct": 0.0
+      }
+    }
+  },
+  "cobertura_real": {
+    "kch_es": {
+      "total_tokens": 317,
+      "sin_evidencia_pct": 23.7,
+      "morfologia_pct": 51.7,
+      "exacto_pct": 13.9,
+      "rag_pct": 2.2,
+      "expresion_pct": 4.1,
+      "construccion_pct": 4.4,
+      "confianza_media": 0.69
+    },
+    "es_kch": {
+      "total_tokens": 536,
+      "sin_evidencia_pct": 50.4,
+      "rag_pct": 24.6,
+      "exacto_pct": 25.0,
+      "confianza_media": 0.5
+    }
+  },
+  "fidelidad": {
+    "kch_es": {
+      "oraciones_totalmente_respaldadas_pct": 66.5,
+      "oraciones_parcialmente_respaldadas_pct": 13.1,
+      "oraciones_sin_evidencia_pct": 20.4,
+      "porcentaje_promedio_respaldado": 74.5,
+      "expresiones_documentadas_reconocidas": 13,
+      "expresiones_documentadas_pct": 7.8
+    },
+    "es_kch": {
+      "oraciones_totalmente_respaldadas_pct": 15.6,
+      "oraciones_parcialmente_respaldadas_pct": 62.8,
+      "oraciones_sin_evidencia_pct": 21.6,
+      "porcentaje_promedio_respaldado": 47.7,
+      "expresiones_documentadas_reconocidas": 0,
+      "expresiones_documentadas_pct": 0.0
+    }
+  },
+  "errores_corregidos_n": 121,
+  "errores_regresados_n": 14,
+  "errores_sin_solucion_n": 281,
+  "errores_corregidos": [
+    [
+      "kch_es",
+      10,
+      40.5,
+      91.8
+    ],
+    [
+      "kch_es",
+      12,
+      21.1,
+      49.0
+    ],
+    [
+      "kch_es",
+      22,
+      23.8,
+      61.8
+    ],
+    [
+      "kch_es",
+      23,
+      19.5,
+      64.1
+    ],
+    [
+      "kch_es",
+      28,
+      22.3,
+      32.0
+    ],
+    [
+      "kch_es",
+      36,
+      12.7,
+      18.4
+    ],
+    [
+      "kch_es",
+      38,
+      26.1,
+      96.8
+    ],
+    [
+      "kch_es",
+      41,
+      16.8,
+      36.0
+    ],
+    [
+      "kch_es",
+      53,
+      10.5,
+      100.0
+    ],
+    [
+      "kch_es",
+      54,
+      16.2,
+      59.0
+    ],
+    [
+      "kch_es",
+      55,
+      11.6,
+      23.3
+    ],
+    [
+      "kch_es",
+      56,
+      13.6,
+      19.8
+    ],
+    [
+      "kch_es",
+      61,
+      22.2,
+      48.2
+    ],
+    [
+      "kch_es",
+      62,
+      8.0,
+      92.4
+    ],
+    [
+      "kch_es",
+      63,
+      8.0,
+      59.4
+    ],
+    [
+      "kch_es",
+      64,
+      13.1,
+      23.6
+    ],
+    [
+      "kch_es",
+      65,
+      17.8,
+      35.0
+    ],
+    [
+      "kch_es",
+      73,
+      17.6,
+      37.5
+    ],
+    [
+      "kch_es",
+      82,
+      9.9,
+      34.3
+    ],
+    [
+      "kch_es",
+      83,
+      13.8,
+      21.3
+    ]
+  ],
+  "errores_regresados": [
+    [
+      "kch_es",
+      8,
+      26.9,
+      6.1
+    ],
+    [
+      "kch_es",
+      21,
+      20.4,
+      13.7
+    ],
+    [
+      "kch_es",
+      26,
+      21.3,
+      11.5
+    ],
+    [
+      "kch_es",
+      39,
+      12.2,
+      6.3
+    ],
+    [
+      "kch_es",
+      40,
+      15.8,
+      7.9
+    ],
+    [
+      "kch_es",
+      44,
+      13.9,
+      6.9
+    ],
+    [
+      "kch_es",
+      45,
+      15.0,
+      8.8
+    ],
+    [
+      "kch_es",
+      46,
+      15.8,
+      9.6
+    ],
+    [
+      "kch_es",
+      72,
+      17.2,
+      10.4
+    ],
+    [
+      "kch_es",
+      88,
+      13.2,
+      7.7
+    ],
+    [
+      "kch_es",
+      94,
+      37.3,
+      5.6
+    ],
+    [
+      "kch_es",
+      120,
+      37.9,
+      31.2
+    ],
+    [
+      "kch_es",
+      129,
+      21.2,
+      11.8
+    ],
+    [
+      "kch_es",
+      134,
+      19.6,
+      10.4
+    ]
+  ],
+  "errores_sin_solucion": [
+    [
+      "kch_es",
+      0,
+      7.6
+    ],
+    [
+      "kch_es",
+      1,
+      5.0
+    ],
+    [
+      "kch_es",
+      2,
+      5.7
+    ],
+    [
+      "kch_es",
+      3,
+      7.7
+    ],
+    [
+      "kch_es",
+      4,
+      4.7
+    ],
+    [
+      "kch_es",
+      5,
+      6.4
+    ],
+    [
+      "kch_es",
+      6,
+      5.3
+    ],
+    [
+      "kch_es",
+      7,
+      7.6
+    ],
+    [
+      "kch_es",
+      8,
+      6.1
+    ],
+    [
+      "kch_es",
+      9,
+      15.5
+    ],
+    [
+      "kch_es",
+      11,
+      18.6
+    ],
+    [
+      "kch_es",
+      13,
+      8.5
+    ],
+    [
+      "kch_es",
+      15,
+      5.4
+    ],
+    [
+      "kch_es",
+      16,
+      5.5
+    ],
+    [
+      "kch_es",
+      17,
+      8.4
+    ],
+    [
+      "kch_es",
+      18,
+      4.7
+    ],
+    [
+      "kch_es",
+      19,
+      4.6
+    ],
+    [
+      "kch_es",
+      20,
+      6.1
+    ],
+    [
+      "kch_es",
+      21,
+      13.7
+    ],
+    [
+      "kch_es",
+      24,
+      19.1
+    ],
+    [
+      "kch_es",
+      25,
+      17.9
+    ],
+    [
+      "kch_es",
+      26,
+      11.5
+    ],
+    [
+      "kch_es",
+      27,
+      25.6
+    ],
+    [
+      "kch_es",
+      29,
+      3.7
+    ],
+    [
+      "kch_es",
+      30,
+      11.2
+    ],
+    [
+      "kch_es",
+      31,
+      8.0
+    ],
+    [
+      "kch_es",
+      33,
+      20.3
+    ],
+    [
+      "kch_es",
+      34,
+      21.4
+    ],
+    [
+      "kch_es",
+      35,
+      29.7
+    ],
+    [
+      "kch_es",
+      36,
+      18.4
+    ]
+  ],
+  "mejores_mejoras": [
+    {
+      "direction": "kch_es",
+      "idx": 53,
+      "src": "Miku-sha nini",
+      "referencia": "quiero comer",
+      "antes": null,
+      "chrF_antes": 10.5,
+      "chrF_despues": 100.0,
+      "traduccion": "quiero comer",
+      "antes_traduccion": "miku-sha decir (-ni=1ª persona presente)"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 62,
+      "src": "tushuy",
+      "referencia": "baila",
+      "antes": null,
+      "chrF_antes": 8.0,
+      "chrF_despues": 92.4,
+      "traduccion": "bailar",
+      "antes_traduccion": "danza"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 38,
+      "src": "Ñami pakarin",
+      "referencia": "ya amanece",
+      "antes": null,
+      "chrF_antes": 26.1,
+      "chrF_despues": 96.8,
+      "traduccion": "ya amanecer",
+      "antes_traduccion": "ya, al instante (-mi=evidencia constatativa) amanecer (-n=3ª persona presente)"
+    },
+    {
+      "direction": "es_kch",
+      "idx": 62,
+      "src": "baila",
+      "referencia": "tushuy",
+      "antes": null,
+      "chrF_antes": 0.0,
+      "chrF_despues": 56.2,
+      "traduccion": "tushuna",
+      "antes_traduccion": "baila"
+    },
+    {
+      "direction": "es_kch",
+      "idx": 132,
+      "src": "Aquí vivo seis años",
+      "referencia": "sukta watatami kaypi kawsani",
+      "antes": null,
+      "chrF_antes": 13.0,
+      "chrF_despues": 69.0,
+      "traduccion": "kaypi kawsana sukta wata",
+      "antes_traduccion": "quí vivo sukta ños"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 63,
+      "src": "ama tushuychu",
+      "referencia": "no bailes",
+      "antes": null,
+      "chrF_antes": 8.0,
+      "chrF_despues": 59.4,
+      "traduccion": "no bailar",
+      "antes_traduccion": "no tushuychu"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 10,
+      "src": "Haku urayman",
+      "referencia": "vámos hacia abajo",
+      "antes": null,
+      "chrF_antes": 40.5,
+      "chrF_despues": 91.8,
+      "traduccion": "Vámos hacia abajo",
+      "antes_traduccion": "Vámos abajo (-man=hacia (alativo))"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 23,
+      "src": "Ñami puñunayan",
+      "referencia": "Ya tengo ganas de dormir",
+      "antes": null,
+      "chrF_antes": 19.5,
+      "chrF_despues": 64.1,
+      "traduccion": "ya ganas de dormir",
+      "antes_traduccion": "ya, al instante (-mi=evidencia constatativa) s. cántaro de una oreja; pondo (-naya=deseo/ganas de (querer); -n=3ª persona presente)"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 158,
+      "src": "Ñukaka chuchita mikusha nisha",
+      "referencia": "Yo querré comer pollo",
+      "antes": null,
+      "chrF_antes": 16.2,
+      "chrF_despues": 59.7,
+      "traduccion": "querré comer",
+      "antes_traduccion": "yo (-ka=marca de tema) pollo, polluelo (-ta=acusativo/CD) comer, alimentarse (-sha=1ª singular futuro) decir (-sha=1ª singular futuro)"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 54,
+      "src": "Rima-sha ninkichik",
+      "referencia": "(ustedes) quieren hablar",
+      "antes": null,
+      "chrF_antes": 16.2,
+      "chrF_despues": 59.0,
+      "traduccion": "quieren hablar",
+      "antes_traduccion": "rima-sha decir (-nkichik=2ª persona plural presente)"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 157,
+      "src": "Ñukaka chuchita mikusha nini",
+      "referencia": "Yo quiero comer pollo",
+      "antes": null,
+      "chrF_antes": 17.1,
+      "chrF_despues": 59.7,
+      "traduccion": "quiero comer",
+      "antes_traduccion": "yo (-ka=marca de tema) pollo, polluelo (-ta=acusativo/CD) comer, alimentarse (-sha=1ª singular futuro) decir (-ni=1ª persona presente)"
+    },
+    {
+      "direction": "es_kch",
+      "idx": 38,
+      "src": "ya amanece",
+      "referencia": "Ñami pakarin",
+      "antes": null,
+      "chrF_antes": 8.3,
+      "chrF_despues": 49.5,
+      "traduccion": "ya mismo: ñalla pakarina",
+      "antes_traduccion": "a manece"
+    },
+    {
+      "direction": "es_kch",
+      "idx": 36,
+      "src": "¡qué frío!",
+      "referencia": "Achachay",
+      "antes": null,
+      "chrF_antes": 0.0,
+      "chrF_despues": 41.2,
+      "traduccion": "¡qué chiri, expre sión de frío: achachay",
+      "antes_traduccion": "¡qué frío!"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 115,
+      "src": "kunan rikunki",
+      "referencia": "¡Ahora verás!",
+      "antes": null,
+      "chrF_antes": 10.5,
+      "chrF_despues": 49.8,
+      "traduccion": "ahora ver",
+      "antes_traduccion": "ahora, hoy, actual ver, mirar, ob servar. Ñawiwan muyu riypi tiyakkunata riksiy (-nki=2ª persona presente)"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 165,
+      "src": "ñami rinayan",
+      "referencia": "ya me da ganas de irme",
+      "antes": null,
+      "chrF_antes": 19.9,
+      "chrF_despues": 57.9,
+      "traduccion": "ya ganas de ir",
+      "antes_traduccion": "ya, al instante (-mi=evidencia constatativa) ir, viajar (-naya=deseo/ganas de (querer); -n=3ª persona presente)"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 22,
+      "src": "Ñami mikunayan",
+      "referencia": "Ya tengo ganas de comer",
+      "antes": null,
+      "chrF_antes": 23.8,
+      "chrF_despues": 61.8,
+      "traduccion": "ya ganas de comer",
+      "antes_traduccion": "ya, al instante (-mi=evidencia constatativa) comer, alimentarse (-naya=deseo/ganas de (querer); -n=3ª persona presente)"
+    },
+    {
+      "direction": "es_kch",
+      "idx": 101,
+      "src": "qué bonita",
+      "referencia": "sumaklla",
+      "antes": null,
+      "chrF_antes": 4.1,
+      "chrF_despues": 41.4,
+      "traduccion": "qué kuyaylla, sumak",
+      "antes_traduccion": "qué bonita"
+    },
+    {
+      "direction": "es_kch",
+      "idx": 40,
+      "src": "ya está atardeciendo",
+      "referencia": "Ñami chishiyakun",
+      "antes": null,
+      "chrF_antes": 6.6,
+      "chrF_despues": 43.0,
+      "traduccion": "ya mismo: ñalla está chishiyana",
+      "antes_traduccion": "a está tardeciendo"
+    },
+    {
+      "direction": "es_kch",
+      "idx": 95,
+      "src": "ayúdame por favor",
+      "referencia": "yanapawanki",
+      "antes": null,
+      "chrF_antes": 5.7,
+      "chrF_despues": 37.5,
+      "traduccion": "ayúdame por yanapana",
+      "antes_traduccion": "yúdame por favor"
+    },
+    {
+      "direction": "es_kch",
+      "idx": 65,
+      "src": "bailen",
+      "referencia": "tushuychik",
+      "antes": null,
+      "chrF_antes": 1.8,
+      "chrF_despues": 31.9,
+      "traduccion": "tushuna",
+      "antes_traduccion": "bailen"
+    }
+  ],
+  "peores_traducciones": [
+    {
+      "direction": "es_kch",
+      "idx": 84,
+      "src": "me veo",
+      "referencia": "rikurini",
+      "chrF": 0.0,
+      "traduccion": "me veo",
+      "unsupported": [
+        "veo"
+      ],
+      "evidencia": "baja"
+    },
+    {
+      "direction": "es_kch",
+      "idx": 114,
+      "src": "¡Qué horror!",
+      "referencia": "ninanta",
+      "chrF": 0.0,
+      "traduccion": "¡qué horror!",
+      "unsupported": [
+        "¡qué",
+        "horror!"
+      ],
+      "evidencia": "baja"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 107,
+      "src": "añañaw",
+      "referencia": "¡Qué lindo!, ¡qué hermoso!, ¡qué sabroso!",
+      "chrF": 0.6,
+      "traduccion": "añañaw",
+      "unsupported": [
+        "añañaw"
+      ],
+      "evidencia": "baja"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 92,
+      "src": "rukuyakun",
+      "referencia": "está envejeciéndose",
+      "chrF": 1.0,
+      "traduccion": "rukuyakun",
+      "unsupported": [
+        "rukuyakun"
+      ],
+      "evidencia": "baja"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 50,
+      "src": "Yachayca allim",
+      "referencia": "saber es bueno",
+      "chrF": 1.4,
+      "traduccion": "yachayca allim",
+      "unsupported": [
+        "yachayca",
+        "allim"
+      ],
+      "evidencia": "baja"
+    },
+    {
+      "direction": "es_kch",
+      "idx": 12,
+      "src": "vámos conmigo",
+      "referencia": "Haku ñukawan",
+      "chrF": 1.5,
+      "traduccion": "vámos conmigo",
+      "unsupported": [
+        "vámos",
+        "conmigo"
+      ],
+      "evidencia": "baja"
+    },
+    {
+      "direction": "es_kch",
+      "idx": 92,
+      "src": "está envejeciéndose",
+      "referencia": "rukuyakun",
+      "chrF": 1.5,
+      "traduccion": "está envejeciéndose",
+      "unsupported": [
+        "está",
+        "envejeciéndose"
+      ],
+      "evidencia": "baja"
+    },
+    {
+      "direction": "es_kch",
+      "idx": 35,
+      "src": "¡está caliente (quemando)!",
+      "referencia": "Araray",
+      "chrF": 1.6,
+      "traduccion": "¡está inlli, kunuk (quemando)!",
+      "unsupported": [
+        "¡está",
+        "(quemando)!"
+      ],
+      "evidencia": "baja"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 103,
+      "src": "nananmari",
+      "referencia": "¡Qué dolor!",
+      "chrF": 1.7,
+      "traduccion": "nananmari",
+      "unsupported": [
+        "nananmari"
+      ],
+      "evidencia": "baja"
+    },
+    {
+      "direction": "es_kch",
+      "idx": 103,
+      "src": "¡Qué dolor!",
+      "referencia": "nananmari",
+      "chrF": 1.8,
+      "traduccion": "¡qué dolor!",
+      "unsupported": [
+        "¡qué",
+        "dolor!"
+      ],
+      "evidencia": "baja"
+    },
+    {
+      "direction": "es_kch",
+      "idx": 64,
+      "src": "coman",
+      "referencia": "mikuychik",
+      "chrF": 2.0,
+      "traduccion": "llakta",
+      "unsupported": [],
+      "evidencia": "alta"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 117,
+      "src": "shay",
+      "referencia": "¡Mira!, ¡vea!",
+      "chrF": 2.4,
+      "traduccion": "shay",
+      "unsupported": [
+        "shay"
+      ],
+      "evidencia": "baja"
+    },
+    {
+      "direction": "es_kch",
+      "idx": 112,
+      "src": "¡Viva!",
+      "referencia": "huyayay",
+      "chrF": 2.5,
+      "traduccion": "¡viva!",
+      "unsupported": [
+        "¡viva!"
+      ],
+      "evidencia": "baja"
+    },
+    {
+      "direction": "es_kch",
+      "idx": 108,
+      "src": "¡Qué asco!",
+      "referencia": "atatay",
+      "chrF": 2.5,
+      "traduccion": "¡qué asco!",
+      "unsupported": [
+        "¡qué",
+        "asco!"
+      ],
+      "evidencia": "baja"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 112,
+      "src": "huyayay",
+      "referencia": "¡Viva!",
+      "chrF": 2.7,
+      "traduccion": "huyayay",
+      "unsupported": [
+        "huyayay"
+      ],
+      "evidencia": "baja"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 119,
+      "src": "hala hala",
+      "referencia": "¡Mira!, ¡vea!",
+      "chrF": 2.8,
+      "traduccion": "aysana aysana",
+      "unsupported": [],
+      "evidencia": "alta"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 114,
+      "src": "ninanta",
+      "referencia": "¡Qué horror!",
+      "chrF": 2.8,
+      "traduccion": "Rapidísimo, veloz",
+      "unsupported": [],
+      "evidencia": "alta"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 47,
+      "src": "Shamu-pa-y",
+      "referencia": "ven, por favor",
+      "chrF": 2.9,
+      "traduccion": "shamu-pa-y",
+      "unsupported": [
+        "shamu-pa-y"
+      ],
+      "evidencia": "baja"
+    },
+    {
+      "direction": "es_kch",
+      "idx": 152,
+      "src": "vendrá tal vez",
+      "referencia": "shamunkacha",
+      "chrF": 3.0,
+      "traduccion": "vendrá tal vez",
+      "unsupported": [
+        "tal"
+      ],
+      "evidencia": "baja"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 104,
+      "src": "ananay",
+      "referencia": "¡Qué bonita!",
+      "chrF": 3.3,
+      "traduccion": "ananay",
+      "unsupported": [],
+      "evidencia": "alta"
+    }
+  ]
+}

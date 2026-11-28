@@ -1,0 +1,34 @@
+{
+  "A_flexionadas": {
+    "src_tokens": 3365,
+    "src_covered": 0,
+    "coverage": 0.0,
+    "tgt_tokens": 11482,
+    "tgt_covered": 6400,
+    "tgt_coverage": 55.74
+  },
+  "B_oraciones": {
+    "src_tokens": 328,
+    "src_covered": 65,
+    "coverage": 19.82,
+    "tgt_tokens": 537,
+    "tgt_covered": 131,
+    "tgt_coverage": 24.39
+  },
+  "C_heldout_es_kch": {
+    "src_tokens": 418,
+    "src_covered": 286,
+    "coverage": 68.42,
+    "tgt_tokens": 631,
+    "tgt_covered": 448,
+    "tgt_coverage": 71.0
+  },
+  "C_heldout_kch_es": {
+    "src_tokens": 612,
+    "src_covered": 425,
+    "coverage": 69.44,
+    "tgt_tokens": 409,
+    "tgt_covered": 276,
+    "tgt_coverage": 67.48
+  }
+}

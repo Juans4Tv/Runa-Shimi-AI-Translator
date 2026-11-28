@@ -1,0 +1,307 @@
+{"src": "fuera: karkuna", "tgt": "e char", "pred": "e char", "method": "par_inverso", "conf": 0.95}
+{"src": "<**allpapimuruk", "tgt": "tubérculo", "pred": "tubérculo", "method": "par_inverso", "conf": 0.95}
+{"src": "wirana", "tgt": "impermeabilizar (objetos de barro)", "pred": "impermeabilizar (objetos de barro)", "method": "par_inverso", "conf": 0.95}
+{"src": "de barro: puru", "tgt": "objeto", "pred": "objeto", "method": "par_inverso", "conf": 0.95}
+{"src": "kushma", "tgt": "camiseta", "pred": "camiseta", "method": "par_inverso", "conf": 0.95}
+{"src": "kushma", "tgt": "túnica, especie de", "pred": "camiseta", "method": "par_inverso", "conf": 0.95}
+{"src": "upina, yukuna, yumana", "tgt": "copular", "pred": "copular", "method": "par_inverso", "conf": 0.95}
+{"src": "<*yawarikuy, mapakuna", "tgt": "menstruar", "pred": "menstruar", "method": "par_inverso", "conf": 0.95}
+{"src": "que se da en las fiestas: hucha", "tgt": "regalo", "pred": "regalo", "method": "par_inverso", "conf": 0.95}
+{"src": "rakina", "tgt": "distribuir", "pred": "distribuir", "method": "par_inverso", "conf": 0.95}
+{"src": "rakina", "tgt": "repartir (alimentos, objetos)", "pred": "distribuir", "method": "par_inverso", "conf": 0.95}
+{"src": "chushik, pullukuku", "tgt": "lechuza", "pred": "lechuza", "method": "par_inverso", "conf": 0.95}
+{"src": "boca arriba: wichay shimi", "tgt": "boca", "pred": "boca", "method": "par_inverso", "conf": 0.95}
+{"src": "hatuku mama, hatunmama", "tgt": "abuela", "pred": "abuela", "method": "par_inverso", "conf": 0.95}
+{"src": "(<*surqan), surkan", "tgt": "pulmón", "pred": "pulmón", "method": "par_inverso", "conf": 0.95}
+{"src": "nuyuna, yakuyana", "tgt": "desleirse", "pred": "desleirse", "method": "par_inverso", "conf": 0.95}
+{"src": "tiempo presente: kunan pacha", "tgt": "presente", "pred": "presente", "method": "par_inverso", "conf": 0.95}
+{"src": "tiempo presente: kunan pacha", "tgt": "tiempo", "pred": "presente", "method": "par_inverso", "conf": 0.95}
+{"src": "(<*tuqu), tuku", "tgt": "ventana", "pred": "ventana", "method": "par_inverso", "conf": 0.95}
+{"src": "wakra", "tgt": "ganado vacuno", "pred": "ganado vacuno", "method": "par_inverso", "conf": 0.95}
+{"src": "kakuna", "tgt": "sobar", "pred": "sobar", "method": "par_inverso", "conf": 0.95}
+{"src": "sinchi, taylla", "tgt": "resistente", "pred": "resistente", "method": "par_inverso", "conf": 0.95}
+{"src": "tarinakurina", "tgt": "encontrarse (con alguien)", "pred": "encontrarse (con alguien)", "method": "par_inverso", "conf": 0.95}
+{"src": "paktachishka", "tgt": "complementado", "pred": "complementado", "method": "par_inverso", "conf": 0.95}
+{"src": "chinkarina", "tgt": "perderse", "pred": "perderse", "method": "par_inverso", "conf": 0.95}
+{"src": "con fuego: inta", "tgt": "leña", "pred": "leña", "method": "par_inverso", "conf": 0.95}
+{"src": "suniyashka", "tgt": "alargado", "pred": "alargado", "method": "par_inverso", "conf": 0.95}
+{"src": "chushak, purum. banca, -o (para sentarse), s. tiyarina", "tgt": "baldío", "pred": "baldío", "method": "par_inverso", "conf": 0.95}
+{"src": "boca abajo: uray shimi, tuwaman", "tgt": "boca", "pred": "boca", "method": "par_inverso", "conf": 0.95}
+{"src": "wakana", "tgt": "emitir sonidos (los animales)", "pred": "emitir sonidos (los animales)", "method": "par_inverso", "conf": 0.95}
+{"src": "wakana", "tgt": "llorar", "pred": "emitir sonidos (los animales)", "method": "par_inverso", "conf": 0.95}
+{"src": "ruray", "tgt": "tarea", "pred": "tarea", "method": "par_inverso", "conf": 0.95}
+{"src": "chikan", "tgt": "distinto", "pred": "distinto", "method": "par_inverso", "conf": 0.95}
+{"src": "allu", "tgt": "moho", "pred": "moho", "method": "par_inverso", "conf": 0.95}
+{"src": "llevar al go en la falda: mikllay", "tgt": "llevar", "pred": "llevar", "method": "par_inverso", "conf": 0.95}
+{"src": "chapak", "tgt": "agente", "pred": "agente", "method": "par_inverso", "conf": 0.95}
+{"src": "chapak", "tgt": "policía", "pred": "agente", "method": "par_inverso", "conf": 0.95}
+{"src": "chapak", "tgt": "vigilante", "pred": "agente", "method": "par_inverso", "conf": 0.95}
+{"src": "zirmay", "tgt": "electricidad", "pred": "electricidad", "method": "par_inverso", "conf": 0.95}
+{"src": "tiempo pasado: ñawpa pacha, sarun pacha, yallirik pacha", "tgt": "tiempo", "pred": "tiempo", "method": "par_inverso", "conf": 0.95}
+{"src": "wakaychina", "tgt": "conservar", "pred": "conservar", "method": "par_inverso", "conf": 0.95}
+{"src": "tukurishka", "tgt": "terminado", "pred": "terminado", "method": "par_inverso", "conf": 0.95}
+{"src": "samana", "tgt": "descansar", "pred": "descansar", "method": "par_inverso", "conf": 0.95}
+{"src": "soga delgada o soguilla: kawchu", "tgt": "soga", "pred": "soga", "method": "par_inverso", "conf": 0.95}
+{"src": "muruchu", "tgt": "morocho", "pred": "morocho", "method": "par_inverso", "conf": 0.95}
+{"src": "kankuna, kikinkuna", "tgt": "ustedes", "pred": "ustedes", "method": "par_inverso", "conf": 0.95}
+{"src": "gruesa: tsatsa", "tgt": "arena", "pred": "arena", "method": "par_inverso", "conf": 0.95}
+{"src": "tanta", "tgt": "pan", "pred": "pan", "method": "par_inverso", "conf": 0.95}
+{"src": "tukurina, puchukana", "tgt": "concluir", "pred": "concluir", "method": "par_inverso", "conf": 0.95}
+{"src": "muru, muru muru", "tgt": "bicolor, de pintas negras con blancas", "pred": "bicolor, de pintas negras con blancas", "method": "par_inverso", "conf": 0.95}
+{"src": "llamkak", "tgt": "trabajador", "pred": "trabajador", "method": "par_inverso", "conf": 0.95}
+{"src": "pintar con pintura una casa u otro objeto: tullpuna", "tgt": "pintar con colores", "pred": "pintar con colores", "method": "par_inverso", "conf": 0.95}
+{"src": "hacer leñar: yantay. lerdo, -da, adj. sampa", "tgt": "leña", "pred": "leña", "method": "par_inverso", "conf": 0.95}
+{"src": "trato entre los amigos: alama", "tgt": "amigo", "pred": "amigo", "method": "par_inverso", "conf": 0.95}
+{"src": "rikcharina", "tgt": "des pertarse", "pred": "des pertarse", "method": "par_inverso", "conf": 0.95}
+{"src": "puchu, sikiyashka", "tgt": "sobra", "pred": "sobra", "method": "par_inverso", "conf": 0.95}
+{"src": "watana, wankuna", "tgt": "amarrar", "pred": "amarrar", "method": "par_inverso", "conf": 0.95}
+{"src": "rinri-illak, uparinri", "tgt": "sordo", "pred": "sordo", "method": "par_inverso", "conf": 0.95}
+{"src": "hatunllakta, llakta", "tgt": "ciudad", "pred": "ciudad", "method": "par_inverso", "conf": 0.95}
+{"src": "rawmana", "tgt": "magullarse", "pred": "magullarse", "method": "par_inverso", "conf": 0.95}
+{"src": "rawmana", "tgt": "remellarse", "pred": "magullarse", "method": "par_inverso", "conf": 0.95}
+{"src": "mirana, muruna", "tgt": "reprodución", "pred": "reproducir", "method": "par_inverso", "conf": 0.95}
+{"src": "mirana, muruna", "tgt": "reproducir", "pred": "reproducir", "method": "par_inverso", "conf": 0.95}
+{"src": "kallarishka", "tgt": "empezado", "pred": "empezado", "method": "par_inverso", "conf": 0.95}
+{"src": "puchu. retazo (tela, madera, hierba), s. puchu", "tgt": "resto", "pred": "resto", "method": "par_inverso", "conf": 0.95}
+{"src": "maki washa", "tgt": "dorso de la mano", "pred": "dorso de la mano", "method": "par_inverso", "conf": 0.95}
+{"src": "tarpuna", "tgt": "sembrar", "pred": "sembrar", "method": "par_inverso", "conf": 0.95}
+{"src": "chiwana, ishkuna", "tgt": "desgranar", "pred": "desgranar", "method": "par_inverso", "conf": 0.95}
+{"src": "ñakcha", "tgt": "peine", "pred": "peine", "method": "par_inverso", "conf": 0.95}
+{"src": "ñakcha", "tgt": "peinilla", "pred": "peine", "method": "par_inverso", "conf": 0.95}
+{"src": "cuchillo: mulana", "tgt": "afilar", "pred": "afilar", "method": "par_inverso", "conf": 0.95}
+{"src": "chiknina", "tgt": "despreciar", "pred": "despreciar", "method": "par_inverso", "conf": 0.95}
+{"src": "chiknina", "tgt": "odiar", "pred": "despreciar", "method": "par_inverso", "conf": 0.95}
+{"src": "(<*yachaywasi), yachanawasi", "tgt": "escuela", "pred": "escuela", "method": "par_inverso", "conf": 0.95}
+{"src": "hakuna, palikina", "tgt": "desmenu zar", "pred": "desmenu zar", "method": "par_inverso", "conf": 0.95}
+{"src": "ara rumi", "tgt": "mineral, tipo de piedra", "pred": "mineral, tipo de piedra", "method": "par_inverso", "conf": 0.95}
+{"src": "kipchan, yana shunku", "tgt": "hígado", "pred": "hígado", "method": "par_inverso", "conf": 0.95}
+{"src": "chasu", "tgt": "aculturado", "pred": "aculturado", "method": "par_inverso", "conf": 0.95}
+{"src": "pakana", "tgt": "esconder", "pred": "esconder", "method": "par_inverso", "conf": 0.95}
+{"src": "luwana", "tgt": "declamar", "pred": "declamar", "method": "par_inverso", "conf": 0.95}
+{"src": "luwana", "tgt": "discursar", "pred": "declamar", "method": "par_inverso", "conf": 0.95}
+{"src": "kuchuna, waktana", "tgt": "talar", "pred": "talar", "method": "par_inverso", "conf": 0.95}
+{"src": "chiri", "tgt": "frío", "pred": "frío", "method": "par_inverso", "conf": 0.95}
+{"src": "rantinakuna", "tgt": "intercambiar", "pred": "intercambiar", "method": "par_inverso", "conf": 0.95}
+{"src": "mitikurina", "tgt": "esconderse", "pred": "esconderse", "method": "par_inverso", "conf": 0.95}
+{"src": "mal acostumbrado: paku", "tgt": "mal", "pred": "mal", "method": "par_inverso", "conf": 0.95}
+{"src": "sapi", "tgt": "origen", "pred": "origen", "method": "par_inverso", "conf": 0.95}
+{"src": "sapi", "tgt": "principio", "pred": "origen", "method": "par_inverso", "conf": 0.95}
+{"src": "sapi", "tgt": "raíz", "pred": "origen", "method": "par_inverso", "conf": 0.95}
+{"src": "aspi", "tgt": "raya", "pred": "raya", "method": "par_inverso", "conf": 0.95}
+{"src": "kariyana, alliyana", "tgt": "convalecerse", "pred": "convalecerse", "method": "par_inverso", "conf": 0.95}
+{"src": "pukuy", "tgt": "soplo de curación", "pred": "soplo de curación", "method": "par_inverso", "conf": 0.95}
+{"src": "yupashka", "tgt": "numerado", "pred": "numerado", "method": "par_inverso", "conf": 0.95}
+{"src": "iñu", "tgt": "diminuta, cosa", "pred": "diminuta, cosa", "method": "par_inverso", "conf": 0.95}
+{"src": "iñu", "tgt": "punto", "pred": "diminuta, cosa", "method": "par_inverso", "conf": 0.95}
+{"src": "may, manchanay", "tgt": "exageración", "pred": "exageración", "method": "par_inverso", "conf": 0.95}
+{"src": "sapan", "tgt": "cada", "pred": "cada", "method": "par_inverso", "conf": 0.95}
+{"src": "adv. allilla", "tgt": "bien", "pred": "bien", "method": "par_inverso", "conf": 0.95}
+{"src": "ichu, utka", "tgt": "apurado", "pred": "apurado", "method": "par_inverso", "conf": 0.95}
+{"src": "lluki, ichuk. y z", "tgt": "zurdo", "pred": "zurdo", "method": "par_inverso", "conf": 0.95}
+{"src": "yachakushka", "tgt": "estudiado", "pred": "estudiado", "method": "par_inverso", "conf": 0.95}
+{"src": "dios de los incas: wirakucha, pachakamak", "tgt": "dios", "pred": "dios", "method": "par_inverso", "conf": 0.95}
+{"src": "chikniy", "tgt": "desprecio", "pred": "desprecio", "method": "par_inverso", "conf": 0.95}
+{"src": "pukuna, shitana", "tgt": "brujear", "pred": "brujear", "method": "par_inverso", "conf": 0.95}
+{"src": "inlli, kunuklla", "tgt": "tibio", "pred": "tibio", "method": "par_inverso", "conf": 0.95}
+{"src": "mantur, manturu", "tgt": "achiote", "pred": "achiote", "method": "par_inverso", "conf": 0.95}
+{"src": "munchi, variedades: anka, chuku, killiku, kuntur, lluta, munchi, pishku, tsuwan, zhuta", "tgt": "ave", "pred": "ave", "method": "par_inverso", "conf": 0.95}
+{"src": "<* kaqnin", "tgt": "bienes (recursos)", "pred": "bienes (recursos)", "method": "par_inverso", "conf": 0.95}
+{"src": "sagrado: waka", "tgt": "objeto", "pred": "objeto", "method": "par_inverso", "conf": 0.95}
+{"src": "ayapampa", "tgt": "cementerio", "pred": "cementerio", "method": "par_inverso", "conf": 0.95}
+{"src": "punchalla, hakan, palanikuk", "tgt": "brillante", "pred": "brillante", "method": "par_inverso", "conf": 0.95}
+{"src": "apu, kamachik", "tgt": "autoridad", "pred": "autoridad", "method": "par_inverso", "conf": 0.95}
+{"src": "wakayana", "tgt": "desigualarse", "pred": "desigualarse", "method": "par_inverso", "conf": 0.95}
+{"src": "chaki", "tgt": "pata, cosas o animales", "pred": "pata, cosas o animales", "method": "par_inverso", "conf": 0.95}
+{"src": "willak", "tgt": "verbo", "pred": "verbo", "method": "par_inverso", "conf": 0.95}
+{"src": "wachuna, rawana", "tgt": "surcar", "pred": "surcar", "method": "par_inverso", "conf": 0.95}
+{"src": "llashak, llashashka", "tgt": "pesado", "pred": "pesado", "method": "par_inverso", "conf": 0.95}
+{"src": "pachakuti. destruir plantas y/o frutos una plaga, v. lanchana", "tgt": "destrucción grande, general", "pred": "destrucción grande, general", "method": "par_inverso", "conf": 0.95}
+{"src": "challi", "tgt": "embustero", "pred": "embustero", "method": "par_inverso", "conf": 0.95}
+{"src": "challi", "tgt": "pícaro", "pred": "embustero", "method": "par_inverso", "conf": 0.95}
+{"src": "(Jesucristo) s. Apunchik", "tgt": "nuestro señor", "pred": "nuestro señor", "method": "par_inverso", "conf": 0.95}
+{"src": "pirka", "tgt": "muro", "pred": "muro", "method": "par_inverso", "conf": 0.95}
+{"src": "pirka", "tgt": "pared", "pred": "muro", "method": "par_inverso", "conf": 0.95}
+{"src": "pakarina", "tgt": "amanecer", "pred": "amanecer", "method": "par_inverso", "conf": 0.95}
+{"src": "pakarina", "tgt": "trasnocharse", "pred": "amanecer", "method": "par_inverso", "conf": 0.95}
+{"src": "asha, ansa, aslla, pishi", "tgt": "poco", "pred": "poco", "method": "par_inverso", "conf": 0.95}
+{"src": "chutanakuna", "tgt": "forcejear (uno con otro)", "pred": "forcejear (uno con otro)", "method": "par_inverso", "conf": 0.95}
+{"src": "shinallatak", "tgt": "así mismo", "pred": "así mismo", "method": "par_inverso", "conf": 0.95}
+{"src": "shinallatak", "tgt": "de la misma forma o manera", "pred": "así mismo", "method": "par_inverso", "conf": 0.95}
+{"src": "shinallatak", "tgt": "igualmente", "pred": "así mismo", "method": "par_inverso", "conf": 0.95}
+{"src": "wichkay", "tgt": "encerrar", "pred": "encerrar", "method": "par_inverso", "conf": 0.95}
+{"src": "ila", "tgt": "higuerón", "pred": "higuerón", "method": "par_inverso", "conf": 0.95}
+{"src": "mulu, puku", "tgt": "plato", "pred": "plato", "method": "par_inverso", "conf": 0.95}
+{"src": "purina", "tgt": "andar", "pred": "andar", "method": "par_inverso", "conf": 0.95}
+{"src": "purina", "tgt": "caminar", "pred": "andar", "method": "par_inverso", "conf": 0.95}
+{"src": "purina", "tgt": "cazar", "pred": "andar", "method": "par_inverso", "conf": 0.95}
+{"src": "nakana", "tgt": "degollar", "pred": "degollar", "method": "par_inverso", "conf": 0.95}
+{"src": "nakana", "tgt": "descuartizar", "pred": "degollar", "method": "par_inverso", "conf": 0.95}
+{"src": "tikrana", "tgt": "virar", "pred": "virar", "method": "par_inverso", "conf": 0.95}
+{"src": "ñakarina", "tgt": "atormentarse", "pred": "atormentarse", "method": "par_inverso", "conf": 0.95}
+{"src": "ñakarina", "tgt": "lamentarse", "pred": "atormentarse", "method": "par_inverso", "conf": 0.95}
+{"src": "para teñir: panti", "tgt": "yerba en general", "pred": "yerba en general", "method": "par_inverso", "conf": 0.95}
+{"src": "el que sirve las comidas en las fiestas: rakik, awalahanu", "tgt": "servidor", "pred": "servidor", "method": "par_inverso", "conf": 0.95}
+{"src": "llashana. pescado, s., adj. challwa", "tgt": "pesar en balanza", "pred": "pesar en balanza", "method": "par_inverso", "conf": 0.95}
+{"src": "ñakchana", "tgt": "peinar", "pred": "peinar", "method": "par_inverso", "conf": 0.95}
+{"src": "lugar donde se amontona la maleza: chinta", "tgt": "basura", "pred": "basura", "method": "par_inverso", "conf": 0.95}
+{"src": "titi", "tgt": "estaño", "pred": "estaño", "method": "par_inverso", "conf": 0.95}
+{"src": "titi", "tgt": "plomo", "pred": "estaño", "method": "par_inverso", "conf": 0.95}
+{"src": "kamana, nanakllakana", "tgt": "abundar", "pred": "abundar", "method": "par_inverso", "conf": 0.95}
+{"src": "waykana", "tgt": "agruparse para acelerar un trabajo", "pred": "agruparse para acelerar un trabajo", "method": "par_inverso", "conf": 0.95}
+{"src": "ruku", "tgt": "vieja (animados)", "pred": "vieja (animados)", "method": "par_inverso", "conf": 0.95}
+{"src": "ruku", "tgt": "viejo (animado, no animado)", "pred": "vieja (animados)", "method": "par_inverso", "conf": 0.95}
+{"src": "ashnak", "tgt": "oloroso", "pred": "oloroso", "method": "par_inverso", "conf": 0.95}
+{"src": "wasi", "tgt": "vivienda", "pred": "vivienda", "method": "par_inverso", "conf": 0.95}
+{"src": "rukutu, piki uchu", "tgt": "ají", "pred": "ají", "method": "par_inverso", "conf": 0.95}
+{"src": "variedades: zhima, wantanku", "tgt": "maíz", "pred": "maíz", "method": "par_inverso", "conf": 0.95}
+{"src": "manchay", "tgt": "espanto", "pred": "espanto", "method": "par_inverso", "conf": 0.95}
+{"src": "manchay", "tgt": "susto", "pred": "espanto", "method": "par_inverso", "conf": 0.95}
+{"src": "manchay", "tgt": "temor", "pred": "espanto", "method": "par_inverso", "conf": 0.95}
+{"src": "kuruyana, susuna", "tgt": "apolillarse", "pred": "apolillarse", "method": "par_inverso", "conf": 0.95}
+{"src": "chaymanta", "tgt": "a continuación", "pred": "a continuación", "method": "par_inverso", "conf": 0.95}
+{"src": "chaymanta", "tgt": "de ahí", "pred": "a continuación", "method": "par_inverso", "conf": 0.95}
+{"src": "upalla, chulunlla", "tgt": "silencio samente", "pred": "silencio samente", "method": "par_inverso", "conf": 0.95}
+{"src": "kuyaylla, llakilla", "tgt": "triste", "pred": "triste", "method": "par_inverso", "conf": 0.95}
+{"src": "(<*llimpisqa), shuyu", "tgt": "dibujo", "pred": "dibujo", "method": "par_inverso", "conf": 0.95}
+{"src": "sipina", "tgt": "ahorcar", "pred": "ahorcar", "method": "par_inverso", "conf": 0.95}
+{"src": "sipina", "tgt": "estrangular", "pred": "ahorcar", "method": "par_inverso", "conf": 0.95}
+{"src": "washaykuna", "tgt": "sumergirse", "pred": "sumergirse", "method": "par_inverso", "conf": 0.95}
+{"src": "paruk, yurak shunku", "tgt": "pulmón", "pred": "pulmón", "method": "par_inverso", "conf": 0.95}
+{"src": "siksik", "tgt": "sigse", "pred": "sigse", "method": "par_inverso", "conf": 0.95}
+{"src": "llapina, lutsana, tsutsukina", "tgt": "estrujar", "pred": "estrujar", "method": "par_inverso", "conf": 0.95}
+{"src": "pinkullu, sampi", "tgt": "canilla", "pred": "canilla", "method": "par_inverso", "conf": 0.95}
+{"src": "puncha", "tgt": "día", "pred": "día", "method": "par_inverso", "conf": 0.95}
+{"src": "hunkana", "tgt": "desdeñar", "pred": "desdeñar", "method": "par_inverso", "conf": 0.95}
+{"src": "wikaw", "tgt": "cintura", "pred": "cintura", "method": "par_inverso", "conf": 0.95}
+{"src": "kallpana", "tgt": "correr", "pred": "correr", "method": "par_inverso", "conf": 0.95}
+{"src": "kallpana", "tgt": "trotar", "pred": "correr", "method": "par_inverso", "conf": 0.95}
+{"src": "shinka", "tgt": "chumado", "pred": "chumado", "method": "par_inverso", "conf": 0.95}
+{"src": "aspina", "tgt": "escarbar", "pred": "escarbar", "method": "par_inverso", "conf": 0.95}
+{"src": "aspina", "tgt": "firmar", "pred": "escarbar", "method": "par_inverso", "conf": 0.95}
+{"src": "aspina", "tgt": "rascar", "pred": "escarbar", "method": "par_inverso", "conf": 0.95}
+{"src": "aspina", "tgt": "raspar", "pred": "escarbar", "method": "par_inverso", "conf": 0.95}
+{"src": "utilizado en la caza y en la pesca: piripiri", "tgt": "talismán", "pred": "talismán", "method": "par_inverso", "conf": 0.95}
+{"src": "iskun waranka", "tgt": "nueve mil", "pred": "nueve mil", "method": "par_inverso", "conf": 0.95}
+{"src": "munzira", "tgt": "constelación un tipo de", "pred": "constelación un tipo de", "method": "par_inverso", "conf": 0.95}
+{"src": "sapallu, kitu", "tgt": "zapallo", "pred": "zapallo", "method": "par_inverso", "conf": 0.95}
+{"src": "palata, shirinka", "tgt": "caucho", "pred": "caucho", "method": "par_inverso", "conf": 0.95}
+{"src": "chullumpi", "tgt": "miel de abeja", "pred": "miel de abeja", "method": "par_inverso", "conf": 0.95}
+{"src": "kuchi", "tgt": "cerdo", "pred": "cerdo", "method": "par_inverso", "conf": 0.95}
+{"src": "kuchi", "tgt": "chancho", "pred": "cerdo", "method": "par_inverso", "conf": 0.95}
+{"src": "kuchi", "tgt": "marrano", "pred": "cerdo", "method": "par_inverso", "conf": 0.95}
+{"src": "kuchi", "tgt": "puerco", "pred": "cerdo", "method": "par_inverso", "conf": 0.95}
+{"src": "alwis", "tgt": "arvejas", "pred": "arvejas", "method": "par_inverso", "conf": 0.95}
+{"src": "yuyu", "tgt": "hortalizas", "pred": "hortalizas", "method": "par_inverso", "conf": 0.95}
+{"src": "yuyu", "tgt": "verduras", "pred": "hortalizas", "method": "par_inverso", "conf": 0.95}
+{"src": "kurpa, umutu", "tgt": "enano", "pred": "enano", "method": "par_inverso", "conf": 0.95}
+{"src": "achillik-yaya", "tgt": "dios", "pred": "dios", "method": "par_inverso", "conf": 0.95}
+{"src": "markakyaya, achikyaya", "tgt": "padrino de bautizo", "pred": "padrino de bautizo", "method": "par_inverso", "conf": 0.95}
+{"src": "kinray, tsan", "tgt": "inclinado", "pred": "inclinado", "method": "par_inverso", "conf": 0.95}
+{"src": "llevar en brazos: markay", "tgt": "llevar", "pred": "llevar", "method": "par_inverso", "conf": 0.95}
+{"src": "mukuku", "tgt": "coronilla", "pred": "coronilla", "method": "par_inverso", "conf": 0.95}
+{"src": "con bodoquera: shitana", "tgt": "cazar", "pred": "cazar", "method": "par_inverso", "conf": 0.95}
+{"src": "tantarinakuna, waykarina, zimpunina", "tgt": "conglomerarse", "pred": "conglomerarse", "method": "par_inverso", "conf": 0.95}
+{"src": "uma", "tgt": "cumbre", "pred": "cumbre", "method": "par_inverso", "conf": 0.95}
+{"src": "wayuri: chikaksu, pitajaya, punkara, tikasu", "tgt": "fruta (variedades)", "pred": "fruta (variedades)", "method": "par_inverso", "conf": 0.95}
+{"src": "suniyachina", "tgt": "alargar", "pred": "alargar", "method": "par_inverso", "conf": 0.95}
+{"src": "sagrado: pukara, waka", "tgt": "luego", "pred": "luego", "method": "par_inverso", "conf": 0.95}
+{"src": "chuntapala, sakra, salamanka", "tgt": "brujo", "pred": "brujo", "method": "par_inverso", "conf": 0.95}
+{"src": "la ropa: challchina", "tgt": "pedacear", "pred": "pedacear", "method": "par_inverso", "conf": 0.95}
+{"src": "paki, pakishka", "tgt": "quebrado", "pred": "quebrado", "method": "par_inverso", "conf": 0.95}
+{"src": "ayllushuti", "tgt": "apellido", "pred": "apellido", "method": "par_inverso", "conf": 0.95}
+{"src": "<*pachallikuy", "tgt": "vestirse", "pred": "vestirse", "method": "par_inverso", "conf": 0.95}
+{"src": "nuya", "tgt": "haba, variedad de", "pred": "haba, variedad de", "method": "par_inverso", "conf": 0.95}
+{"src": "chiqallatak", "tgt": "verdadero", "pred": "verdadero", "method": "par_inverso", "conf": 0.95}
+{"src": "yuyana. sur, (punto cardinal), s. hanansuyu", "tgt": "suponer", "pred": "suponer", "method": "par_inverso", "conf": 0.95}
+{"src": "runamikuk", "tgt": "antropófago", "pred": "antropófago", "method": "par_inverso", "conf": 0.95}
+{"src": "(<*chakiqiru)", "tgt": "escritorio", "pred": "escritorio", "method": "par_inverso", "conf": 0.95}
+{"src": "(<*chakiqiru)", "tgt": "mesa", "pred": "escritorio", "method": "par_inverso", "conf": 0.95}
+{"src": "manchanay, llashak, yalli", "tgt": "en ex ceso", "pred": "en ex ceso", "method": "par_inverso", "conf": 0.95}
+{"src": "sapalla, sakishka, shitashka, hichushka", "tgt": "abandonado", "pred": "abandonado", "method": "par_inverso", "conf": 0.95}
+{"src": "miyuy", "tgt": "contaminación", "pred": "contaminación", "method": "par_inverso", "conf": 0.95}
+{"src": "(<*hawkaypata), hawtaypata", "tgt": "teatro", "pred": "teatro", "method": "par_inverso", "conf": 0.95}
+{"src": "kuyaylla, sumak", "tgt": "bonito", "pred": "bonito", "method": "par_inverso", "conf": 0.95}
+{"src": "kuyaylla, sumak", "tgt": "hermoso", "pred": "bonito", "method": "par_inverso", "conf": 0.95}
+{"src": "kuyaylla, sumak", "tgt": "lindo", "pred": "bonito", "method": "par_inverso", "conf": 0.95}
+{"src": "kawtayana, llapina", "tgt": "aplastar", "pred": "aplastar", "method": "par_inverso", "conf": 0.95}
+{"src": "lugar de pasto: michina", "tgt": "pasto", "pred": "pasto", "method": "par_inverso", "conf": 0.95}
+{"src": "piruru", "tgt": "disco", "pred": "disco", "method": "par_inverso", "conf": 0.95}
+{"src": "piruru", "tgt": "rótula", "pred": "disco", "method": "par_inverso", "conf": 0.95}
+{"src": "piruru", "tgt": "tortero para hilar", "pred": "disco", "method": "par_inverso", "conf": 0.95}
+{"src": "del Tawantin suyu: wipala", "tgt": "emblema", "pred": "emblema", "method": "par_inverso", "conf": 0.95}
+{"src": "(<*rumpu), rumpa", "tgt": "esfera", "pred": "esfera", "method": "par_inverso", "conf": 0.95}
+{"src": "tantanakuy", "tgt": "asamblea", "pred": "asamblea", "method": "par_inverso", "conf": 0.95}
+{"src": "tantanakuy", "tgt": "congreso", "pred": "asamblea", "method": "par_inverso", "conf": 0.95}
+{"src": "tantanakuy", "tgt": "reunión", "pred": "asamblea", "method": "par_inverso", "conf": 0.95}
+{"src": "kurumama", "tgt": "mosca", "pred": "mosca", "method": "par_inverso", "conf": 0.95}
+{"src": "puna, sallka", "tgt": "páramo", "pred": "páramo", "method": "par_inverso", "conf": 0.95}
+{"src": "puna, sallka", "tgt": "sierra", "pred": "páramo", "method": "par_inverso", "conf": 0.95}
+{"src": "nanarina", "tgt": "arrepentirse", "pred": "arrepentirse", "method": "par_inverso", "conf": 0.95}
+{"src": "nanarina", "tgt": "dolerse", "pred": "arrepentirse", "method": "par_inverso", "conf": 0.95}
+{"src": "nanarina", "tgt": "remorderse, tener remordimiento", "pred": "arrepentirse", "method": "par_inverso", "conf": 0.95}
+{"src": "chukllu", "tgt": "choclo", "pred": "choclo", "method": "par_inverso", "conf": 0.95}
+{"src": "mama wishina, mamawislla", "tgt": "cucharón", "pred": "cucharón", "method": "par_inverso", "conf": 0.95}
+{"src": "rikuchina, riksichina, shunkuna", "tgt": "señalar", "pred": "señalar", "method": "par_inverso", "conf": 0.95}
+{"src": "inku", "tgt": "carnero", "pred": "carnero", "method": "par_inverso", "conf": 0.95}
+{"src": "rupay", "tgt": "calentura", "pred": "calentura", "method": "par_inverso", "conf": 0.95}
+{"src": "rupay", "tgt": "calor", "pred": "calentura", "method": "par_inverso", "conf": 0.95}
+{"src": "sipu", "tgt": "arruga", "pred": "arruga", "method": "par_inverso", "conf": 0.95}
+{"src": "inlli, kunuk", "tgt": "caliente", "pred": "caliente", "method": "par_inverso", "conf": 0.95}
+{"src": "a medias: chawa, hawtsa, kawka", "tgt": "cocido", "pred": "cocido", "method": "par_inverso", "conf": 0.95}
+{"src": "wasiyuk", "tgt": "dueño de casa", "pred": "dueño de casa", "method": "par_inverso", "conf": 0.95}
+{"src": "llampuna, apiyana", "tgt": "ablandarse", "pred": "ablandarse", "method": "par_inverso", "conf": 0.95}
+{"src": "kapariy", "tgt": "grito", "pred": "grito", "method": "par_inverso", "conf": 0.95}
+{"src": "aklla, akllashka", "tgt": "escogida", "pred": "escogida", "method": "par_inverso", "conf": 0.95}
+{"src": "aklla, akllashka", "tgt": "seleccionado", "pred": "escogida", "method": "par_inverso", "conf": 0.95}
+{"src": "parte central de la mano: maki shunku", "tgt": "mano", "pred": "mano", "method": "par_inverso", "conf": 0.95}
+{"src": "llamkak, kutsi", "tgt": "laborioso", "pred": "laborioso", "method": "par_inverso", "conf": 0.95}
+{"src": "que otra cosa: shina", "tgt": "igual o parejo", "pred": "igual o parejo", "method": "par_inverso", "conf": 0.95}
+{"src": "<*tuylla. En lugar o espacio: ishkayniki", "tgt": "segundo, tiempo", "pred": "segundo, tiempo", "method": "par_inverso", "conf": 0.95}
+{"src": "wampu", "tgt": "barco", "pred": "barco", "method": "par_inverso", "conf": 0.95}
+{"src": "ñukanchik", "tgt": "nosotros", "pred": "nosotros", "method": "par_inverso", "conf": 0.95}
+{"src": "paya, atupa", "tgt": "vieja (animados)", "pred": "vieja (animados)", "method": "par_inverso", "conf": 0.95}
+{"src": "chuchuk", "tgt": "mamífero", "pred": "mamífero", "method": "par_inverso", "conf": 0.95}
+{"src": "pallka", "tgt": "bifurcación", "pred": "bifurcación", "method": "par_inverso", "conf": 0.95}
+{"src": "pallka", "tgt": "catapul ta", "pred": "bifurcación", "method": "par_inverso", "conf": 0.95}
+{"src": "chanka", "tgt": "pierna", "pred": "pierna", "method": "par_inverso", "conf": 0.95}
+{"src": "intipacha, usyay pacha", "tgt": "verano", "pred": "verano", "method": "par_inverso", "conf": 0.95}
+{"src": "kunanlla", "tgt": "hace un momento", "pred": "hace un momento", "method": "par_inverso", "conf": 0.95}
+{"src": "ñan", "tgt": "camino", "pred": "camino", "method": "par_inverso", "conf": 0.95}
+{"src": "ñan", "tgt": "sendero", "pred": "camino", "method": "par_inverso", "conf": 0.95}
+{"src": "ñan", "tgt": "vía", "pred": "camino", "method": "par_inverso", "conf": 0.95}
+{"src": "kahas, puna", "tgt": "cordillera", "pred": "cordillera", "method": "par_inverso", "conf": 0.95}
+{"src": "mama ruka", "tgt": "pulgar, dedo", "pred": "pulgar, dedo", "method": "par_inverso", "conf": 0.95}
+{"src": "chukuri, waywash", "tgt": "ardilla", "pred": "ardilla", "method": "par_inverso", "conf": 0.95}
+{"src": "palu, sacharuna, tsalakulun, tsilinkitsi, tulipa, waksa, yaku palu", "tgt": "lagartija", "pred": "lagartija", "method": "par_inverso", "conf": 0.95}
+{"src": "kancha, pata, pampa", "tgt": "plaza", "pred": "plaza", "method": "par_inverso", "conf": 0.95}
+{"src": "<**haway", "tgt": "miércoles", "pred": "miércoles", "method": "par_inverso", "conf": 0.95}
+{"src": "waktana", "tgt": "rozar", "pred": "rozar", "method": "par_inverso", "conf": 0.95}
+{"src": "charka, kuya", "tgt": "mina", "pred": "mina", "method": "par_inverso", "conf": 0.95}
+{"src": "kanchis chunka", "tgt": "setenta", "pred": "setenta", "method": "par_inverso", "conf": 0.95}
+{"src": "umu", "tgt": "sacerdote (principal del incario)", "pred": "sacerdote (principal del incario)", "method": "par_inverso", "conf": 0.95}
+{"src": "kamak, wallpak, rurak, yachachik", "tgt": "creador", "pred": "creador", "method": "par_inverso", "conf": 0.95}
+{"src": "(<*siqina)", "tgt": "regla, objeto escolar", "pred": "regla, objeto escolar", "method": "par_inverso", "conf": 0.95}
+{"src": "chikanyachina", "tgt": "clasificar", "pred": "clasificar", "method": "par_inverso", "conf": 0.95}
+{"src": "chikanyachina", "tgt": "diferenciar", "pred": "clasificar", "method": "par_inverso", "conf": 0.95}
+{"src": "dañarse las cosas: putasyay", "tgt": "descomposición", "pred": "descomposición", "method": "par_inverso", "conf": 0.95}
+{"src": "rikurina", "tgt": "aparecerse", "pred": "aparecerse", "method": "par_inverso", "conf": 0.95}
+{"src": "rikurina", "tgt": "asomarse", "pred": "aparecerse", "method": "par_inverso", "conf": 0.95}
+{"src": "rikurina", "tgt": "presentarse", "pred": "aparecerse", "method": "par_inverso", "conf": 0.95}
+{"src": "shutuna", "tgt": "chorrear", "pred": "chorrear", "method": "par_inverso", "conf": 0.95}
+{"src": "shutuna", "tgt": "filtrar", "pred": "chorrear", "method": "par_inverso", "conf": 0.95}
+{"src": "shutuna", "tgt": "gotear", "pred": "chorrear", "method": "par_inverso", "conf": 0.95}
+{"src": "(<*kamachikuska), kamachiy", "tgt": "ley(es)", "pred": "ley(es)", "method": "par_inverso", "conf": 0.95}
+{"src": "kiyayana", "tgt": "in fectarse (las heridas)", "pred": "in fectarse (las heridas)", "method": "par_inverso", "conf": 0.95}
+{"src": "chiktarina, rakrayana", "tgt": "agrietarse", "pred": "agrietarse", "method": "par_inverso", "conf": 0.95}
+{"src": "manya", "tgt": "borde", "pred": "borde", "method": "par_inverso", "conf": 0.95}
+{"src": "manya", "tgt": "ori lla", "pred": "borde", "method": "par_inverso", "conf": 0.95}
+{"src": "uhu", "tgt": "tos", "pred": "tos", "method": "par_inverso", "conf": 0.95}
+{"src": "hacerse o malograrse los alimentos: hawriyana", "tgt": "hacerse (transformarse)", "pred": "hacerse (transformarse)", "method": "par_inverso", "conf": 0.95}
+{"src": "tiyarina", "tgt": "asiento", "pred": "asiento", "method": "par_inverso", "conf": 0.95}
+{"src": "tiyarina", "tgt": "sentarse", "pred": "asiento", "method": "par_inverso", "conf": 0.95}
+{"src": "tiyarina", "tgt": "silla", "pred": "asiento", "method": "par_inverso", "conf": 0.95}
+{"src": "intillama", "tgt": "perico ligero", "pred": "perico ligero", "method": "par_inverso", "conf": 0.95}
+{"src": "sakra, paza, tsaka", "tgt": "escabroso", "pred": "escabroso", "method": "par_inverso", "conf": 0.95}
+{"src": "silvestre: atuk sara", "tgt": "maíz", "pred": "maíz", "method": "par_inverso", "conf": 0.95}
+{"src": "apu, kapak", "tgt": "soberano", "pred": "soberano", "method": "par_inverso", "conf": 0.95}
+{"src": "chiya", "tgt": "liendre", "pred": "liendre", "method": "par_inverso", "conf": 0.95}

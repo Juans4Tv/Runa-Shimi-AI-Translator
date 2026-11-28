@@ -1,0 +1,24 @@
+=== kch_es MEJORES seq2seq ===
+  Ashakama | ref hasta luego | seq hasta la mujer | chrF 44.7
+  mikuy | ref come | seq perico tullido | chrF 18.2
+  tushuy | ref baila | seq entre la camino | chrF 15.7
+  Haku kinrayman | ref vámos adelante (espacio plano) | seq espante nc | chrF 15.6
+  llamkachisha | ref haré trabajar | seq carrizo aparte | chrF 12.5
+=== kch_es PEORES seq2seq ===
+  kunan rikunki | ref ¡Ahora verás! | seq ¿dón tibio | chrF 1.5
+  ninanta | ref ¡Qué horror! | seq alaa ilvestre | chrF 1.5
+  Achachay | ref ¡qué frío! | seq entama tibio | chrF 1.8
+  asichunkuna | ref que se rían | seq pa tibio | chrF 1.9
+  mikushkani | ref he comido | seq pala aparte | chrF 2.0
+=== es_kch MEJORES seq2seq ===
+  ¡Vamos! | ref haku | seq inkakuna | chrF 37.9
+  hasta otro día | ref Minchakama | seq sacha kawaa | chrF 31.2
+  vámos conmigo | ref Haku ñukawan | seq ismu kawa | chrF 28.2
+  ¿con quién vives? | ref Piwantak kawsanki | seq aminta kawa | chrF 22.7
+  he comido | ref mikushkani | seq ishkay kawa | chrF 22.1
+=== es_kch PEORES seq2seq ===
+  está terminándose | ref tukurikun | seq sacha kawaa | chrF 1.8
+  ¡Viva! | ref huyayay | seq purunku | chrF 2.4
+  ceñirse con la faja | ref Chumpillina | seq sacha kawaa | chrF 3.1
+  bailen | ref tushuychik | seq ankakuna | chrF 3.5
+  se duerme | ref puñurin | seq kanchis kawa | chrF 4.3

@@ -1,0 +1,105 @@
+{
+  "config": {
+    "model": "facebook/nllb-200-distilled-600M",
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "lr": 0.0001,
+    "epochs": 5,
+    "fp16": true,
+    "codigo_kichwa": "quy_Latn (proxy, documentado)"
+  },
+  "datos": {
+    "train": 1214,
+    "val": 40,
+    "test_reales": 40
+  },
+  "provenance": "kichwa_ecuador (reales) + sintetico (train sintéticas); nunca caquiona/yanacona",
+  "history": [
+    {
+      "epoch": 2,
+      "loss": 6.0769,
+      "val_chrf": 11.36
+    },
+    {
+      "epoch": 3,
+      "loss": 5.4297,
+      "val_chrf": 11.51
+    },
+    {
+      "epoch": 4,
+      "loss": 5.0636,
+      "val_chrf": 10.89
+    }
+  ],
+  "resultados_test": {
+    "kch_es": {
+      "lora": {
+        "n": 40,
+        "bleu": 2.0,
+        "chrf2": 20.2,
+        "exact_match_pct": 0.0
+      },
+      "hybrid": {
+        "n": 40,
+        "bleu": 4.34,
+        "chrf2": 31.78,
+        "exact_match_pct": 0.0
+      },
+      "zero_shot": {
+        "n": 40,
+        "bleu": 1.66,
+        "chrf2": 25.54,
+        "exact_match_pct": 0.0
+      },
+      "fidelidad_variedad": {
+        "lora": {
+          "salidas_con_marcador_ecuatoriano_pct": 2.5,
+          "salidas_con_marcador_ayacuchano_pct": 2.5
+        },
+        "zero_shot": {
+          "salidas_con_marcador_ecuatoriano_pct": 5.0,
+          "salidas_con_marcador_ayacuchano_pct": 0.0
+        }
+      }
+    },
+    "es_kch": {
+      "lora": {
+        "n": 40,
+        "bleu": 5.16,
+        "chrf2": 35.92,
+        "exact_match_pct": 0.0
+      },
+      "hybrid": {
+        "n": 40,
+        "bleu": 2.26,
+        "chrf2": 27.23,
+        "exact_match_pct": 0.0
+      },
+      "zero_shot": {
+        "n": 40,
+        "bleu": 3.93,
+        "chrf2": 39.49,
+        "exact_match_pct": 0.0
+      },
+      "fidelidad_variedad": {
+        "lora": {
+          "salidas_con_marcador_ecuatoriano_pct": 5.0,
+          "salidas_con_marcador_ayacuchano_pct": 0.0
+        },
+        "zero_shot": {
+          "salidas_con_marcador_ecuatoriano_pct": 2.5,
+          "salidas_con_marcador_ayacuchano_pct": 10.0
+        }
+      }
+    },
+    "sobreajuste": {
+      "chrF_train_muestra_60": 13.09,
+      "chrF_test_kch_es": 20.2,
+      "chrF_test_es_kch": 35.92
+    }
+  }
+}

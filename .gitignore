@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Datos crudos / grandes
+data/raw/*.pdf
+data/raw/*.PDF
+data/interim/*.png
+data/interim/*.jpg
+
+# ML
+*.pt
+*.bin
+*.safetensors
+runs/
+checkpoints/
+
+# Config local
+.env
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Frontend (Vite/React)
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+
+# Docs de trabajo del plan (los .md del plan se versionan)
+
+# Generados / reproducibles (NO versionar)
+data/processed/rag/index.pkl
+data/eval/exp6/adapter/
+.pytest_cache/
+.eval_tmp/

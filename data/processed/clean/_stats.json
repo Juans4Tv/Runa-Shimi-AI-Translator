@@ -1,0 +1,14 @@
+{
+  "kichwa_castellano": {
+    "before": 2031,
+    "after": 2030,
+    "removed_empty": 0,
+    "removed_dup": 1
+  },
+  "castellano_kichwa": {
+    "before": 2756,
+    "after": 2755,
+    "removed_empty": 0,
+    "removed_dup": 1
+  }
+}

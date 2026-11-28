@@ -1,0 +1,33 @@
+=== ACIERTOS ===
+  mancha  ->  del rostro o paño: mirka
+  emperrado  ->  llumi, llumiyashka
+  puente  ->  chaka
+  barba  ->  sunka
+  cosecha  ->  pallay
+  reglamento  ->  kamachiy
+  abandonar  ->  sakina, hichuna, shitana
+  corte del cabello  ->  rutuchikuy, rutuy. cortesía, dirijida a las mujeres, expr. mikya
+  época  ->  mita, pacha
+  reunir  ->  tantachina
+  dios  ->  achillik-yaya
+  alargar  ->  suniyachina
+  cortapelos  ->  tsikaru, akcha shuwa
+  además  ->  ashtawan
+  mosquearse  ->  intuna
+
+=== ERRORES ===
+  mancha  ->  pred=del rostro o paño: mirka | ref=tiílla, mapa
+  mancha  ->  pred=del rostro o paño: mirka | ref=mapa, tiklla
+  dios  ->  pred=achillik-yaya | ref=dios de los incas: wirakucha, pachakamak
+  dios  ->  pred=achillik-yaya | ref=dios familiar: waka
+  chamburo  ->  pred=champuru | ref=pequeño: chilliwakan
+  traer  ->  pred=apamuna, pushamuna | ref=traer algo en la boca: amullimuna
+  sacerdote (principal del incario)  ->  pred=kushipata | ref=umu
+  reina soltera  ->  pred=reina casada: (<*quya, kuya | ref=ñusta
+  temor  ->  pred=expresión de temor: alalay, mamallaw | ref=manchay
+  cocina, objeto  ->  pred=cuarto de cocina: ninapata, yanunakilli | ref=yanuna
+  redondo, macizo esférico  ->  pred=(<*rumpu) | ref=rumpa
+  enero  ->  pred=<*kamay | ref=<*kamay. enfermarse, v. unkurina
+  enero  ->  pred=<*kamay | ref=persisten - temente: takyarina
+  ceja  ->  pred=cejas-pelos: ñawi millma | ref=ñawi pata
+  pasado  ->  pred=pasado mañana: mincha | ref=yallishka

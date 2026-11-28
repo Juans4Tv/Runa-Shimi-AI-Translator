@@ -1,0 +1,29 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Registro del corpus Runa Shimi de Caquiona",
+  "description": "Cada dato real de la variedad Caquiona/Runa Shimi. provenance debe ser 'caquiona'. Formato: src (runa shimi) y tgt (español) según direction.",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["id", "src", "tgt", "direction", "provenance"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "src": { "type": "string", "minLength": 1 },
+    "tgt": { "type": "string", "minLength": 1 },
+    "direction": { "enum": ["kch_es", "es_kch"] },
+    "provenance": { "const": "caquiona" },
+    "pos": { "type": "string" },
+    "meaning": { "type": "string" },
+    "example": { "type": "string" },
+    "source": { "type": "string" },
+    "context": { "type": "string" },
+    "certainty": { "enum": ["alta", "media", "baja"] },
+    "confidence": { "enum": ["alta", "media", "baja"] },
+    "clasificacion": { "type": "integer" },
+    "idioma_variedad": { "type": "string" },
+    "ortografia_original": { "type": "string" },
+    "community": { "type": "string" },
+    "validator": { "type": "string" },
+    "consent": { "type": "string" },
+    "notes": { "type": "string" }
+  }
+}

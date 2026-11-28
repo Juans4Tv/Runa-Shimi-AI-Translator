@@ -1,0 +1,18 @@
+{
+  "total": 5500,
+  "por_fenomeno": {
+    "combos": 4646,
+    "plural": 389,
+    "flexion_verbal": 32,
+    "negacion": 7,
+    "interrogativa": 26,
+    "caso": 200,
+    "numeral": 200
+  },
+  "n_tokens_fuera_vocab": 0,
+  "tokens_fuera_vocab": [],
+  "n_contaminacion": 0,
+  "contaminacion": [],
+  "duplicados": 0,
+  "descartados": 16
+}

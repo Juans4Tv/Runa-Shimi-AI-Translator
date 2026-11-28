@@ -1,0 +1,16 @@
+{
+  "nota": "Solo kichwa_ecuador. Ninguna parte se etiqueta como Caquiona.",
+  "parte_A_formas_flexionadas": {
+    "n": 3365,
+    "raices_distintas": 942,
+    "raiz_en_lexico_pct": 100.0
+  },
+  "parte_B_oraciones": {
+    "n": 167,
+    "fuente": "RK ANEXO 4 (fraseario) + curados verificados de Gramática Yunga y RK"
+  },
+  "parte_C_heldout": {
+    "es_kch": 320,
+    "kch_es": 307
+  }
+}

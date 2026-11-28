@@ -1,0 +1,35 @@
+{
+  "generated_by": "src/inventory.py",
+  "schema_version": "1.0",
+  "total_documents": 3,
+  "total_pages": 545,
+  "documents": {
+    "RK_diccionario_kichwa_castellano.pdf": {
+      "file": "RK_diccionario_kichwa_castellano.pdf",
+      "size_bytes": 7917315,
+      "sha256": "7af8df1a1302c179cf22a45e4d660330f7482e03d92b19acb419dd6bd72b3857",
+      "pages": 262,
+      "text_layer": true,
+      "provenance": "kichwa_ecuador",
+      "role": "referencia/transferencia"
+    },
+    "diccionario-castellano-kichwa-alki.pdf": {
+      "file": "diccionario-castellano-kichwa-alki.pdf",
+      "size_bytes": 28435036,
+      "sha256": "610cd21df17edc038965538a13c92e58fcb1b28df31c7174108f6bd97ffb53c8",
+      "pages": 103,
+      "text_layer": false,
+      "provenance": "kichwa_ecuador",
+      "role": "referencia/transferencia"
+    },
+    "Gramatica-kichwa-Raul-Yunga.pdf": {
+      "file": "Gramatica-kichwa-Raul-Yunga.pdf",
+      "size_bytes": 29357973,
+      "sha256": "fe453d9a04908ac0fd6105b2f9d1307d8169c200481c4382f6b6e0dafe8951ea",
+      "pages": 180,
+      "text_layer": false,
+      "provenance": "kichwa_ecuador",
+      "role": "referencia/transferencia"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+25
+1. 1. 3. Flexión de caso
+El sistema de casos en el qichwa se relaciona con términos o frases nominales, dentro
+de la estructura sintagmática se halla cumpliendo diversas funciones como: CD, CI, CC
+o complemento nominal. Cada uno de estos monemas señalan diversas funciones y sig-
+nificados, pero aquí no señalamos todos ellos, sino uno solo de ellos. Para mayores
+datos ver Potosí (2004).
+i) Relación nominal (en frase nominal)
+-pa, pertenencia: Runa-pa yuyaykuna, llama-pa aycha, wawa-pa pukllana.
+ii) Relación verbal (en sintagma verbal)
+Ver parte del sintagma verbal.
+-ta, CD:
+Wawa-ta kuyani.
+-pak (<*paq), CI: Yaya-pak-mi wakaychini.
+-kama, CC:
+Quito-kama paktamurkakuna.
+-man, CC:
+Pakcha-man chayamunki.
+-manta, CC:
+Mayu-manta shamuni.
+-pi, CC:
+Raymi Pampa-pi tushunchik.
+-pura, CC:
+Wawa-pura pukllan.
+-rayku, CC:
+Unkuy-rayku wañurka.
+-shina, CC:
+Amawta-shina kawsan.
+-wan, CC:
+Apu-wan rimanchik.
+1. 2. Derivación nominal 
+a) A partir de raíces nominales
+Para la formación o derivación de nombres (adjetivos) tenemos los siguientes mone-
+mas:
+-yuk (<*yuq), posesivo:
+wasi-yuk
+*-nak (<*nnaq), privativo:
+wasi-nak 
+-ntin, inclusivo:
+chakra-ntin
+-sapa, aumentativo:
+uma-sapa
+-niki, de orden:
+shuk-niki, kimsa-niki
+En Ecuador, no se utiliza –nak (<*nnaq), en vez de ello  se antepone el adverbio mana:
+mana wasiyuk, sin casa.
+Apreciativos/valorativos
+-siki, habitual: 
+wakay-siki
+-ruku, valorativo: 
+suni-ruku
+*-cha, afectivo: 
+wasi-cha, wawa-cha
+-lla, afectivo: 
+mama-lla, wawa-lla, kusa-lla
+En la Amazonía del Ecuador, el afectivo -cha se presenta como –chu: wawki-chu, papa-
+chu: También en el dialecto qichwa ecuatoriano (igual que en otras variedades del qichwa
+general) se usa  el monema –ku (<*-cu) del castellano: mama-ku, wawa-ku, wasi-ku.

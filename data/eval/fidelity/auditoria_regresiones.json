@@ -1,0 +1,164 @@
+{
+  "n": 14,
+  "por_causa": {
+    "SUF": 8,
+    "OTRO": 5,
+    "COMP": 1
+  },
+  "regresiones": [
+    {
+      "direction": "kch_es",
+      "idx": 8,
+      "src": "Yapata rukuyakunki",
+      "ref": "Estás envejeciendo demasiado",
+      "antes": 26.9,
+      "despues": 6.1,
+      "pred_antes": "demasiado, mucho, muy (-ta=acusativo/CD) rukuyakunki",
+      "pred_despues": "aumentar rukuyakunki",
+      "causa": "SUF"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 21,
+      "src": "Inti, kanpa kawsaypi achikyachun",
+      "ref": "que el sol ilumine en tu vida (saludo antiguo)",
+      "antes": 20.4,
+      "despues": 13.7,
+      "pred_antes": "inti, Tú, usted (-pa=genitivo/de) vida (-pi=en (locativo)) brillar (-chun=subordinante (para que))",
+      "pred_despues": "inti de Tú en vida brillar",
+      "causa": "SUF"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 26,
+      "src": "Ñami tikramuni",
+      "ref": "ya estoy de regreso",
+      "antes": 21.3,
+      "despues": 11.5,
+      "pred_antes": "ya, al instante (-mi=evidencia constatativa) retornar, regresar, volver (-ni=1ª persona presente)",
+      "pred_despues": "ya retornar",
+      "causa": "SUF"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 39,
+      "src": "Ñami punchayakun",
+      "ref": "ya está aclarando el día",
+      "antes": 12.2,
+      "despues": 6.3,
+      "pred_antes": "ya, al instante (-mi=evidencia constatativa) punchayakun",
+      "pred_despues": "ya punchayakun",
+      "causa": "SUF"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 40,
+      "src": "Ñami chishiyakun",
+      "ref": "ya está atardeciendo",
+      "antes": 15.8,
+      "despues": 7.9,
+      "pred_antes": "ya, al instante (-mi=evidencia constatativa) chishiyakun",
+      "pred_despues": "ya chishiyakun",
+      "causa": "SUF"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 44,
+      "src": "Kay chika intim",
+      "ref": "es esta hora (señalando el suelo o el cielo)",
+      "antes": 13.9,
+      "despues": 6.9,
+      "pred_antes": "este, esta, esto Verdad, cierto intim",
+      "pred_despues": "este Verdad intim",
+      "causa": "OTRO"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 45,
+      "src": "Kay chika punchawmi",
+      "ref": "es esta hora (señalando el suelo o el cielo)",
+      "antes": 15.0,
+      "despues": 8.8,
+      "pred_antes": "este, esta, esto Verdad, cierto punchawmi",
+      "pred_despues": "este Verdad punchawmi",
+      "causa": "OTRO"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 46,
+      "src": "Pacha yallirinllami",
+      "ref": "El tiempo pasa sin detenerse",
+      "antes": 15.8,
+      "despues": 9.6,
+      "pred_antes": "mundo, espacio, naturaleza; ecosistema yallirinllami",
+      "pred_despues": "mundo yallirinllami",
+      "causa": "OTRO"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 72,
+      "src": "shamukpika rishun",
+      "ref": "iremos cuando venga",
+      "antes": 17.2,
+      "despues": 10.4,
+      "pred_antes": "venir. Maypi kash pa kutin tikramuna (-kpi=cuando (subordinante temporal); -ka=marca de tema) ir, viajar (-shun=1ª plural futuro)",
+      "pred_despues": "venir ir",
+      "causa": "SUF"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 88,
+      "src": "tukurikun",
+      "ref": "está terminándose",
+      "antes": 13.2,
+      "despues": 7.7,
+      "pred_antes": "fin, culminación (-ku=medio-pasivo/reflexivo; -n=3ª persona presente)",
+      "pred_despues": "fin, culminación",
+      "causa": "COMP"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 94,
+      "src": "Chumpillina",
+      "ref": "ceñirse con la faja",
+      "antes": 37.3,
+      "despues": 5.6,
+      "pred_antes": "ceñirse",
+      "pred_despues": "chumpillina",
+      "causa": "OTRO"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 120,
+      "src": "shuyay",
+      "ref": "¡Espera!",
+      "antes": 37.9,
+      "despues": 31.2,
+      "pred_antes": "esperanza",
+      "pred_despues": "esperar, aguardar",
+      "causa": "OTRO"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 129,
+      "src": "Wiwakunami wañushka",
+      "ref": "Se han muerto los animales",
+      "antes": 21.2,
+      "despues": 11.8,
+      "pred_antes": "s. animal (-kuna=plural; -mi=evidencia constatativa) s. mortecina",
+      "pred_despues": "domesticar mortecina",
+      "causa": "SUF"
+    },
+    {
+      "direction": "kch_es",
+      "idx": 134,
+      "src": "Yachakuk wawakunaka sumaktami tushun",
+      "ref": "Los estudiantes bailan hermoso",
+      "antes": 19.6,
+      "despues": 10.4,
+      "pred_antes": "alum no, aprendiz, estudiante niño, bebé. Wachashkalla runa (-kuna=plural; -ka=marca de tema) bello, bonito, lindo, precioso, delicioso, distinguido (-ta=acusativo/CD; -mi=evidencia constatativa) tushun",
+      "pred_despues": "alum no niño bello tushun",
+      "causa": "SUF"
+    }
+  ]
+}

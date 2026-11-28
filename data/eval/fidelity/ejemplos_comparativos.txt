@@ -1,0 +1,187 @@
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+EJEMPLOS COMPARATIVOS ANTES vs DESPUÉS (Fase 8/11)
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+
+--- kch_es ---
+▲ chrF 10.5->100.0 | src: Miku-sha nini
+     ref: quiero comer
+     ant: miku-sha decir (-ni=1ª persona presente)
+     des: quiero comer | conf 0.8
+▲ chrF 8.0->92.4 | src: tushuy
+     ref: baila
+     ant: danza
+     des: bailar | conf 0.8
+▲ chrF 26.1->96.8 | src: Ñami pakarin
+     ref: ya amanece
+     ant: ya, al instante (-mi=evidencia constatativa)
+     des: ya amanecer | conf 0.8
+▲ chrF 8.0->59.4 | src: ama tushuychu
+     ref: no bailes
+     ant: no tushuychu
+     des: no bailar | conf 0.9
+▲ chrF 40.5->91.8 | src: Haku urayman
+     ref: vámos hacia abajo
+     ant: Vámos abajo (-man=hacia (alativo))
+     des: Vámos hacia abajo | conf 0.9
+▲ chrF 19.5->64.1 | src: Ñami puñunayan
+     ref: Ya tengo ganas de dormir
+     ant: ya, al instante (-mi=evidencia constatativa)
+     des: ya ganas de dormir | conf 0.8
+▲ chrF 16.2->59.7 | src: Ñukaka chuchita mikusha nisha
+     ref: Yo querré comer pollo
+     ant: yo (-ka=marca de tema) pollo, polluelo (-ta=
+     des: querré comer | conf 0.8
+▲ chrF 16.2->59.0 | src: Rima-sha ninkichik
+     ref: (ustedes) quieren hablar
+     ant: rima-sha decir (-nkichik=2ª persona plural p
+     des: quieren hablar | conf 0.8
+▲ chrF 17.1->59.7 | src: Ñukaka chuchita mikusha nini
+     ref: Yo quiero comer pollo
+     ant: yo (-ka=marca de tema) pollo, polluelo (-ta=
+     des: quiero comer | conf 0.8
+▲ chrF 10.5->49.8 | src: kunan rikunki
+     ref: ¡Ahora verás!
+     ant: ahora, hoy, actual ver, mirar, ob servar. Ña
+     des: ahora ver | conf 0.9
+▲ chrF 19.9->57.9 | src: ñami rinayan
+     ref: ya me da ganas de irme
+     ant: ya, al instante (-mi=evidencia constatativa)
+     des: ya ganas de ir | conf 0.8
+▲ chrF 23.8->61.8 | src: Ñami mikunayan
+     ref: Ya tengo ganas de comer
+     ant: ya, al instante (-mi=evidencia constatativa)
+     des: ya ganas de comer | conf 0.8
+· chrF 7.6->7.6 | src: ¿Ñachu shamunki?
+     ref: ¿ya vienes)
+     ant: ¿ñachu shamunki?
+     des: ¿ñachu shamunki? | conf 0.2
+· chrF 5.0->5.0 | src: ¿Ñachu rikunki?
+     ref: ¿ya te vas?
+     ant: ¿ñachu rikunki?
+     des: ¿ñachu rikunki? | conf 0.2
+· chrF 5.7->5.7 | src: ¿Ñachu purikunki?
+     ref: ¿ya estás caminando?
+     ant: ¿ñachu purikunki?
+     des: ¿ñachu purikunki? | conf 0.2
+· chrF 7.7->7.7 | src: ¿Ñachu muyumunki?
+     ref: ¿ya vienes de cuidar (chakra)?
+     ant: ¿ñachu muyumunki?
+     des: ¿ñachu muyumunki? | conf 0.2
+· chrF 4.7->4.7 | src: ¿Ñachu tikramunki?
+     ref: ¿ya estás de regreso?
+     ant: ¿ñachu tikramunki?
+     des: ¿ñachu tikramunki? | conf 0.2
+· chrF 6.4->6.4 | src: ¿Ñachu rurakunki?
+     ref: ¿ya estás trabajando?
+     ant: ¿ñachu rurakunki?
+     des: ¿ñachu rurakunki? | conf 0.2
+· chrF 5.3->5.3 | src: ¿Ñachu llamkakunki?
+     ref: ¿ya estás trabajando?
+     ant: ¿ñachu llamkakunki?
+     des: ¿ñachu llamkakunki? | conf 0.2
+· chrF 7.5->7.6 | src: Wasiyuk, ¿kaypichu kanki?
+     ref: ¿estás aquí dueño de casa?
+     ant: wasiyuk, ¿kaypichu kanki?
+     des: wasiyuk ¿kaypichu kanki? | conf 0.2
+▼ chrF 37.3->5.6 | src: Chumpillina
+     ref: ceñirse con la faja
+     ant: ceñirse
+     des: chumpillina | conf 0.2
+▼ chrF 26.9->6.1 | src: Yapata rukuyakunki
+     ref: Estás envejeciendo demasiado
+     ant: demasiado, mucho, muy (-ta=acusativo/CD) ruk
+     des: aumentar rukuyakunki | conf 0.5
+▼ chrF 21.3->11.5 | src: Ñami tikramuni
+     ref: ya estoy de regreso
+     ant: ya, al instante (-mi=evidencia constatativa)
+     des: ya retornar | conf 0.8
+▼ chrF 21.2->11.8 | src: Wiwakunami wañushka
+     ref: Se han muerto los animales
+     ant: s. animal (-kuna=plural; -mi=evidencia const
+     des: domesticar mortecina | conf 0.9
+▼ chrF 19.6->10.4 | src: Yachakuk wawakunaka sumaktami tush
+     ref: Los estudiantes bailan hermoso
+     ant: alum no, aprendiz, estudiante niño, bebé. Wa
+     des: alum no niño bello tushun | conf 0.7
+
+--- es_kch ---
+▲ chrF 0.0->56.2 | src: baila
+     ref: tushuy
+     ant: baila
+     des: tushuna | conf 1.0
+▲ chrF 13.0->69.0 | src: Aquí vivo seis años
+     ref: sukta watatami kaypi kawsani
+     ant: quí vivo sukta ños
+     des: kaypi kawsana sukta wata | conf 1.0
+▲ chrF 8.3->49.5 | src: ya amanece
+     ref: Ñami pakarin
+     ant: a manece
+     des: ya mismo: ñalla pakarina | conf 1.0
+▲ chrF 0.0->41.2 | src: ¡qué frío!
+     ref: Achachay
+     ant: ¡qué frío!
+     des: ¡qué chiri, expre sión de frío: achachay | conf 0.4
+▲ chrF 4.1->41.4 | src: qué bonita
+     ref: sumaklla
+     ant: qué bonita
+     des: qué kuyaylla, sumak | conf 0.4
+▲ chrF 6.6->43.0 | src: ya está atardeciendo
+     ref: Ñami chishiyakun
+     ant: a está tardeciendo
+     des: ya mismo: ñalla está chishiyana | conf 0.6
+▲ chrF 5.7->37.5 | src: ayúdame por favor
+     ref: yanapawanki
+     ant: yúdame por favor
+     des: ayúdame por yanapana | conf 0.47
+▲ chrF 1.8->31.9 | src: bailen
+     ref: tushuychik
+     ant: bailen
+     des: tushuna | conf 0.6
+▲ chrF 9.9->39.8 | src: no bailes
+     ref: ama tushuychu
+     ant: ama, mana bailes
+     des: ama, mana tushuna | conf 0.8
+▲ chrF 4.9->33.7 | src: ya está anocheciendo
+     ref: Ñami tutayakun
+     ant: a está nocheciendo
+     des: ya mismo: ñalla está tutayana | conf 0.6
+▲ chrF 15.3->42.7 | src: El tiempo pasa sin detenerse
+     ref: Pacha yallirinllami
+     ant:  pacha pasa sin tenerse
+     des: el pacha yallina sin shayana | conf 0.68
+▲ chrF 9.3->34.8 | src: Él desea que tú escribas
+     ref: Payka Kan killkachun munan
+     ant: pay sea  kan escribas
+     des: pay munana que kan killkana, escribir en nud | conf 0.84
+· chrF 6.0->6.0 | src: ¿ya vienes)
+     ref: ¿Ñachu shamunki?
+     ant: ¿ya vienes)
+     des: ¿ya vienes) | conf 0.2
+· chrF 3.8->3.8 | src: ¿ya te vas?
+     ref: ¿Ñachu rikunki?
+     ant: ¿ya te vas?
+     des: ¿ya te vas? | conf 0.2
+· chrF 6.1->6.1 | src: ¿ya estás caminando?
+     ref: ¿Ñachu purikunki?
+     ant: ¿ya estás caminando?
+     des: ¿ya estás caminando? | conf 0.2
+· chrF 11.5->11.4 | src: ¿ya vienes de cuidar (chakra)?
+     ref: ¿Ñachu muyumunki?
+     ant: ¿ya vienes  kamana, rikuna (chakra)?
+     des: ¿ya wiksa de kamana, rikuna (chakra)? | conf 0.44
+· chrF 5.0->4.8 | src: ¿ya estás de regreso?
+     ref: ¿Ñachu tikramunki?
+     ant: ¿ya estás  regreso?
+     des: ¿ya estás de regreso? | conf 0.2
+· chrF 9.9->7.5 | src: vámos adelante (espacio plano)
+     ref: Haku kinrayman
+     ant: vámos ñawpak (espacio plano)
+     des: vámos ñawparina pacha, exterior: hawa pacha, | conf 0.4
+· chrF 1.5->1.5 | src: vámos conmigo
+     ref: Haku ñukawan
+     ant: vámos conmigo
+     des: vámos conmigo | conf 0.2
+· chrF 10.5->10.5 | src: hola, ¿que tal?, ¿cómo estás?
+     ref: Imanalla
+     ant: hola, ¿que tal?, ¿cómo estás?
+     des: hola, ¿que tal?, ¿cómo estás? | conf 0.2

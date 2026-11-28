@@ -1,0 +1,77 @@
+{
+  "total": 5000,
+  "por_fenomeno": {
+    "combos": 4345,
+    "plural": 414,
+    "caso": 100,
+    "numeral": 136,
+    "flexion_verbal": 4,
+    "negacion": 1
+  },
+  "n_tokens_fuera_vocab": 55,
+  "tokens_fuera_vocab": [
+    [
+      "ñankuna",
+      "ñankuna"
+    ],
+    [
+      "umukuna",
+      "umukuna"
+    ],
+    [
+      "apukuna",
+      "apukuna"
+    ],
+    [
+      "isikuna",
+      "isikuna"
+    ],
+    [
+      "usakuna",
+      "usakuna"
+    ],
+    [
+      "alakuna",
+      "alakuna"
+    ],
+    [
+      "uhukuna",
+      "llama uhukuna"
+    ],
+    [
+      "uhukuna",
+      "uhukuna"
+    ],
+    [
+      "kuykuna",
+      "kuykuna"
+    ],
+    [
+      "ayakuna",
+      "ayakuna"
+    ],
+    [
+      "ukakuna",
+      "ukakuna"
+    ],
+    [
+      "urukuna",
+      "urukuna"
+    ],
+    [
+      "ilakuna",
+      "ilakuna"
+    ],
+    [
+      "apikuna",
+      "apikuna"
+    ],
+    [
+      "iwakuna",
+      "iwakuna"
+    ]
+  ],
+  "n_contaminacion_167": 5,
+  "duplicados_con_500": 0,
+  "nota": "provenance=sintetico; jamás caquiona/yanacona; reglas P1-P7 documentadas (Exp5A)."
+}

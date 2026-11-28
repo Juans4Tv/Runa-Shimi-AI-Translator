@@ -1,0 +1,100 @@
+{
+  "experimento": "Exp7 - composición con sintéticos",
+  "provenance": "sintetico (train seq2seq y aumento) + kichwa_ecuador (167 reales eval, nunca entrenadas); nunca caquiona/yanacona",
+  "sinteticas_train": 5500,
+  "reales_eval": 167,
+  "hist_kch_es": [
+    {
+      "epoch": 12,
+      "loss": 1.037,
+      "val_chrf": 34.39
+    },
+    {
+      "epoch": 13,
+      "loss": 1.012,
+      "val_chrf": 31.8
+    },
+    {
+      "epoch": 14,
+      "loss": 0.978,
+      "val_chrf": 35.08
+    }
+  ],
+  "hist_es_kch": [
+    {
+      "epoch": 12,
+      "loss": 0.856,
+      "val_chrf": 30.7
+    },
+    {
+      "epoch": 13,
+      "loss": 0.831,
+      "val_chrf": 33.38
+    },
+    {
+      "epoch": 14,
+      "loss": 0.794,
+      "val_chrf": 31.65
+    }
+  ],
+  "sobreajuste_generalizacion": {
+    "seq2seq_chrf_sinteticos_kch_es": 43.54,
+    "seq2seq_chrf_sinteticos_es_kch": 28.54,
+    "seq2seq_chrf_reales_kch_es": 19.06,
+    "seq2seq_chrf_reales_es_kch": 27.76
+  },
+  "resultados": {
+    "kch_es": {
+      "hybrid": {
+        "n": 167,
+        "bleu": 3.19,
+        "chrf2": 31.66,
+        "exact_match_pct": 0.0
+      },
+      "hybrid_sintetico": {
+        "n": 167,
+        "bleu": 3.19,
+        "chrf2": 31.66,
+        "exact_match_pct": 0.0
+      },
+      "seq2seq": {
+        "n": 167,
+        "bleu": 0.16,
+        "chrf2": 19.06,
+        "exact_match_pct": 0.0
+      },
+      "ensamble": {
+        "n": 167,
+        "bleu": 0.16,
+        "chrf2": 19.06,
+        "exact_match_pct": 0.0
+      }
+    },
+    "es_kch": {
+      "hybrid": {
+        "n": 167,
+        "bleu": 2.27,
+        "chrf2": 23.82,
+        "exact_match_pct": 0.0
+      },
+      "hybrid_sintetico": {
+        "n": 167,
+        "bleu": 2.32,
+        "chrf2": 24.81,
+        "exact_match_pct": 0.0
+      },
+      "seq2seq": {
+        "n": 167,
+        "bleu": 0.0,
+        "chrf2": 27.76,
+        "exact_match_pct": 0.0
+      },
+      "ensamble": {
+        "n": 167,
+        "bleu": 0.0,
+        "chrf2": 27.76,
+        "exact_match_pct": 0.0
+      }
+    }
+  }
+}

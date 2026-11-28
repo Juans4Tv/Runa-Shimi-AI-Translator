@@ -1,0 +1,38 @@
+{
+  "A_flexionadas_hybrid": {
+    "n": 3365,
+    "bleu": 75.01,
+    "chrf2": 88.61,
+    "exact_match_pct": 70.52
+  },
+  "A_flexionadas_baseline": {
+    "n": 3365,
+    "bleu": 0.0,
+    "chrf2": 14.99,
+    "exact_match_pct": 0.0
+  },
+  "B_oraciones_kch_es_hybrid": {
+    "n": 167,
+    "bleu": 3.31,
+    "chrf2": 31.68,
+    "exact_match_pct": 0.0
+  },
+  "B_oraciones_es_kch_hybrid": {
+    "n": 167,
+    "bleu": 2.27,
+    "chrf2": 23.82,
+    "exact_match_pct": 0.0
+  },
+  "C_heldout_es_kch_hybrid": {
+    "n": 320,
+    "bleu": 85.52,
+    "chrf2": 89.63,
+    "exact_match_pct": 85.0
+  },
+  "C_heldout_kch_es_hybrid": {
+    "n": 307,
+    "bleu": 78.86,
+    "chrf2": 85.64,
+    "exact_match_pct": 78.83
+  }
+}

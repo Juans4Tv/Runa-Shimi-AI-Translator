@@ -1,0 +1,18 @@
+{
+  "total": 500,
+  "por_fenomeno": {
+    "combos": 175,
+    "plural": 100,
+    "flexion_verbal": 32,
+    "negacion": 5,
+    "interrogativa": 24,
+    "caso": 100,
+    "numeral": 64
+  },
+  "tokens_fuera_vocab": [],
+  "n_tokens_fuera_vocab": 0,
+  "contaminacion_167": [],
+  "n_contaminacion": 0,
+  "duplicados": 0,
+  "nota": "provenance=sintetico; jamás caquiona/yanacona/humano. No modifica el dataset original."
+}

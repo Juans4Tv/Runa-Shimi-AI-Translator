@@ -1,0 +1,56 @@
+34
+f) Det. Indef.
+N
+Wakin
+atallpa
+Shuktak
+runa
+g) Det. Num.
+N
+Kanchis
+llama
+Ishkay
+yura
+h) Det. Cant.
+N
+Asha
+muti
+Achka
+puyu
+i) Det. Ord.
+N
+Shukniki 
+pata
+Sullka
+churo
+2.2. Sintagma Verbal
+El sintagma verbal se caracteriza por llevar como núcleo el verbo conjugado (V) y ex-
+pansiones denominadas complementos: directo (CD), indirecto (CI) o circunstancial
+(CC); el mismo sujeto se torna un complemento de manera discontinua y explícita. Cada
+uno de estos complementos forman el sintagma verbal cuyo núcleo es el verbo como
+ya hemos dichos líneas arriba, conjugado en los tres tiempos básicos: presente, pasado
+y futuro (ver flexión verbal de tiempo, número y persona, monemática verbal 1).
+2.3 Los Complementos
+Los complementos del verbo son: CD, CI, CC (y el sujeto).
+a) Sujeto
+Es la explicitación doble la misma que se manifiesta en la desinencia verbal de persona,
+puede ser representada por los pronombres, sustantivos o una estructura que cumpla
+la función de núcleo. El sujeto no lleva ninguna marca o monema especial indicador de
+dicha función (excepto los delimitadores).
+S
+V
+Ñuka 
+yuya-ni.
+Kan 
+tushu-nki.
+Allkumi 
+waka-n.
+b) CD
+Éste se presenta aglutinado con el monema –ta y con verbos transitivos
+Sara-ta tarpunki.
+Muti-ta yanuni.
+c) CI
+Este complemento aparece marcado mediante tres monemas: -man, -pak, -ta:
+Wawa-man tantata kunchik.
+Wawa-pak-mi chumpita awankichik.
+Mishukuna-ta allpatami kichunchik.

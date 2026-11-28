@@ -1,0 +1,245 @@
+{
+  "provenance": "kichwa_ecuador",
+  "model": "google/mt5-small (caché HF)",
+  "n_oraciones": 167,
+  "vram": {
+    "model_params_M": 300.2,
+    "max_mem_allocated_MB": 2778.3
+  },
+  "resultados": {
+    "kch_es": {
+      "metrics": {
+        "baseline": {
+          "n": 167,
+          "bleu": 2.69,
+          "chrf2": 19.31,
+          "exact_match_pct": 0.0
+        },
+        "hybrid": {
+          "n": 167,
+          "bleu": 3.19,
+          "chrf2": 31.66,
+          "exact_match_pct": 0.0
+        },
+        "rag_gen": {
+          "n": 167,
+          "bleu": 0.0,
+          "chrf2": 15.93,
+          "exact_match_pct": 0.0
+        }
+      },
+      "coverage": {
+        "baseline": {
+          "src_tokens": 328,
+          "src_covered": 65,
+          "coverage": 19.82,
+          "tgt_tokens": 537,
+          "tgt_covered": 131,
+          "tgt_coverage": 24.39
+        },
+        "hybrid": {
+          "src_tokens": 328,
+          "src_covered": 65,
+          "coverage": 19.82,
+          "tgt_tokens": 537,
+          "tgt_covered": 131,
+          "tgt_coverage": 24.39
+        },
+        "rag_gen": {
+          "src_tokens": 328,
+          "src_covered": 65,
+          "coverage": 19.82,
+          "tgt_tokens": 537,
+          "tgt_covered": 131,
+          "tgt_coverage": 24.39
+        }
+      },
+      "latency_ms_avg_rag": 123.1
+    },
+    "es_kch": {
+      "metrics": {
+        "baseline": {
+          "n": 167,
+          "bleu": 2.01,
+          "chrf2": 23.54,
+          "exact_match_pct": 0.0
+        },
+        "hybrid": {
+          "n": 167,
+          "bleu": 2.27,
+          "chrf2": 23.82,
+          "exact_match_pct": 0.0
+        },
+        "rag_gen": {
+          "n": 167,
+          "bleu": 0.02,
+          "chrf2": 10.94,
+          "exact_match_pct": 0.0
+        }
+      },
+      "coverage": {
+        "baseline": {
+          "src_tokens": 537,
+          "src_covered": 131,
+          "coverage": 24.39,
+          "tgt_tokens": 328,
+          "tgt_covered": 65,
+          "tgt_coverage": 19.82
+        },
+        "hybrid": {
+          "src_tokens": 537,
+          "src_covered": 131,
+          "coverage": 24.39,
+          "tgt_tokens": 328,
+          "tgt_covered": 65,
+          "tgt_coverage": 19.82
+        },
+        "rag_gen": {
+          "src_tokens": 537,
+          "src_covered": 131,
+          "coverage": 24.39,
+          "tgt_tokens": 328,
+          "tgt_covered": 65,
+          "tgt_coverage": 19.82
+        }
+      },
+      "latency_ms_avg_rag": 103.8
+    }
+  },
+  "ejemplos": [
+    {
+      "direction": "kch_es",
+      "mejores": [
+        {
+          "src": "Payka Kan killkachun munarka",
+          "ref": "Él deseó que tú escribas",
+          "pred_rag": "<extra_id_0> = escribir.",
+          "chrF": 37.4
+        },
+        {
+          "src": "Payka Kan killkachun munan",
+          "ref": "Él desea que tú escribas",
+          "pred_rag": "<extra_id_0> = escribir.",
+          "chrF": 37.4
+        },
+        {
+          "src": "¿Ñachu rurakunki?",
+          "ref": "¿ya estás trabajando?",
+          "pred_rag": "<extra_id_0> estas referencias:",
+          "chrF": 36.2
+        },
+        {
+          "src": "papata mikunkichik",
+          "ref": "comerán papas",
+          "pred_rag": "<extra_id_0> yunkarak = papa.",
+          "chrF": 34.5
+        },
+        {
+          "src": "¿chayrak kawsakunkichu?",
+          "ref": "¿todavía vives? (después de largo tiempo",
+          "pred_rag": "<extra_id_0> = todavía.",
+          "chrF": 29.8
+        }
+      ],
+      "peores": [
+        {
+          "src": "Haku ñukawan",
+          "ref": "vámos conmigo",
+          "pred_rag": "<extra_id_0>.",
+          "chrF": 4.1
+        },
+        {
+          "src": "ninanta",
+          "ref": "¡Qué horror!",
+          "pred_rag": "<extra_id_0>.",
+          "chrF": 4.4
+        },
+        {
+          "src": "Achachay",
+          "ref": "¡qué frío!",
+          "pred_rag": "<extra_id_0>.",
+          "chrF": 5.1
+        },
+        {
+          "src": "atatay",
+          "ref": "¡Qué asco!",
+          "pred_rag": "<extra_id_0>:",
+          "chrF": 5.1
+        },
+        {
+          "src": "Ñukaka chuchita mikusha nisha",
+          "ref": "Yo querré comer pollo",
+          "pred_rag": "<extra_id_0> y",
+          "chrF": 5.9
+        }
+      ]
+    },
+    {
+      "direction": "es_kch",
+      "mejores": [
+        {
+          "src": "Se han muerto los animales",
+          "ref": "Wiwakunami wañushka",
+          "pred_rag": "<extra_id_0> = wañushka - ESPAÑOL",
+          "chrF": 43.0
+        },
+        {
+          "src": "ya me da ganas de irme",
+          "ref": "ñami rinayan",
+          "pred_rag": "<extra_id_0> = mishana = mishana",
+          "chrF": 42.5
+        },
+        {
+          "src": "reparta esta chicha",
+          "ref": "aswata rakiy",
+          "pred_rag": "<extra_id_0> = departamento.",
+          "chrF": 33.0
+        },
+        {
+          "src": "puedo hacerlo",
+          "ref": "Rurrai tucuni",
+          "pred_rag": "<extra_id_0>: puedo hacerlo",
+          "chrF": 27.7
+        },
+        {
+          "src": "comencemos a caminar",
+          "ref": "Puri-y kallarinchik",
+          "pred_rag": "<extra_id_0> a caminar",
+          "chrF": 27.5
+        }
+      ],
+      "peores": [
+        {
+          "src": "¿viene mamá?",
+          "ref": "mamachu shamun",
+          "pred_rag": "<extra_id_0>.",
+          "chrF": 3.8
+        },
+        {
+          "src": "¿viene mamá?",
+          "ref": "mama shamunchu",
+          "pred_rag": "<extra_id_0>.",
+          "chrF": 3.8
+        },
+        {
+          "src": "vámos conmigo",
+          "ref": "Haku ñukawan",
+          "pred_rag": "<extra_id_0>.",
+          "chrF": 4.4
+        },
+        {
+          "src": "estoy haciendo dormir",
+          "ref": "puñuchikuni",
+          "pred_rag": "<extra_id_0>.",
+          "chrF": 4.4
+        },
+        {
+          "src": "vendrá tal vez",
+          "ref": "shamunkacha",
+          "pred_rag": "<extra_id_0>.",
+          "chrF": 4.4
+        }
+      ]
+    }
+  ]
+}

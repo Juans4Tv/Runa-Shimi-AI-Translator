@@ -1,0 +1,16 @@
+{
+  "kichwa_castellano": {
+    "entries": 2031,
+    "with_pos": 2016,
+    "with_phonetic": 2031,
+    "with_gloss": 2003,
+    "with_examples": 1941,
+    "with_synonyms": 755,
+    "total_examples": 5073
+  },
+  "castellano_kichwa": {
+    "entries": 2756,
+    "with_pos": 2756,
+    "with_translations": 2756
+  }
+}

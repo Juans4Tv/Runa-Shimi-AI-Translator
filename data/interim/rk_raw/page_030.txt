@@ -1,0 +1,35 @@
+32
+Shamu-pa-y, ven, por favor.
+Tiyari-pa-y, por favor, siéntate.
+2. 5. Derivación Verbal a partir de raíces nominales
+Estos monemas se ligan a ciertos nombres para conformar verbos.
+-chi (<*-cha) factivo: wasi-chi-na.
+-lli: que cubre: chumpi-lli-na.
+-tuku: simulativo: runa-tuku-na.
+-ya: transformativo: rumi-ya-na.
+-y: verbalizador: yanta-na.
+III. Morfemas o monemas Delimitadores
+Se denominan delimitadores porque señalan el límite de una expansión primaria o se-
+cundaria; además se conocen como independientes porque pueden aparecer en el su-
+jeto, en el complemento o en el verbo.
+3. 1. Indicadores de modalidad
+-mi: evidencia constatativa: Wawa-mi kanchapi pukllan.
+-shi: citativo: Wawa-shi kanchapi pukllan.
+-cha: conjetural: Wawa-cha kanchapi pukllan.
+-chu: interrogativo: ¿Wawa-chu kanchapi pukllan?.
+3. 2. Conectores
+*-ri: reanudador: Wawa-ri, ¿maypitak pukllan?.
+-pash: aditivo: Wawa-pash kanchapimi pukllan.
+-tak (<*taq): contrastivo: Kanpa wawa-tak kanchapi pukllan, mana shuktak wawa.
+-rak (<*raq): continuativo: Wawa-rak kanchapi pukllanrakmi.
+-ña: discontinuativo: Wawa-ña kanchapimi pukllan.
+-lla: limitativo: Wawa-lla kanchapimi pukllan.
+3. 3. Enfáticos
+-ka (<*qa): Wawa-qa kanchapimi pukllan.
+*-puni: 
+allin-puni.
+-ya: 
+rishun-ya.
+-pacha: alli-pacha.
+-ari: 
+shamuy-ari.

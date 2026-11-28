@@ -1,0 +1,180 @@
+{
+  "provenance": "kichwa_ecuador",
+  "model": "facebook/nllb-200-distilled-600M",
+  "codigos": {
+    "kichwa_ecuador": "NO DISPONIBLE",
+    "usado_proxy": "quy_Latn (quechua ayacuchano, II-C)",
+    "espanol": "spa_Latn"
+  },
+  "incompatibilidad": "NLLB no incluye kichwa ecuatoriano (II-B); se usó quy_Latn (ayacuchano, II-C) como proxy. Este experimento NO valida NLLB para Yanakona ni para kichwa ecuatoriano; solo mide cero-shot con el código más cercano disponible.",
+  "n_oraciones": 167,
+  "vram_max_MB": 3531.7,
+  "resultados": {
+    "kch_es": {
+      "metrics": {
+        "nllb": {
+          "n": 167,
+          "bleu": 1.32,
+          "chrf2": 22.95,
+          "exact_match_pct": 0.0
+        },
+        "hybrid": {
+          "n": 167,
+          "bleu": 3.19,
+          "chrf2": 31.66,
+          "exact_match_pct": 0.0
+        }
+      },
+      "latency_ms_avg_nllb": 267.9,
+      "ejemplos": {
+        "mejores": [
+          {
+            "src": "Ñukaka correo electrónico hillaypimi imatapash willani",
+            "ref": "Yo comunico a través del correo electrónico",
+            "pred": "Ñukaka correo electrónico hillaypimi imatapash willani",
+            "chrF": 43.8
+          },
+          {
+            "src": "Kuri Sisa mashika paypa kuyashkata llamkakun",
+            "ref": "Kuri Sisa acaricia a su amado",
+            "pred": "Kuri Sisa hace mucho tiempo que la pareja está acostumbrada a llamkakun.",
+            "chrF": 29.5
+          },
+          {
+            "src": "Inti yachachikka Tungurahua markapimi llamkan",
+            "ref": "El profesor Inti trabaja en la provincia de Tungurahua",
+            "pred": "Inti enseñikka Tungurahua markapimi llamkan",
+            "chrF": 28.6
+          },
+          {
+            "src": "Payka shuk celular karurimaytami rantishka",
+            "ref": "Él ha adquirido un celular",
+            "pred": "Payka shuk celular karurimaytami rantishka",
+            "chrF": 26.7
+          },
+          {
+            "src": "Taxi antawapimi rirkani",
+            "ref": "Me fui en taxi",
+            "pred": "Un taxi en el centro de la ciudad de Rishikesh.",
+            "chrF": 25.3
+          }
+        ],
+        "peores": [
+          {
+            "src": "Achachay",
+            "ref": "¡qué frío!",
+            "pred": "Achachay",
+            "chrF": 0.0
+          },
+          {
+            "src": "tushuy",
+            "ref": "baila",
+            "pred": "tushuy",
+            "chrF": 0.0
+          },
+          {
+            "src": "kuyaylla",
+            "ref": "qué triste",
+            "pred": "¡Yaylla!",
+            "chrF": 0.0
+          },
+          {
+            "src": "ninanta",
+            "ref": "¡Qué horror!",
+            "pred": "Ninanta",
+            "chrF": 0.0
+          },
+          {
+            "src": "Yachayca allim",
+            "ref": "saber es bueno",
+            "pred": "Yachayca allim",
+            "chrF": 1.4
+          }
+        ]
+      }
+    },
+    "es_kch": {
+      "metrics": {
+        "nllb": {
+          "n": 167,
+          "bleu": 2.51,
+          "chrf2": 38.99,
+          "exact_match_pct": 0.0
+        },
+        "hybrid": {
+          "n": 167,
+          "bleu": 2.27,
+          "chrf2": 23.82,
+          "exact_match_pct": 0.0
+        }
+      },
+      "latency_ms_avg_nllb": 433.5,
+      "ejemplos": {
+        "mejores": [
+          {
+            "src": "¿estás bien?",
+            "ref": "¿Allillachu kanki?",
+            "pred": "¿Allinchu kanki?",
+            "chrF": 61.8
+          },
+          {
+            "src": "Llegaron dos mujeres",
+            "ref": "ishkay warmimi chayarka",
+            "pred": "Iskay warmikuna chayarqanku.",
+            "chrF": 47.2
+          },
+          {
+            "src": "ayúdame por favor",
+            "ref": "yanapawanki",
+            "pred": "Yanapayta munaspaqa, yanapaway.",
+            "chrF": 46.9
+          },
+          {
+            "src": "ven, entra, siéntate y descansa",
+            "ref": "Shamuy, yaykuy, tiyariy, samariy",
+            "pred": "Hamuychis, yaykunchis, tiyaychis, samarikunchis.",
+            "chrF": 41.4
+          },
+          {
+            "src": "¿cómo estás?",
+            "ref": "¿Imanallatak kanki?",
+            "pred": "¿Imaynatan kanki?",
+            "chrF": 41.1
+          }
+        ],
+        "peores": [
+          {
+            "src": "baila",
+            "ref": "tushuy",
+            "pred": "Baila  Baila",
+            "chrF": 0.0
+          },
+          {
+            "src": "¡Qué ardor!, ¡qué calor!",
+            "ref": "araray",
+            "pred": "¡Q'oñiq, q'oñiq, q'oñiq!",
+            "chrF": 0.0
+          },
+          {
+            "src": "bailen",
+            "ref": "tushuychik",
+            "pred": "Bailen bailen bailen bailen bailen bailen bailen bailen bailen bailen bailen bailen bailen bailen bailen bailen bailen bailen bailen bailen bailen",
+            "chrF": 0.5
+          },
+          {
+            "src": "bebamos, tomemos",
+            "ref": "Upyashun",
+            "pred": "Bebamos, tomemos, bebemos, tomemos, bebemos, tomemos, tomemos, tomemos, tomemos, bebemos, tomemos, tomemos, tomemos, tomemos, tomemos, tomemos, tomemos, bebemos, tomemos, tomemos, tomemos,",
+            "chrF": 0.8
+          },
+          {
+            "src": "vamos a comer (comeremos)",
+            "ref": "Haku mikushun",
+            "pred": "chaymanta, chaymanta, chaymanta, chaymanta, chaymanta, chaymanta, chaymanta, chaymanta, chaymanta, chaymanta, chaymanta, chaymanta, chaymanta, chaymanta, chaymanta, chaymanta, chaymanta, chaymanta, chaymanta, chaymanta, chaymanta,",
+            "chrF": 1.3
+          }
+        ]
+      }
+    }
+  }
+}

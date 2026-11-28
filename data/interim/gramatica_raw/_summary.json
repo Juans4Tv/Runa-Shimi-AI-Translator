@@ -1,0 +1,11 @@
+{
+  "source": "Gramatica-kichwa-Raul-Yunga.pdf",
+  "engine": "easyocr",
+  "pages_done": 180,
+  "total_pages": 180,
+  "dpi": 300,
+  "mean_conf": 0.8492,
+  "min_conf": 0.0,
+  "max_conf": 0.9572,
+  "elapsed_s": 625.4
+}

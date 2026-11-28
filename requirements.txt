@@ -1,0 +1,24 @@
+# Entorno: Python 3.12 (Windows)
+# Fase 0 - herramientas base
+PyMuPDF>=1.27
+pdf2image>=1.17
+pytesseract>=0.3.13
+PyYAML>=6.0
+
+# OCR (Fase 3)
+easyocr>=1.7.2
+
+# Procesamiento / datos
+numpy
+pandas
+
+# ML (Fases posteriores - no requerido para Fase 0-4)
+# torch
+# transformers
+# sentencepiece
+
+# API / interfaz (Fase 11)
+fastapi>=0.136
+uvicorn>=0.44
+httpx
+

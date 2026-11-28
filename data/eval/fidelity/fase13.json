@@ -1,0 +1,1051 @@
+{
+  "nota": "Auditoría automática heurística (chrF + solapamiento de contenido). No es revisión humana.",
+  "distribucion_A_B_C_D_E": {
+    "kch_es": {
+      "A": 7.8,
+      "B": 16.2,
+      "C": 13.2,
+      "D": 29.3,
+      "E": 33.5
+    },
+    "es_kch": {
+      "A": 1.2,
+      "B": 3.0,
+      "C": 1.2,
+      "D": 10.2,
+      "E": 84.4
+    }
+  },
+  "conserva_significado_pct": {
+    "kch_es": {
+      "A": 7.8,
+      "A+B": 24.0,
+      "A+B+C": 37.1
+    },
+    "es_kch": {
+      "A": 1.2,
+      "A+B": 4.2,
+      "A+B+C": 5.4
+    }
+  },
+  "matriz_confianza_vs_calidad": {
+    "0.0-0.4": {
+      "E": 83
+    },
+    "0.4-0.7": {
+      "E": 100,
+      "D": 10,
+      "B": 1,
+      "C": 1
+    },
+    "0.7-1.0": {
+      "C": 23,
+      "A": 15,
+      "D": 56,
+      "B": 31,
+      "E": 14
+    }
+  },
+  "mejores_30": [
+    {
+      "d": "kch_es",
+      "src": "Miku-sha nini",
+      "ref": "quiero comer",
+      "pred": "quiero comer",
+      "chrF": 100.0,
+      "clase": "A",
+      "ev": "alta",
+      "conf": 0.8
+    },
+    {
+      "d": "kch_es",
+      "src": "Ñami pakarin",
+      "ref": "ya amanece",
+      "pred": "ya amanecer",
+      "chrF": 96.8,
+      "clase": "A",
+      "ev": "alta",
+      "conf": 0.8
+    },
+    {
+      "d": "kch_es",
+      "src": "tushuy",
+      "ref": "baila",
+      "pred": "bailar",
+      "chrF": 92.4,
+      "clase": "A",
+      "ev": "alta",
+      "conf": 0.8
+    },
+    {
+      "d": "kch_es",
+      "src": "Haku urayman",
+      "ref": "vámos hacia abajo",
+      "pred": "Vámos hacia abajo",
+      "chrF": 91.8,
+      "clase": "A",
+      "ev": "alta",
+      "conf": 0.9
+    },
+    {
+      "d": "kch_es",
+      "src": "Ñami puñunayan",
+      "ref": "Ya tengo ganas de dormir",
+      "pred": "ya ganas de dormir",
+      "chrF": 64.1,
+      "clase": "A",
+      "ev": "alta",
+      "conf": 0.8
+    },
+    {
+      "d": "kch_es",
+      "src": "Kayka",
+      "ref": "¡ten, toma, he aquí!",
+      "pred": "toma, he aquí",
+      "chrF": 63.3,
+      "clase": "A",
+      "ev": "alta",
+      "conf": 1.0
+    },
+    {
+      "d": "kch_es",
+      "src": "Ñami mikunayan",
+      "ref": "Ya tengo ganas de comer",
+      "pred": "ya ganas de comer",
+      "chrF": 61.8,
+      "clase": "A",
+      "ev": "alta",
+      "conf": 0.8
+    },
+    {
+      "d": "kch_es",
+      "src": "rikupay",
+      "ref": "observe por favor",
+      "pred": "ver, mirar, ob servar por favor",
+      "chrF": 61.4,
+      "clase": "D",
+      "ev": "alta",
+      "conf": 0.8
+    },
+    {
+      "d": "kch_es",
+      "src": "Ñukaka chuchita mikusha nini",
+      "ref": "Yo quiero comer pollo",
+      "pred": "quiero comer",
+      "chrF": 59.7,
+      "clase": "A",
+      "ev": "alta",
+      "conf": 0.8
+    },
+    {
+      "d": "kch_es",
+      "src": "Ñukaka chuchita mikusha nisha",
+      "ref": "Yo querré comer pollo",
+      "pred": "querré comer",
+      "chrF": 59.7,
+      "clase": "A",
+      "ev": "alta",
+      "conf": 0.8
+    },
+    {
+      "d": "kch_es",
+      "src": "ama tushuychu",
+      "ref": "no bailes",
+      "pred": "no bailar",
+      "chrF": 59.4,
+      "clase": "A",
+      "ev": "alta",
+      "conf": 0.9
+    },
+    {
+      "d": "kch_es",
+      "src": "Rima-sha ninkichik",
+      "ref": "(ustedes) quieren hablar",
+      "pred": "quieren hablar",
+      "chrF": 59.0,
+      "clase": "A",
+      "ev": "alta",
+      "conf": 0.8
+    },
+    {
+      "d": "kch_es",
+      "src": "uyapay",
+      "ref": "escuche por favor",
+      "pred": "oir, escuchar, atender por favor",
+      "chrF": 58.8,
+      "clase": "A",
+      "ev": "alta",
+      "conf": 0.8
+    },
+    {
+      "d": "kch_es",
+      "src": "ñami rinayan",
+      "ref": "ya me da ganas de irme",
+      "pred": "ya ganas de ir",
+      "chrF": 57.9,
+      "clase": "A",
+      "ev": "alta",
+      "conf": 0.8
+    },
+    {
+      "d": "kch_es",
+      "src": "mikupay",
+      "ref": "coma por favor",
+      "pred": "comer, alimentarse por favor",
+      "chrF": 52.8,
+      "clase": "B",
+      "ev": "alta",
+      "conf": 0.8
+    },
+    {
+      "d": "es_kch",
+      "src": "ceñirse con la faja",
+      "ref": "Chumpillina",
+      "pred": "chumpillina con la chumpi",
+      "chrF": 69.5,
+      "clase": "E",
+      "ev": "media",
+      "conf": 0.7
+    },
+    {
+      "d": "es_kch",
+      "src": "qué triste",
+      "ref": "kuyaylla",
+      "pred": "qué kuyaylla, llakilla",
+      "chrF": 69.0,
+      "clase": "E",
+      "ev": "baja",
+      "conf": 0.6
+    },
+    {
+      "d": "es_kch",
+      "src": "Aquí vivo seis años",
+      "ref": "sukta watatami kaypi kawsani",
+      "pred": "kaypi kawsana sukta wata",
+      "chrF": 69.0,
+      "clase": "A",
+      "ev": "alta",
+      "conf": 1.0
+    },
+    {
+      "d": "es_kch",
+      "src": "baila",
+      "ref": "tushuy",
+      "pred": "tushuna",
+      "chrF": 56.2,
+      "clase": "A",
+      "ev": "alta",
+      "conf": 1.0
+    },
+    {
+      "d": "es_kch",
+      "src": "El profesor Inti trabaja en la provincia de Tungurahua",
+      "ref": "Inti yachachikka Tungurahua markapimi llamkan",
+      "pred": "el yachachik inti rurana, llamkana en la marka de tungurahua",
+      "chrF": 54.0,
+      "clase": "E",
+      "ev": "baja",
+      "conf": 0.47
+    },
+    {
+      "d": "es_kch",
+      "src": "ya amanece",
+      "ref": "Ñami pakarin",
+      "pred": "ya mismo: ñalla pakarina",
+      "chrF": 49.5,
+      "clase": "D",
+      "ev": "alta",
+      "conf": 1.0
+    },
+    {
+      "d": "es_kch",
+      "src": "ya está atardeciendo",
+      "ref": "Ñami chishiyakun",
+      "pred": "ya mismo: ñalla está chishiyana",
+      "chrF": 43.0,
+      "clase": "E",
+      "ev": "baja",
+      "conf": 0.6
+    },
+    {
+      "d": "es_kch",
+      "src": "El tiempo pasa sin detenerse",
+      "ref": "Pacha yallirinllami",
+      "pred": "el pacha yallina sin shayana",
+      "chrF": 42.7,
+      "clase": "E",
+      "ev": "baja",
+      "conf": 0.68
+    },
+    {
+      "d": "es_kch",
+      "src": "Pasto mil borregos",
+      "ref": "waranka llamata michini",
+      "pred": "lugar de pasto: michina waranka uwiha",
+      "chrF": 41.9,
+      "clase": "B",
+      "ev": "alta",
+      "conf": 1.0
+    },
+    {
+      "d": "es_kch",
+      "src": "qué bonita",
+      "ref": "sumaklla",
+      "pred": "qué kuyaylla, sumak",
+      "chrF": 41.4,
+      "clase": "E",
+      "ev": "baja",
+      "conf": 0.4
+    },
+    {
+      "d": "es_kch",
+      "src": "¡qué frío!",
+      "ref": "Achachay",
+      "pred": "¡qué chiri, expre sión de frío: achachay",
+      "chrF": 41.2,
+      "clase": "E",
+      "ev": "baja",
+      "conf": 0.4
+    },
+    {
+      "d": "es_kch",
+      "src": "no bailes",
+      "ref": "ama tushuychu",
+      "pred": "ama, mana tushuna",
+      "chrF": 39.8,
+      "clase": "B",
+      "ev": "alta",
+      "conf": 0.8
+    },
+    {
+      "d": "es_kch",
+      "src": "Se han muerto los animales",
+      "ref": "Wiwakunami wañushka",
+      "pred": "se han wañushka los wiwa, uywa",
+      "chrF": 39.8,
+      "clase": "E",
+      "ev": "baja",
+      "conf": 0.6
+    },
+    {
+      "d": "es_kch",
+      "src": "Todos los compañeros aprenden lindo",
+      "ref": "Tukuy mashikuna sumakta yachan",
+      "pred": "tod los mashi yachakuna kuyaylla, sumak",
+      "chrF": 39.3,
+      "clase": "B",
+      "ev": "alta",
+      "conf": 0.84
+    },
+    {
+      "d": "es_kch",
+      "src": "ayúdame por favor",
+      "ref": "yanapawanki",
+      "pred": "ayúdame por yanapana",
+      "chrF": 37.5,
+      "clase": "E",
+      "ev": "baja",
+      "conf": 0.47
+    }
+  ],
+  "peores_30": [
+    {
+      "d": "kch_es",
+      "src": "añañaw",
+      "ref": "¡Qué lindo!, ¡qué hermoso!, ¡qué sabroso!",
+      "pred": "añañaw",
+      "chrF": 0.6,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "añañaw"
+      ]
+    },
+    {
+      "d": "kch_es",
+      "src": "rukuyakun",
+      "ref": "está envejeciéndose",
+      "pred": "rukuyakun",
+      "chrF": 1.0,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "rukuyakun"
+      ]
+    },
+    {
+      "d": "kch_es",
+      "src": "Yachayca allim",
+      "ref": "saber es bueno",
+      "pred": "yachayca allim",
+      "chrF": 1.4,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "yachayca",
+        "allim"
+      ]
+    },
+    {
+      "d": "kch_es",
+      "src": "nananmari",
+      "ref": "¡Qué dolor!",
+      "pred": "nananmari",
+      "chrF": 1.7,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "nananmari"
+      ]
+    },
+    {
+      "d": "kch_es",
+      "src": "shay",
+      "ref": "¡Mira!, ¡vea!",
+      "pred": "shay",
+      "chrF": 2.4,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "shay"
+      ]
+    },
+    {
+      "d": "kch_es",
+      "src": "huyayay",
+      "ref": "¡Viva!",
+      "pred": "huyayay",
+      "chrF": 2.7,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "huyayay"
+      ]
+    },
+    {
+      "d": "kch_es",
+      "src": "ninanta",
+      "ref": "¡Qué horror!",
+      "pred": "Rapidísimo, veloz",
+      "chrF": 2.8,
+      "clase": "D",
+      "ev": "alta",
+      "unsup": []
+    },
+    {
+      "d": "kch_es",
+      "src": "hala hala",
+      "ref": "¡Mira!, ¡vea!",
+      "pred": "aysana aysana",
+      "chrF": 2.8,
+      "clase": "D",
+      "ev": "alta",
+      "unsup": []
+    },
+    {
+      "d": "kch_es",
+      "src": "Shamu-pa-y",
+      "ref": "ven, por favor",
+      "pred": "shamu-pa-y",
+      "chrF": 2.9,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "shamu-pa-y"
+      ]
+    },
+    {
+      "d": "kch_es",
+      "src": "ananay",
+      "ref": "¡Qué bonita!",
+      "pred": "ananay",
+      "chrF": 3.3,
+      "clase": "D",
+      "ev": "alta",
+      "unsup": []
+    },
+    {
+      "d": "kch_es",
+      "src": "Kipallakama",
+      "ref": "hasta después de un rato",
+      "pred": "kipallakama",
+      "chrF": 3.7,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "kipallakama"
+      ]
+    },
+    {
+      "d": "kch_es",
+      "src": "¿chayrak kawsakunkichu?",
+      "ref": "¿todavía vives? (después de largo tiempo",
+      "pred": "¿chayrak kawsakunkichu?",
+      "chrF": 4.6,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "¿chayrak",
+        "kawsakunkichu?"
+      ]
+    },
+    {
+      "d": "kch_es",
+      "src": "armashpa",
+      "ref": "bañando",
+      "pred": "armashpa",
+      "chrF": 4.6,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "armashpa"
+      ]
+    },
+    {
+      "d": "kch_es",
+      "src": "¿Ñachu tikramunki?",
+      "ref": "¿ya estás de regreso?",
+      "pred": "¿ñachu tikramunki?",
+      "chrF": 4.7,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "¿ñachu",
+        "tikramunki?"
+      ]
+    },
+    {
+      "d": "kch_es",
+      "src": "¿Kawsankichu, tiyankichu?",
+      "ref": "¿estás vivo?, ¿existes?",
+      "pred": "¿kawsankichu tiyankichu?",
+      "chrF": 4.7,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "¿kawsankichu,",
+        "tiyankichu?"
+      ]
+    },
+    {
+      "d": "es_kch",
+      "src": "me veo",
+      "ref": "rikurini",
+      "pred": "me veo",
+      "chrF": 0.0,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "veo"
+      ]
+    },
+    {
+      "d": "es_kch",
+      "src": "¡Qué horror!",
+      "ref": "ninanta",
+      "pred": "¡qué horror!",
+      "chrF": 0.0,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "¡qué",
+        "horror!"
+      ]
+    },
+    {
+      "d": "es_kch",
+      "src": "vámos conmigo",
+      "ref": "Haku ñukawan",
+      "pred": "vámos conmigo",
+      "chrF": 1.5,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "vámos",
+        "conmigo"
+      ]
+    },
+    {
+      "d": "es_kch",
+      "src": "está envejeciéndose",
+      "ref": "rukuyakun",
+      "pred": "está envejeciéndose",
+      "chrF": 1.5,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "está",
+        "envejeciéndose"
+      ]
+    },
+    {
+      "d": "es_kch",
+      "src": "¡está caliente (quemando)!",
+      "ref": "Araray",
+      "pred": "¡está inlli, kunuk (quemando)!",
+      "chrF": 1.6,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "¡está",
+        "(quemando)!"
+      ]
+    },
+    {
+      "d": "es_kch",
+      "src": "¡Qué dolor!",
+      "ref": "nananmari",
+      "pred": "¡qué dolor!",
+      "chrF": 1.8,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "¡qué",
+        "dolor!"
+      ]
+    },
+    {
+      "d": "es_kch",
+      "src": "coman",
+      "ref": "mikuychik",
+      "pred": "llakta",
+      "chrF": 2.0,
+      "clase": "D",
+      "ev": "alta",
+      "unsup": []
+    },
+    {
+      "d": "es_kch",
+      "src": "¡Qué asco!",
+      "ref": "atatay",
+      "pred": "¡qué asco!",
+      "chrF": 2.5,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "¡qué",
+        "asco!"
+      ]
+    },
+    {
+      "d": "es_kch",
+      "src": "¡Viva!",
+      "ref": "huyayay",
+      "pred": "¡viva!",
+      "chrF": 2.5,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "¡viva!"
+      ]
+    },
+    {
+      "d": "es_kch",
+      "src": "vendrá tal vez",
+      "ref": "shamunkacha",
+      "pred": "vendrá tal vez",
+      "chrF": 3.0,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "tal"
+      ]
+    },
+    {
+      "d": "es_kch",
+      "src": "¡Cuidado!",
+      "ref": "ñatak",
+      "pred": "¡cuidado!",
+      "chrF": 3.4,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "¡cuidado!"
+      ]
+    },
+    {
+      "d": "es_kch",
+      "src": "bebamos, tomemos",
+      "ref": "Upyashun",
+      "pred": "bebamos, tomemos",
+      "chrF": 3.5,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "bebamos,",
+        "tomemos"
+      ]
+    },
+    {
+      "d": "es_kch",
+      "src": "¿ya te vas?",
+      "ref": "¿Ñachu rikunki?",
+      "pred": "¿ya te vas?",
+      "chrF": 3.8,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "¿ya",
+        "te",
+        "vas?"
+      ]
+    },
+    {
+      "d": "es_kch",
+      "src": "¡Toma!",
+      "ref": "kayka",
+      "pred": "¡toma!",
+      "chrF": 3.8,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "¡toma!"
+      ]
+    },
+    {
+      "d": "es_kch",
+      "src": "¡Mira!, ¡vea!",
+      "ref": "hala hala",
+      "pred": "¡mira!, ¡vea!",
+      "chrF": 3.8,
+      "clase": "E",
+      "ev": "baja",
+      "unsup": [
+        "¡mira!,",
+        "¡vea!"
+      ]
+    }
+  ],
+  "regresiones_14": {
+    "n": 14,
+    "por_causa": {
+      "SUF": 8,
+      "OTRO": 5,
+      "COMP": 1
+    },
+    "regresiones": [
+      {
+        "direction": "kch_es",
+        "idx": 8,
+        "src": "Yapata rukuyakunki",
+        "ref": "Estás envejeciendo demasiado",
+        "antes": 26.9,
+        "despues": 6.1,
+        "pred_antes": "demasiado, mucho, muy (-ta=acusativo/CD) rukuyakunki",
+        "pred_despues": "aumentar rukuyakunki",
+        "causa": "SUF"
+      },
+      {
+        "direction": "kch_es",
+        "idx": 21,
+        "src": "Inti, kanpa kawsaypi achikyachun",
+        "ref": "que el sol ilumine en tu vida (saludo antiguo)",
+        "antes": 20.4,
+        "despues": 13.7,
+        "pred_antes": "inti, Tú, usted (-pa=genitivo/de) vida (-pi=en (locativo)) brillar (-chun=subordinante (para que))",
+        "pred_despues": "inti de Tú en vida brillar",
+        "causa": "SUF"
+      },
+      {
+        "direction": "kch_es",
+        "idx": 26,
+        "src": "Ñami tikramuni",
+        "ref": "ya estoy de regreso",
+        "antes": 21.3,
+        "despues": 11.5,
+        "pred_antes": "ya, al instante (-mi=evidencia constatativa) retornar, regresar, volver (-ni=1ª persona presente)",
+        "pred_despues": "ya retornar",
+        "causa": "SUF"
+      },
+      {
+        "direction": "kch_es",
+        "idx": 39,
+        "src": "Ñami punchayakun",
+        "ref": "ya está aclarando el día",
+        "antes": 12.2,
+        "despues": 6.3,
+        "pred_antes": "ya, al instante (-mi=evidencia constatativa) punchayakun",
+        "pred_despues": "ya punchayakun",
+        "causa": "SUF"
+      },
+      {
+        "direction": "kch_es",
+        "idx": 40,
+        "src": "Ñami chishiyakun",
+        "ref": "ya está atardeciendo",
+        "antes": 15.8,
+        "despues": 7.9,
+        "pred_antes": "ya, al instante (-mi=evidencia constatativa) chishiyakun",
+        "pred_despues": "ya chishiyakun",
+        "causa": "SUF"
+      },
+      {
+        "direction": "kch_es",
+        "idx": 44,
+        "src": "Kay chika intim",
+        "ref": "es esta hora (señalando el suelo o el cielo)",
+        "antes": 13.9,
+        "despues": 6.9,
+        "pred_antes": "este, esta, esto Verdad, cierto intim",
+        "pred_despues": "este Verdad intim",
+        "causa": "OTRO"
+      },
+      {
+        "direction": "kch_es",
+        "idx": 45,
+        "src": "Kay chika punchawmi",
+        "ref": "es esta hora (señalando el suelo o el cielo)",
+        "antes": 15.0,
+        "despues": 8.8,
+        "pred_antes": "este, esta, esto Verdad, cierto punchawmi",
+        "pred_despues": "este Verdad punchawmi",
+        "causa": "OTRO"
+      },
+      {
+        "direction": "kch_es",
+        "idx": 46,
+        "src": "Pacha yallirinllami",
+        "ref": "El tiempo pasa sin detenerse",
+        "antes": 15.8,
+        "despues": 9.6,
+        "pred_antes": "mundo, espacio, naturaleza; ecosistema yallirinllami",
+        "pred_despues": "mundo yallirinllami",
+        "causa": "OTRO"
+      },
+      {
+        "direction": "kch_es",
+        "idx": 72,
+        "src": "shamukpika rishun",
+        "ref": "iremos cuando venga",
+        "antes": 17.2,
+        "despues": 10.4,
+        "pred_antes": "venir. Maypi kash pa kutin tikramuna (-kpi=cuando (subordinante temporal); -ka=marca de tema) ir, viajar (-shun=1ª plural futuro)",
+        "pred_despues": "venir ir",
+        "causa": "SUF"
+      },
+      {
+        "direction": "kch_es",
+        "idx": 88,
+        "src": "tukurikun",
+        "ref": "está terminándose",
+        "antes": 13.2,
+        "despues": 7.7,
+        "pred_antes": "fin, culminación (-ku=medio-pasivo/reflexivo; -n=3ª persona presente)",
+        "pred_despues": "fin, culminación",
+        "causa": "COMP"
+      },
+      {
+        "direction": "kch_es",
+        "idx": 94,
+        "src": "Chumpillina",
+        "ref": "ceñirse con la faja",
+        "antes": 37.3,
+        "despues": 5.6,
+        "pred_antes": "ceñirse",
+        "pred_despues": "chumpillina",
+        "causa": "OTRO"
+      },
+      {
+        "direction": "kch_es",
+        "idx": 120,
+        "src": "shuyay",
+        "ref": "¡Espera!",
+        "antes": 37.9,
+        "despues": 31.2,
+        "pred_antes": "esperanza",
+        "pred_despues": "esperar, aguardar",
+        "causa": "OTRO"
+      },
+      {
+        "direction": "kch_es",
+        "idx": 129,
+        "src": "Wiwakunami wañushka",
+        "ref": "Se han muerto los animales",
+        "antes": 21.2,
+        "despues": 11.8,
+        "pred_antes": "s. animal (-kuna=plural; -mi=evidencia constatativa) s. mortecina",
+        "pred_despues": "domesticar mortecina",
+        "causa": "SUF"
+      },
+      {
+        "direction": "kch_es",
+        "idx": 134,
+        "src": "Yachakuk wawakunaka sumaktami tushun",
+        "ref": "Los estudiantes bailan hermoso",
+        "antes": 19.6,
+        "despues": 10.4,
+        "pred_antes": "alum no, aprendiz, estudiante niño, bebé. Wachashkalla runa (-kuna=plural; -ka=marca de tema) bello, bonito, lindo, precioso, delicioso, distinguido (-ta=acusativo/CD; -mi=evidencia constatativa) tushun",
+        "pred_despues": "alum no niño bello tushun",
+        "causa": "SUF"
+      }
+    ]
+  },
+  "tokens_sin_evidencia": [
+    [
+      "de",
+      11
+    ],
+    [
+      "¡qué",
+      11
+    ],
+    [
+      "el",
+      9
+    ],
+    [
+      "está",
+      8
+    ],
+    [
+      "¿ñachu",
+      7
+    ],
+    [
+      "¿ya",
+      7
+    ],
+    [
+      "a",
+      7
+    ],
+    [
+      "estás",
+      6
+    ],
+    [
+      "se",
+      6
+    ],
+    [
+      "quién",
+      6
+    ],
+    [
+      "vámos",
+      4
+    ],
+    [
+      "o",
+      4
+    ],
+    [
+      "es",
+      4
+    ],
+    [
+      "la",
+      4
+    ],
+    [
+      "kanki?",
+      3
+    ],
+    [
+      "¿estás",
+      3
+    ],
+    [
+      "he",
+      3
+    ],
+    [
+      "en",
+      3
+    ],
+    [
+      "hasta",
+      3
+    ],
+    [
+      "yachashunchik",
+      2
+    ],
+    [
+      "celular",
+      2
+    ],
+    [
+      "taxi",
+      2
+    ],
+    [
+      "tungurahua",
+      2
+    ],
+    [
+      "te",
+      2
+    ],
+    [
+      "hacia",
+      2
+    ],
+    [
+      "¿cómo",
+      2
+    ],
+    [
+      "estás?",
+      2
+    ],
+    [
+      "vives?",
+      2
+    ],
+    [
+      "tengo",
+      2
+    ],
+    [
+      "vamos",
+      2
+    ],
+    [
+      "un",
+      2
+    ],
+    [
+      "cuando",
+      2
+    ],
+    [
+      "ven,",
+      2
+    ],
+    [
+      "siéntate",
+      2
+    ],
+    [
+      "¿qué",
+      2
+    ],
+    [
+      "es?",
+      2
+    ],
+    [
+      "(señalando",
+      2
+    ],
+    [
+      "cielo)",
+      2
+    ],
+    [
+      "puedo",
+      2
+    ],
+    [
+      "juguemos",
+      2
+    ]
+  ],
+  "n_clase_C": 24,
+  "marcadores_en_C_es_kch": {
+    "3sg": 1,
+    "pl": 1,
+    "fut1pl": 1
+  }
+}

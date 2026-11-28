@@ -1,0 +1,11 @@
+{
+  "source": "diccionario-castellano-kichwa-alki.pdf",
+  "engine": "easyocr",
+  "pages_done": 103,
+  "total_pages": 103,
+  "dpi": 300,
+  "mean_conf": 0.7482,
+  "min_conf": 0.4645,
+  "max_conf": 0.9049,
+  "elapsed_s": 1217.3
+}

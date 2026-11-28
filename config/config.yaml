@@ -1,0 +1,54 @@
+# Configuración del proyecto: Traductor Yanakona de Caquiona (Almaguer, Cauca)
+project:
+  name: yanakona-caquiona
+  target_variety: yanacona
+  target_community: Caquiona
+  target_municipality: Almaguer
+  target_department: Cauca
+  target_country: Colombia
+  status: "en construccion - corpus objetivo pendiente"
+
+# Taxonomía de procedencia (nunca mezclar silenciosamente)
+provenance:
+  - caquiona            # objetivo, prioridad máxima
+  - yanacona            # variedad objetivo ampliada (otras comunidades)
+  - inga                # comparativo, no objetivo
+  - kichwa_ecuador      # referencia/transferencia
+  - otras_variantes     # referencia comparativa
+  - bibliografia_externa# con cita, no es dato de entrenamiento
+  - sintetico           # nunca como dato humano
+
+# Documentos de referencia (kichwa_ecuador)
+documents:
+  rk_diccionario:
+    file: RK_diccionario_kichwa_castellano.pdf
+    role: referencia/transferencia
+    expected_pages: 262
+    text_layer: true
+  alki_diccionario:
+    file: diccionario-castellano-kichwa-alki.pdf
+    role: referencia/transferencia
+    expected_pages: 103
+    text_layer: false
+  gramatica_yunga:
+    file: Gramatica-kichwa-Raul-Yunga.pdf
+    role: referencia
+    expected_pages: 180
+    text_layer: false
+
+# Secciones del RK (índices de página PDF, 0-based)
+rk_sections:
+  intro: [0, 38]
+  kichwa_castellano: [39, 159]
+  castellano_kichwa: [161, 209]
+  anexos: [210, 261]
+
+ocr:
+  engine_primary: pytesseract
+  engine_secondary: easyocr
+  dpi: 300
+  lang: spa
+
+# Métricas de evaluación (Fase 7+)
+eval:
+  metrics: [chrf, bleu, coverage]

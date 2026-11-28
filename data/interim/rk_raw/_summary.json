@@ -1,0 +1,12 @@
+{
+  "source": "RK_diccionario_kichwa_castellano.pdf",
+  "pages": 262,
+  "total_chars": 603671,
+  "per_section": {
+    "intro": 39,
+    "kichwa_castellano": 121,
+    "castellano_kichwa": 85,
+    "anexos": 17
+  },
+  "pages_without_text": []
+}

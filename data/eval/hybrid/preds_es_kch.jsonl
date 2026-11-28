@@ -1,0 +1,320 @@
+{"src": "mancha", "tgt": "tiílla, mapa", "pred": "del rostro o paño: mirka", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "mancha", "tgt": "mapa, tiklla", "pred": "del rostro o paño: mirka", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "mancha", "tgt": "del rostro o paño: mirka", "pred": "del rostro o paño: mirka", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "emperrado", "tgt": "llumi, llumiyashka", "pred": "llumi, llumiyashka", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "puente", "tgt": "chaka", "pred": "chaka", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "barba", "tgt": "sunka", "pred": "sunka", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "cosecha", "tgt": "pallay", "pred": "pallay", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "reglamento", "tgt": "kamachiy", "pred": "kamachiy", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "abandonar", "tgt": "sakina, hichuna, shitana", "pred": "sakina, hichuna, shitana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "corte del cabello", "tgt": "rutuchikuy, rutuy. cortesía, dirijida a las mujeres, expr. mikya", "pred": "rutuchikuy, rutuy. cortesía, dirijida a las mujeres, expr. mikya", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "época", "tgt": "mita, pacha", "pred": "mita, pacha", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "reunir", "tgt": "tantachina", "pred": "tantachina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "dios", "tgt": "achillik-yaya", "pred": "achillik-yaya", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "dios", "tgt": "dios de los incas: wirakucha, pachakamak", "pred": "achillik-yaya", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "dios", "tgt": "dios familiar: waka", "pred": "achillik-yaya", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "alargar", "tgt": "suniyachina", "pred": "suniyachina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "cortapelos", "tgt": "tsikaru, akcha shuwa", "pred": "tsikaru, akcha shuwa", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "además", "tgt": "ashtawan", "pred": "ashtawan", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "mosquearse", "tgt": "intuna", "pred": "intuna", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "soso", "tgt": "chamuk, chamcha, ñukñu", "pred": "chamuk, chamcha, ñukñu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "vida", "tgt": "kawsay", "pred": "kawsay", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "amiento", "tgt": "napana, salinana", "pred": "napana, salinana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "echarse (en el suelo)", "tgt": "siririna", "pred": "siririna", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "tranquilizar", "tgt": "kasiyachina", "pred": "kasiyachina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "camote", "tgt": "apichu, kumal", "pred": "apichu, kumal", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "urdir", "tgt": "awllina, allwina", "pred": "awllina, allwina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "desmayarse", "tgt": "shinkana", "pred": "shinkana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "retirarse", "tgt": "anchurina", "pred": "anchurina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "de ahí", "tgt": "chaymanta", "pred": "chaymanta", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "tumor", "tgt": "chupu", "pred": "chupu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "introducir", "tgt": "satina", "pred": "satina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "aretes", "tgt": "rinriwarkuna", "pred": "rinriwarkuna", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "pariente", "tgt": "ayllu", "pred": "ayllu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "rajar", "tgt": "chiktana, shallina", "pred": "chiktana, shallina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "picante", "tgt": "hayak", "pred": "hayak", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "tiza", "tgt": "aspina, aspik", "pred": "aspina, aspik", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "chamburo", "tgt": "champuru", "pred": "champuru", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "chamburo", "tgt": "pequeño: chilliwakan", "pred": "champuru", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "borde", "tgt": "manya", "pred": "manya", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "viviente", "tgt": "kawsak", "pred": "kawsak", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "contraerse los músculos", "tgt": "rapyana", "pred": "rapyana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "yerno", "tgt": "masha", "pred": "masha", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "reciprocidad", "tgt": "ranti, ranti ranti", "pred": "ranti, ranti ranti", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "de esa manera", "tgt": "chay shina, chashna", "pred": "chay shina, chashna", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "sustantivo", "tgt": "shuti", "pred": "shuti", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "coca, planta medicinal", "tgt": "kuka", "pred": "kuka", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "encender la luz", "tgt": "hapichina", "pred": "hapichina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "vergüenza", "tgt": "pinkay", "pred": "pinkay", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "viga", "tgt": "(<*qiru), kiru", "pred": "(<*qiru), kiru", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "río", "tgt": "mayu, hatun yaku", "pred": "mayu, hatun yaku", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "traer", "tgt": "apamuna, pushamuna", "pred": "apamuna, pushamuna", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "traer", "tgt": "traer algo en la boca: amullimuna", "pred": "apamuna, pushamuna", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "borrego", "tgt": "uwiha", "pred": "uwiha", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "criticar", "tgt": "washarimana", "pred": "washarimana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "vis coso", "tgt": "llawsa", "pred": "llawsa", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "zurcir", "tgt": "sirana, chupana", "pred": "sirana, chupana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "aprendizaje", "tgt": "yachakuy", "pred": "yachakuy", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "sacerdote (principal del incario)", "tgt": "umu", "pred": "kushipata", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "sacerdote (principal del incario)", "tgt": "kushipata", "pred": "kushipata", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "límite", "tgt": "saywa", "pred": "saywa", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "plaga de plantas", "tgt": "lancha", "pred": "lancha", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "desgracia", "tgt": "chiki, llaki", "pred": "chiki, llaki", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "reina soltera", "tgt": "ñusta", "pred": "reina casada: (<*quya, kuya", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "reina soltera", "tgt": "reina casada: (<*quya, kuya", "pred": "reina casada: (<*quya, kuya", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "distinto", "tgt": "chikan", "pred": "chikan", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "amuleto", "tgt": "(<*wakanki)", "pred": "(<*wakanki)", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "aclararse el día", "tgt": "punchayana", "pred": "punchayana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "siglo", "tgt": "pachak-wata", "pred": "pachak-wata", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "asiento", "tgt": "tiyarina", "pred": "tiyarina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "entretejer", "tgt": "alapana", "pred": "alapana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "temor", "tgt": "manchay", "pred": "expresión de temor: alalay, mamallaw", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "temor", "tgt": "expresión de temor: alalay, mamallaw", "pred": "expresión de temor: alalay, mamallaw", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "traspasado mañana", "tgt": "kaya mincha", "pred": "kaya mincha", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "teja", "tgt": "sañu", "pred": "sañu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "esófago", "tgt": "millpuna, tunkuri", "pred": "millpuna, tunkuri", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "recelo", "tgt": "pinkay", "pred": "pinkay", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "sangorache", "tgt": "ataku", "pred": "ataku", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "despos tillarse", "tgt": "tukyana", "pred": "tukyana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "laguna", "tgt": "kucha, hita", "pred": "kucha, hita", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "cocina, objeto", "tgt": "yanuna", "pred": "cuarto de cocina: ninapata, yanunakilli", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "cocina, objeto", "tgt": "cuarto de cocina: ninapata, yanunakilli", "pred": "cuarto de cocina: ninapata, yanunakilli", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "cobarde", "tgt": "sampa", "pred": "sampa", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "posada", "tgt": "tampu", "pred": "tampu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "prendedor", "tgt": "tupu", "pred": "tupu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "uña", "tgt": "sillu", "pred": "sillu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "techar", "tgt": "katana", "pred": "katana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "interior", "tgt": "uku", "pred": "uku", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "oreja", "tgt": "rinri, rinri kara", "pred": "rinri, rinri kara", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "apegar", "tgt": "kimina, tinkina", "pred": "kimina, tinkina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "delante", "tgt": "ñawpak", "pred": "ñawpak", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "transpirar", "tgt": "humpina", "pred": "humpina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "sediento estar", "tgt": "upyanayana", "pred": "upyanayana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "borrador (objeto)", "tgt": "pichana", "pred": "pichana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "in fectarse (las heridas)", "tgt": "kiyayana", "pred": "kiyayana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "sición", "tgt": "(<*hichyay), hichyana", "pred": "(<*hichyay), hichyana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "arrugar", "tgt": "sipuna", "pred": "sipuna", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "a diario", "tgt": "punchanta punchanta, punchantin", "pred": "punchanta punchanta, punchantin", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "legislar", "tgt": "kamachina", "pred": "kamachina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "halcón", "tgt": "waman", "pred": "waman", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "arenal", "tgt": "tiyu tiyu", "pred": "tiyu tiyu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "soto", "tgt": "sutu", "pred": "sutu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "nuera", "tgt": "kachun", "pred": "kachun", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "austral", "tgt": "hanansuyu", "pred": "hanansuyu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "tubo", "tgt": "tutu", "pred": "tutu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "batir", "tgt": "kuyuchina", "pred": "kuyuchina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "indicar", "tgt": "rikuchina", "pred": "rikuchina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "otoño", "tgt": "wayra pacha", "pred": "wayra pacha", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "príncipe", "tgt": "awki", "pred": "awki", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "pensamiento", "tgt": "yuyay", "pred": "yuyay", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "zarcillos", "tgt": "rinriwarkuna", "pred": "rinriwarkuna", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "redondo, macizo esférico", "tgt": "(<*rumpu)", "pred": "(<*rumpu)", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "redondo, macizo esférico", "tgt": "rumpa", "pred": "(<*rumpu)", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "enero", "tgt": "<*kamay", "pred": "<*kamay", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "enero", "tgt": "<*kamay. enfermarse, v. unkurina", "pred": "<*kamay", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "enero", "tgt": "persisten - temente: takyarina", "pred": "<*kamay", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "dialogar", "tgt": "rimanakuna", "pred": "rimanakuna", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "ceja", "tgt": "ñawi pata", "pred": "cejas-pelos: ñawi millma", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "ceja", "tgt": "cejas-pelos: ñawi millma", "pred": "cejas-pelos: ñawi millma", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "pollo", "tgt": "chuchi, chiwchi", "pred": "chuchi, chiwchi", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "espina", "tgt": "kasha", "pred": "kasha", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "supervisar", "tgt": "tukuyrikuna", "pred": "tukuyrikuna", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "arriba", "tgt": "hanak, hawa", "pred": "hanak, hawa", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "rincón", "tgt": "kuchu", "pred": "kuchu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "espeso", "tgt": "sanku, tikti", "pred": "sanku, tikti", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "restar", "tgt": "anchuchina", "pred": "anchuchina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "madre", "tgt": "mama. madrecita, expresión cariñosa para las mujeres adultas o jóvenes: mamaku", "pred": "mama. madrecita, expresión cariñosa para las mujeres adultas o jóvenes: mamaku", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "corral", "tgt": "harkashka, kincha", "pred": "harkashka, kincha", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "aquí", "tgt": "kaypi", "pred": "kaypi", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "cooperación", "tgt": "yanapay", "pred": "yanapay", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "hervir", "tgt": "timpuna", "pred": "timpuna", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "aguardar", "tgt": "shuyana", "pred": "shuyana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "mestizo", "tgt": "laychu, mishu, tsala, wirakucha, misti, mishu", "pred": "laychu, mishu, tsala, wirakucha, misti, mishu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "tigre", "tgt": "uturunku", "pred": "uturunku", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "marrano", "tgt": "kuchi", "pred": "kuchi", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "malhumorarse", "tgt": "millayana", "pred": "millayana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "intercomunicación", "tgt": "rimanakuy, willanakuy", "pred": "rimanakuy, willanakuy", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "pasado", "tgt": "yallishka", "pred": "pasado mañana: mincha", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "pasado", "tgt": "pasado mañana: mincha", "pred": "pasado mañana: mincha", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "pasado", "tgt": "tiempo pasado: sarun pacha, ñawpa pacha, unay pacha, wayma pacha", "pred": "pasado mañana: mincha", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "gargarizar, hacer gárgaras", "tgt": "muklupuna", "pred": "muklupuna", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "bien", "tgt": "alli", "pred": "adv. allilla", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "bien", "tgt": "adv. allilla", "pred": "adv. allilla", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "falsear", "tgt": "llullana", "pred": "llullana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "callarse", "tgt": "chunyana, upallana", "pred": "chunyana, upallana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "mimar", "tgt": "kuyana", "pred": "kuyana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "dirección", "tgt": "kuska", "pred": "kuska", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "perico ligero", "tgt": "intillama", "pred": "intillama", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "confu sión", "tgt": "pantay", "pred": "pantay", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "camisa", "tgt": "kushma, unku", "pred": "kushma, unku", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "mierda", "tgt": "isma", "pred": "isma", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "trompetero, ave", "tgt": "yakami", "pred": "yakami", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "búho", "tgt": "apapa, kukupa, kuskunku", "pred": "apapa, kukupa, kuskunku", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "cordillera", "tgt": "kahas, puna", "pred": "kahas, puna", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "ex cremento", "tgt": "isma", "pred": "isma", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "amarrado", "tgt": "watashka", "pred": "las puntas del pañuelo o tela: tsutu, sutu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "amarrado", "tgt": "las puntas del pañuelo o tela: tsutu, sutu", "pred": "las puntas del pañuelo o tela: tsutu, sutu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "ancho", "tgt": "patak, pala", "pred": "excesi vamente ancho: ankara", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "ancho", "tgt": "excesi vamente ancho: ankara", "pred": "excesi vamente ancho: ankara", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "migaja", "tgt": "palik", "pred": "palik", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "culebra", "tgt": "machakuy, machakway, palu, ushukullin, ukumpi, illulli, pitalala", "pred": "machakuy, machakway, palu, ushukullin, ukumpi, illulli, pitalala", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "después", "tgt": "kipa, washa", "pred": "conj. chaymanta", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "después", "tgt": "conj. chaymanta", "pred": "conj. chaymanta", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "plátano", "tgt": "palanta", "pred": "maqueño: yurimawas", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "plátano", "tgt": "maqueño: yurimawas", "pred": "maqueño: yurimawas", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "montaña", "tgt": "urku", "pred": "urku", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "eructar", "tgt": "aknina", "pred": "aknina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "bigote", "tgt": "sunka", "pred": "sunka", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "agrupar", "tgt": "tantachina", "pred": "de la misma especie: paypurachina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "agrupar", "tgt": "de la misma especie: paypurachina", "pred": "de la misma especie: paypurachina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "diluirse", "tgt": "yakuyarina", "pred": "yakuyarina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "hilera", "tgt": "wachu", "pred": "wachu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "dibujo", "tgt": "(<*llimpisqa), shuyu", "pred": "(<*llimpisqa), shuyu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "sudor", "tgt": "humpi", "pred": "humpi", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "abonanzar", "tgt": "kasiyachina", "pred": "kasiyachina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "manchado", "tgt": "tiílla, shuyushka", "pred": "tiílla, shuyushka", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "desigualarse", "tgt": "wakayana", "pred": "wakayana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "nigua", "tgt": "iñu, piki", "pred": "iñu, piki", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "cercar, hacer cercas", "tgt": "kinchana", "pred": "kinchana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "mecer", "tgt": "kuyuchina, kawina, kantina. mediano, -a (objetos, personas y anima-", "pred": "kuyuchina, kawina, kantina. mediano, -a (objetos, personas y anima-", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "separar", "tgt": "chikanyachina, karuyachina", "pred": "chikanyachina, karuyachina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "ocioso", "tgt": "(<*qilla), killa", "pred": "(<*qilla), killa", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "deshojar", "tgt": "llakana, rawchana, rawmana", "pred": "el maíz: tipina, saklana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "deshojar", "tgt": "el maíz: tipina, saklana", "pred": "el maíz: tipina, saklana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "guerrero", "tgt": "awka, awkak", "pred": "awka, awkak", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "lengua(je) articulado", "tgt": "shimi", "pred": "kastilla shimi", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "lengua(je) articulado", "tgt": "lengua quichua: kichwa shimi", "pred": "kastilla shimi", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "lengua(je) articulado", "tgt": "lengua castellana", "pred": "kastilla shimi", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "lengua(je) articulado", "tgt": "kastilla shimi", "pred": "kastilla shimi", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "desobedecer", "tgt": "mana-uyana", "pred": "mana-uyana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "cantar", "tgt": "takina", "pred": "takina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "sobresa lir", "tgt": "yallina, atina", "pred": "yallina, atina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "inse minar", "tgt": "yayuna", "pred": "yayuna", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "vertical", "tgt": "shayak, tsan", "pred": "shayak, tsan", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "re pugnar", "tgt": "millana", "pred": "millana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "desramar", "tgt": "chillpina, rawchana, rawmana", "pred": "chillpina, rawchana, rawmana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "palmera (variedades)", "tgt": "chilli, chincha, chinku, kuya, lukata, murito, shapaka, shimpi, shipati, shiwa, unkurawa, yarina", "pred": "chilli, chincha, chinku, kuya, lukata, murito, shapaka, shimpi, shipati, shiwa, unkurawa, yarina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "pender, estar colgado", "tgt": "wayunkana, wayurina, warkurina", "pred": "wayunkana, wayurina, warkurina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "empujar", "tgt": "suchuchina, tankana", "pred": "suchuchina, tankana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "empujar", "tgt": "árboles para derribarlos: tulay", "pred": "suchuchina, tankana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "rosca", "tgt": "churu", "pred": "churu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "ávaro", "tgt": "michak, mitsak", "pred": "michak, mitsak", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "danza", "tgt": "tushuy", "pred": "tushuy", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "hotel", "tgt": "tampu", "pred": "tampu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "ahuyentar", "tgt": "manchachina, kallpachina", "pred": "expresión para hacer adelantar a los animales: chi, chisha chisha, hishi hishi, hushu hushu, kisha kisha", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "ahuyentar", "tgt": "expresión para hacer adelantar a los animales: chi, chisha chisha, hishi hishi, hushu hushu, kisha kisha", "pred": "expresión para hacer adelantar a los animales: chi, chisha chisha, hishi hishi, hushu hushu, kisha kisha", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "viernes", "tgt": "<**haycha", "pred": "<**haycha", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "casi", "tgt": "ñalla", "pred": "ñalla", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "atormentarse", "tgt": "ñakarina", "pred": "ñakarina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "páncreas", "tgt": "iducha", "pred": "iducha", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "páncreas", "tgt": "kantsapata", "pred": "iducha", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "glándula biliar", "tgt": "(<*hayaqin), hayakin, chinkillis", "pred": "(<*hayaqin), hayakin, chinkillis", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "desventura", "tgt": "llaki", "pred": "llaki", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "reforzar", "tgt": "kimina", "pred": "kimina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "verde, color", "tgt": "(<*qumir), kumir, waylla", "pred": "(<*qumir), kumir, waylla", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "desmontar maleza", "tgt": "chakuna", "pred": "chakuna", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "falda", "tgt": "aksu, anaku", "pred": "aksu, anaku", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "liar", "tgt": "wankuna, alapana", "pred": "pies o manos: chaknana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "liar", "tgt": "pies o manos: chaknana", "pred": "pies o manos: chaknana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "silencio samente", "tgt": "upalla, chulunlla", "pred": "upalla, chulunlla", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "sentarse", "tgt": "tiyarina", "pred": "sentarse los niños: chachina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "sentarse", "tgt": "sentarse los niños: chachina", "pred": "sentarse los niños: chachina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "nuevamente", "tgt": "kutin", "pred": "kutin", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "cal marse", "tgt": "kasiyarina, samarina", "pred": "kasiyarina, samarina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "envuelto", "tgt": "maytu, mullapa", "pred": "adj. maytushka", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "envuelto", "tgt": "adj. maytushka", "pred": "adj. maytushka", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "fiesta", "tgt": "raymi", "pred": "fiesta del sol: inti raymi", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "fiesta", "tgt": "fiesta del sol: inti raymi", "pred": "fiesta del sol: inti raymi", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "demostrar", "tgt": "rikuchina", "pred": "rikuchina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "multiplicar", "tgt": "mirachina", "pred": "mirachina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "lá grima", "tgt": "wiki", "pred": "wiki", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "otra vez", "tgt": "kutin", "pred": "kutin", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "al frente", "tgt": "chimpa, ñawpa", "pred": "chimpa, ñawpa", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "juntar", "tgt": "tantachina, llutana, tinkina", "pred": "hierba: kiwana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "juntar", "tgt": "hierba: kiwana", "pred": "hierba: kiwana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "él", "tgt": "pay", "pred": "pay", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "marzo", "tgt": "<*pawkar", "pred": "<*pawkar", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "tantear", "tgt": "llamkana, hawina", "pred": "llamkana, hawina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "embellecer", "tgt": "sumakyana", "pred": "sumakyana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "aglomeración", "tgt": "wankuriy, talliriy, wayka", "pred": "wankuriy, talliriy, wayka", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "asco, expresión que denota", "tgt": "atatay", "pred": "atatay", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "embutir", "tgt": "ñitina", "pred": "ñitina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "concluido", "tgt": "tukurishka, pakta", "pred": "tukurishka, pakta", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "colada", "tgt": "api", "pred": "api", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "colada", "tgt": "de maíz pelado: kawka", "pred": "api", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "colada", "tgt": "de plátano verde: katu", "pred": "api", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "obstaculi zar", "tgt": "harkana", "pred": "harkana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "tapa", "tgt": "killpana", "pred": "killpana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "dudar", "tgt": "tunkina", "pred": "tunkina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "convalecerse", "tgt": "kariyana, alliyana", "pred": "kariyana, alliyana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "al instante", "tgt": "ña, ñapash", "pred": "ña, ñapash", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "raposa", "tgt": "chakka, chucha, sinik, wanchaka", "pred": "chakka, chucha, sinik, wanchaka", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "embustero", "tgt": "challi", "pred": "challi", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "manillas", "tgt": "makiwatana", "pred": "makiwatana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "afrecho", "tgt": "hamchi", "pred": "de cebada: palak", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "afrecho", "tgt": "de cebada: palak", "pred": "de cebada: palak", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "milenio", "tgt": "warankawata", "pred": "warankawata", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "pareja", "tgt": "ishkantin, yanantin", "pred": "ishkantin, yanantin", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "ciego", "tgt": "ñawsa", "pred": "ñawsa", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "error", "tgt": "pantay", "pred": "pantay", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "pene", "tgt": "ullu", "pred": "ullu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "en sus cabales", "tgt": "mayllik", "pred": "mayllik", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "higuerón", "tgt": "ila", "pred": "ila", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "universidad", "tgt": "hamutaywasi", "pred": "hamutaywasi", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "dormiente", "tgt": "puñukuk", "pred": "puñukuk", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "borbote ar", "tgt": "timpuna", "pred": "timpuna", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "cenit", "tgt": "<* tiknu", "pred": "<* tiknu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "distinguido", "tgt": "kapak", "pred": "kapak", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "distinguido", "tgt": "sumak", "pred": "kapak", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "regresar", "tgt": "kutimuna, tikramuna, tikrana", "pred": "al lugar de origen, a la tierra materna: llaktana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "regresar", "tgt": "al lugar de origen, a la tierra materna: llaktana", "pred": "al lugar de origen, a la tierra materna: llaktana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "solearse", "tgt": "mashana", "pred": "mashana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "reproductor", "tgt": "mirak, muruk", "pred": "mirak, muruk", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "lejos", "tgt": "karu", "pred": "karu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "millón", "tgt": "(<*hachuntinhachu, hachuhachu)", "pred": "(<*hachuntinhachu, hachuhachu)", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "teatro", "tgt": "(<*hawkaypata), hawtaypata", "pred": "(<*hawkaypata), hawtaypata", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "caer el rocío", "tgt": "shullana, sarpana", "pred": "shullana, sarpana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "gobernar", "tgt": "kamana, pushana", "pred": "kamana, pushana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "ascender", "tgt": "sikana, wichayana", "pred": "sikana, wichayana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "equivocación", "tgt": "pantay", "pred": "pantay", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "descuartizado", "tgt": "nakashka", "pred": "nakashka", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "sacar", "tgt": "surkuna, llukshichina", "pred": "productos de la tierra: allana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "sacar", "tgt": "productos de la tierra: allana", "pred": "productos de la tierra: allana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "sacar", "tgt": "sacar tiras: chillpina", "pred": "productos de la tierra: allana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "bifurcación", "tgt": "pallka", "pred": "pallka", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "acabar", "tgt": "puchukana, tukuchina", "pred": "puchukana, tukuchina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "soco rrer", "tgt": "yanapana", "pred": "yanapana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "pedazo", "tgt": "paki, rakiy", "pred": "paki, rakiy", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "guía", "tgt": "persona: pushak", "pred": "de una planta o del bejuco: anku", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "guía", "tgt": "de una planta o del bejuco: anku", "pred": "de una planta o del bejuco: anku", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "enume rar", "tgt": "yupay", "pred": "yupay", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "espíar", "tgt": "chapana", "pred": "chapana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "malhumorado, de mal humor", "tgt": "millay, warak warak", "pred": "millay, warak warak", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "raspar", "tgt": "aspina", "pred": "aspina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "holgazanear", "tgt": "killakuna, kaynana", "pred": "killakuna, kaynana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "so brepasar", "tgt": "yallina", "pred": "yallina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "contador qichwa (objeto)", "tgt": "yupana", "pred": "de fábulas: hawarikuk", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "contador qichwa (objeto)", "tgt": "persona que cuenta, persona: yupak", "pred": "de fábulas: hawarikuk", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "contador qichwa (objeto)", "tgt": "de fábulas: hawarikuk", "pred": "de fábulas: hawarikuk", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "leña", "tgt": "yanta", "pred": "con fuego: inta", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "leña", "tgt": "verde: chawa", "pred": "con fuego: inta", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "leña", "tgt": "con fuego: inta", "pred": "con fuego: inta", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "leña", "tgt": "hacer leñar: yantay. lerdo, -da, adj. sampa", "pred": "con fuego: inta", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "leña", "tgt": "lerda, mujer: zanzan", "pred": "con fuego: inta", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "nadie", "tgt": "manapi, manapipash", "pred": "manapi, manapipash", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "ocho", "tgt": "pusak", "pred": "pusak", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "bromista", "tgt": "asichik, nuspa", "pred": "asichik, nuspa", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "buen", "tgt": "alli", "pred": "alli", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "fucsia", "tgt": "wamintsi, chiyu", "pred": "wamintsi, chiyu", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "anticiparse", "tgt": "ñawpana", "pred": "ñawpana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "discul par", "tgt": "kishpichina", "pred": "kishpichina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "escabroso", "tgt": "sakra, paza, tsaka", "pred": "sakra, paza, tsaka", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "blanco, color", "tgt": "yurak", "pred": "yurak", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "remanso", "tgt": "tuyaka, walun", "pred": "tuyaka, walun", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "balancearse", "tgt": "walinyana", "pred": "walinyana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "apoyar en el bastón", "tgt": "tawnana", "pred": "tawnana", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "asno", "tgt": "chantasu, upawiwa, ushu (¿?)", "pred": "chantasu, upawiwa, ushu (¿?)", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "apresar", "tgt": "hapina", "pred": "hapina", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "escogedor", "tgt": "akllak", "pred": "akllak", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "abuelo", "tgt": "hatuku yaya, hatunyaya", "pred": "hatuku yaya, hatunyaya", "method": "diccionario_exacto", "conf": 0.95}
+{"src": "inyectar", "tgt": "tuksina", "pred": "tuksina", "method": "diccionario_exacto", "conf": 0.95}

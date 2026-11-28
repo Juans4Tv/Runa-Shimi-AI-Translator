@@ -1,0 +1,241 @@
+{
+  "provenance": "kichwa_ecuador (eval real) + sintetico (solo experimental)",
+  "n_sinteticas": 500,
+  "docs_sinteticos_en_retriever": 500,
+  "dataset_original_intacto": true,
+  "sha_antes": {
+    "data/processed/clean/entries_kichwa_castellano.jsonl": "7149df6ed983",
+    "data/processed/clean/entries_castellano_kichwa.jsonl": "a56f10fe638b",
+    "data/processed/pairs/pairs_translation.jsonl": "2c5568c75e94"
+  },
+  "sha_despues": {
+    "data/processed/clean/entries_kichwa_castellano.jsonl": "7149df6ed983",
+    "data/processed/clean/entries_castellano_kichwa.jsonl": "a56f10fe638b",
+    "data/processed/pairs/pairs_translation.jsonl": "2c5568c75e94"
+  },
+  "contaminacion_167": 0,
+  "resultados": {
+    "kch_es": {
+      "metrics": {
+        "hybrid_base": {
+          "n": 167,
+          "bleu": 3.19,
+          "chrf2": 31.66,
+          "exact_match_pct": 0.0
+        },
+        "hybrid_sintetico": {
+          "n": 167,
+          "bleu": 3.19,
+          "chrf2": 31.66,
+          "exact_match_pct": 0.0
+        }
+      },
+      "predicciones_cambiadas": 0,
+      "ejemplos_cambiados": []
+    },
+    "es_kch": {
+      "metrics": {
+        "hybrid_base": {
+          "n": 167,
+          "bleu": 2.27,
+          "chrf2": 23.82,
+          "exact_match_pct": 0.0
+        },
+        "hybrid_sintetico": {
+          "n": 167,
+          "bleu": 2.32,
+          "chrf2": 24.69,
+          "exact_match_pct": 0.0
+        }
+      },
+      "predicciones_cambiadas": 7,
+      "ejemplos_cambiados": [
+        60,
+        85,
+        126,
+        134,
+        145,
+        146,
+        148
+      ]
+    }
+  },
+  "autodiagnostico_por_fenomeno": {
+    "caso": {
+      "n": 100,
+      "bleu": 0.0,
+      "chrf2": 21.55,
+      "exact_match_pct": 0.0
+    },
+    "combos": {
+      "n": 175,
+      "bleu": 16.84,
+      "chrf2": 65.91,
+      "exact_match_pct": 0.0
+    },
+    "flexion_verbal": {
+      "n": 32,
+      "bleu": 0.0,
+      "chrf2": 29.16,
+      "exact_match_pct": 0.0
+    },
+    "interrogativa": {
+      "n": 24,
+      "bleu": 1.75,
+      "chrf2": 33.81,
+      "exact_match_pct": 0.0
+    },
+    "negacion": {
+      "n": 5,
+      "bleu": 50.0,
+      "chrf2": 29.84,
+      "exact_match_pct": 0.0
+    },
+    "numeral": {
+      "n": 64,
+      "bleu": 19.09,
+      "chrf2": 63.09,
+      "exact_match_pct": 9.38
+    },
+    "plural": {
+      "n": 100,
+      "bleu": 0.0,
+      "chrf2": 46.33,
+      "exact_match_pct": 0.0
+    }
+  },
+  "ejemplos": {
+    "kch_es": {
+      "mejores_hybrid": [
+        {
+          "src": "Kayka",
+          "ref": "¡ten, toma, he aquí!",
+          "pred": "toma, he aquí",
+          "chrF": 63.3
+        },
+        {
+          "src": "Paktarak",
+          "ref": "¡ten cuidado!",
+          "pred": "expresión prohibitiva ¡cuidado!",
+          "chrF": 46.1
+        },
+        {
+          "src": "ñatak",
+          "ref": "¡Cuidado!",
+          "pred": "expresión prohibitiva ¡cuidado!",
+          "chrF": 43.0
+        },
+        {
+          "src": "Haku urayman",
+          "ref": "vámos hacia abajo",
+          "pred": "Vámos abajo (-man=hacia (alativo))",
+          "chrF": 40.5
+        },
+        {
+          "src": "shuyay",
+          "ref": "¡Espera!",
+          "pred": "esperanza",
+          "chrF": 37.9
+        }
+      ],
+      "peores_hybrid": [
+        {
+          "src": "añañaw",
+          "ref": "¡Qué lindo!, ¡qué hermoso!, ¡qué sabroso!",
+          "pred": "añañaw",
+          "chrF": 0.6
+        },
+        {
+          "src": "rukuyakun",
+          "ref": "está envejeciéndose",
+          "pred": "rukuyakun",
+          "chrF": 1.0
+        },
+        {
+          "src": "Yachayca allim",
+          "ref": "saber es bueno",
+          "pred": "yachayca allim",
+          "chrF": 1.4
+        },
+        {
+          "src": "nananmari",
+          "ref": "¡Qué dolor!",
+          "pred": "nananmari",
+          "chrF": 1.7
+        },
+        {
+          "src": "shay",
+          "ref": "¡Mira!, ¡vea!",
+          "pred": "shay",
+          "chrF": 2.4
+        }
+      ]
+    },
+    "es_kch": {
+      "mejores_hybrid": [
+        {
+          "src": "ceñirse con la faja",
+          "ref": "Chumpillina",
+          "pred": "chumpillina con  chumpi",
+          "chrF": 72.2
+        },
+        {
+          "src": "qué triste",
+          "ref": "kuyaylla",
+          "pred": "qué kuyaylla, llakilla",
+          "chrF": 69.0
+        },
+        {
+          "src": "El profesor Inti trabaja en la provincia de Tungurahua",
+          "ref": "Inti yachachikka Tungurahua markapimi llamkan",
+          "pred": " yachachik inti trabaja en  marka  tungurahua",
+          "chrF": 45.2
+        },
+        {
+          "src": "Pasto mil borregos",
+          "ref": "waranka llamata michini",
+          "pred": "lugar de pasto: michina waranka borregos",
+          "chrF": 40.0
+        },
+        {
+          "src": "Se han muerto los animales",
+          "ref": "Wiwakunami wañushka",
+          "pred": "se han wañushka  nimales",
+          "chrF": 38.4
+        }
+      ],
+      "peores_hybrid": [
+        {
+          "src": "¡qué frío!",
+          "ref": "Achachay",
+          "pred": "¡qué frío!",
+          "chrF": 0.0
+        },
+        {
+          "src": "baila",
+          "ref": "tushuy",
+          "pred": "baila",
+          "chrF": 0.0
+        },
+        {
+          "src": "me veo",
+          "ref": "rikurini",
+          "pred": "me veo",
+          "chrF": 0.0
+        },
+        {
+          "src": "¡Qué asco!",
+          "ref": "atatay",
+          "pred": "¡qué sco!",
+          "chrF": 0.0
+        },
+        {
+          "src": "¡Qué horror!",
+          "ref": "ninanta",
+          "pred": "¡qué horror!",
+          "chrF": 0.0
+        }
+      ]
+    }
+  }
+}

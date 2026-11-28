@@ -1,0 +1,50 @@
+17
+ix) Caudal lexical del diccionario
+El diccionario en su parte kichwa-castellano consta de aproximadamente 1.920 entradas.
+Las entradas de esta parte, por lo general, constan casi todas en la segunda sección
+castellano kichwa. En esta parte se han precisado algunos significados, por ejemplo:
+hachuntinhachu, millón; huñu, diez mil; ayñi, arma; kaway, mirar; napaykuy, saludar;
+napay, estar en celo; taptana, ábaco andino; yupana, contador andino; tullpuy, teñir; llim-
+piy, pintar con colores; ñawi, ojo; unancha, bandera, emblema; uya, cara, rostro… Se-
+ñalamos también que no todo sinónimo tiene su lugar en la entrada respectiva, toda vez
+que no se trata de un diccionario de sinónimos kichwas. 
+En cambio, la parte castellano-kichwa abarcaría más o menos 2.800 entradas.  Estas
+entradas no necesariamente se hallan todas en la parte primera (kichwa-castellano).
+Como muchos términos kichwas se hallan corrientemente ya en el habla castellana, así
+se registran en la entrada respectiva, ejemplo: inca, coya, quipo, carpa, cancha, canguil,
+chillca, chullpi, papa, quinoa… Otros vocablos se han kichuizado como: siwara, trigu,
+alvis, pircha, luway, kumun (cebada común, signo de pobreza de los kichwas), akichay,
+ransiw (<Francia), sawli (<sable). 
+También se observan muchos términos del castellano antiguo que han sido adoptados
+como propios y la mayoría (sin un conocimiento histórico de la lengua por supuesto) los
+asumen como kichwas: tayta, laya, harsia, amelga, milga, luway… 
+En lo que respecta al caudal mencionaremos que su número es superior a la parte
+kichwa-castellana. Por un lado, porque en varios casos, una entrada kichwa, dispone
+de tres o cuatro glosas castellanas (que demuestra el conocimiento más amplio del cas-
+tellano), por ejemplo, sumak: lindo, bonito, hermoso, bello; churay: poner, colocar, ubicar,
+posicionar, etc.Todo lo contrario ocurre con el manejo de los sinónimos kichwas, con di-
+ficultad se maneja uno o dos sinónimos por término, en el caso de haberlo. Por otro
+lado, durante el registro de la parte castellana-kichwa, muchos términos eran necesarios
+consignarlos por lo menos en esta sección; además, el hecho práctico señala que el
+kichwa hablante va desde la glosa castellana a la del kichwa shimi.
+Los términos qichwas presentes en las variedades del Perú y Bolivia y otros que perte-
+necen al kichwa antiguo, procedentes del corpus neologismos ALKI, son aproximada-
+mente 400 (de aproximadamente 3600 expresiones).
+x) Ciertos cuidados
+Señalamos que en el texto aparecen algunos términos con ciertos errores, estos, a veces
+son involuntarios; y otras, son provocados por la (supuesta) correción  de la computadora
+que tiene su propio sistema de términos. Por ejemplo:
+Se escribe /
+la computadora registra
+Atiy
+tai
+Hampi
+hampa
+Llakta
+llanta
+Churi
+churo
+Amawta
+amanta
+Hawalla
+Hawalli…

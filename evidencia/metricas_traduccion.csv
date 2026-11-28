@@ -1,0 +1,81 @@
+id,direccion,fuente,referencia,salida,capa_resolucion,metodo,score,acierto,chrf,bleu,latencia_ms,latencia_http_ms
+CAQ-001-KE,kch_es,PAKU allku,perro café,perro café,regla_determinista,caquiona_frase,0.85,1,100.0,100.0,0.1,72.01
+CAQ-001-EK,es_kch,perro café,PAKU allku,PAKU allku,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.66
+CAQ-002-KE,kch_es,kushillu,mono,mono,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.62
+CAQ-002-EK,es_kch,mono,kushillu,kushillu,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.79
+CAQ-003-KE,kch_es,Raymi,junio,junio,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.3
+CAQ-003-EK,es_kch,junio,Raymi,Raymi,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,42.39
+CAQ-004-KE,kch_es,chunka sukta,16,16,regla_determinista,caquiona_frase,0.85,1,100.0,100.0,0.0,42.92
+CAQ-004-EK,es_kch,16,chunka sukta,chunka sukta,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.61
+CAQ-005-KE,kch_es,PIMANTA,¿por quién?,¿por quién?,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.57
+CAQ-005-EK,es_kch,¿por quién?,PIMANTA,PIMANTA,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.96
+CAQ-006-KE,kch_es,lamama,madrastra,madrastra,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,42.39
+CAQ-006-EK,es_kch,madrastra,lamama,lamama,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.86
+CAQ-007-KE,kch_es,kusa,esposo,esposo,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.9
+CAQ-007-EK,es_kch,esposo,kusa,kusa,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.32
+CAQ-008-KE,kch_es,allimanta,despacio,despacio,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.98
+CAQ-008-EK,es_kch,despacio,allimanta,allimanta,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,42.78
+CAQ-009-KE,kch_es,chunka ishkay,12,12,regla_determinista,caquiona_frase,0.6,1,100.0,100.0,0.0,43.65
+CAQ-009-EK,es_kch,12,chunka ishkay,chunka ishkay,regla_determinista,caquiona,0.6,1,100.0,100.0,0.0,44.77
+CAQ-010-KE,kch_es,kuskunku,búho,búho,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.2
+CAQ-010-EK,es_kch,búho,kuskunku,kuskunku,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.41
+CAQ-011-KE,kch_es,kikinkuna kankichik,ustedes son / están,ustedes son / están,regla_determinista,caquiona_frase,0.85,1,100.0,100.0,0.0,43.31
+CAQ-011-EK,es_kch,ustedes son / están,kikinkuna kankichik,kikinkuna kankichik,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.34
+CAQ-012-KE,kch_es,Kankunapa,su (de ustedes),su (de ustedes),regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.22
+CAQ-012-EK,es_kch,su (de ustedes),Kankunapa,Kankunapa,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.69
+CAQ-013-KE,kch_es,uru,araña,araña,regla_determinista,caquiona,0.85,1,100.0,100.0,0.1,43.75
+CAQ-013-EK,es_kch,araña,uru,uru,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.61
+CAQ-014-KE,kch_es,ishpana-uku,baño,baño,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.97
+CAQ-014-EK,es_kch,baño,ishpana-uku,ishpana-uku,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.2
+CAQ-015-KE,kch_es,siwi,anillo,anillo,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.42
+CAQ-015-EK,es_kch,anillo,siwi,siwi,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.84
+CAQ-016-KE,kch_es,Wayru,octubre,octubre,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,41.79
+CAQ-016-EK,es_kch,octubre,Wayru,Wayru,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,42.62
+CAQ-017-KE,kch_es,Kuski,septiembre,septiembre,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,42.47
+CAQ-017-EK,es_kch,septiembre,Kuski,Kuski,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,42.52
+CAQ-018-KE,kch_es,chillik,saltamontes,saltamontes,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,42.31
+CAQ-018-EK,es_kch,saltamontes,chillik,chillik,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,45.28
+CAQ-019-KE,kch_es,panku,cuñada,cuñada,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.43
+CAQ-019-EK,es_kch,cuñada,panku,panku,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,42.68
+CAQ-020-KE,kch_es,achikmama,padrino,padrino,regla_determinista,caquiona,0.6,1,100.0,100.0,0.0,43.97
+CAQ-020-EK,es_kch,padrino,achikmama,achikmama,regla_determinista,caquiona,0.6,1,100.0,100.0,0.0,43.66
+CAQ-021-KE,kch_es,Ñakcha,peineta,peineta,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.78
+CAQ-021-EK,es_kch,peineta,Ñakcha,Ñakcha,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.56
+CAQ-022-KE,kch_es,sisa chakra,jardín,jardín,regla_determinista,caquiona_frase,0.85,1,100.0,100.0,0.0,43.59
+CAQ-022-EK,es_kch,jardín,sisa chakra,sisa chakra,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.87
+CAQ-023-KE,kch_es,SITWA,julio,julio,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.25
+CAQ-023-EK,es_kch,julio,SITWA,SITWA,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.65
+CAQ-024-KE,kch_es,pikunapash,cualquiera,cualquiera,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.94
+CAQ-024-EK,es_kch,cualquiera,pikunapash,pikunapash,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.24
+CAQ-025-KE,kch_es,shuyanki,me espera,me espera,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.5
+CAQ-025-EK,es_kch,me espera,shuyanki,shuyanki,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.66
+CAQ-026-KE,kch_es,shuk,1,1,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,42.25
+CAQ-026-EK,es_kch,1,shuk,shuk,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.24
+CAQ-027-KE,kch_es,kan,tú,tú,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.21
+CAQ-027-EK,es_kch,tú,kan,kan,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.24
+CAQ-028-KE,kch_es,PUKLLAYTA mUNAni,Me GUSTA JUGAR,Me GUSTA JUGAR,regla_determinista,caquiona_frase,0.85,1,100.0,100.0,0.0,43.93
+CAQ-028-EK,es_kch,Me GUSTA JUGAR,PUKLLAYTA mUNAni,PUKLLAYTA mUNAni,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.08
+CAQ-029-KE,kch_es,chumpi,faja,faja,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.19
+CAQ-029-EK,es_kch,faja,chumpi,chumpi,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.2
+CAQ-030-KE,kch_es,mashi,cuñado,cuñado,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.17
+CAQ-030-EK,es_kch,cuñado,mashi,mashi,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.34
+CAQ-031-KE,kch_es,Unancha,bandera,bandera,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,42.83
+CAQ-031-EK,es_kch,bandera,Unancha,Unancha,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.9
+CAQ-032-KE,kch_es,YANUNA UKU,cocina,cocina,regla_determinista,caquiona_frase,0.85,1,100.0,100.0,0.0,43.73
+CAQ-032-EK,es_kch,cocina,YANUNA UKU,YANUNA UKU,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.04
+CAQ-033-KE,kch_es,PIKUNAWAN,¿con quiénes?,¿con quiénes?,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.54
+CAQ-033-EK,es_kch,¿con quiénes?,PIKUNAWAN,PIKUNAWAN,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.17
+CAQ-034-KE,kch_es,KULLKA PUNCHA,jueves,jueves,regla_determinista,caquiona_frase,0.85,1,100.0,100.0,0.0,43.43
+CAQ-034-EK,es_kch,jueves,KULLKA PUNCHA,KULLKA PUNCHA,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.32
+CAQ-035-KE,kch_es,kanchis chunka,70,70,regla_determinista,caquiona_frase,0.85,1,100.0,100.0,0.0,43.31
+CAQ-035-EK,es_kch,70,kanchis chunka,kanchis chunka,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.32
+CAQ-036-KE,kch_es,kayta,"por aquí, por acá","por aquí, por acá",regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.7
+CAQ-036-EK,es_kch,"por aquí, por acá",kayta,kayta,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.56
+CAQ-037-KE,kch_es,Mashna wawata charinki,¿Cuántos hijos tiene?,¿Cuántos hijos tiene?,regla_determinista,caquiona_frase,0.85,1,100.0,100.0,0.0,44.53
+CAQ-037-EK,es_kch,¿Cuántos hijos tiene?,Mashna wawata charinki,Mashna wawata charinki,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,44.05
+CAQ-038-KE,kch_es,shitarina,botar,botar,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,42.4
+CAQ-038-EK,es_kch,botar,shitarina,shitarina,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.29
+CAQ-039-KE,kch_es,ari tiyanchu,sí hay,sí hay,regla_determinista,caquiona_frase,0.85,1,100.0,100.0,0.0,43.46
+CAQ-039-EK,es_kch,sí hay,ari tiyanchu,ari tiyanchu,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,43.89
+CAQ-040-KE,kch_es,hatun ushushi,nieta,nieta,regla_determinista,caquiona_frase,0.85,1,100.0,100.0,0.0,44.35
+CAQ-040-EK,es_kch,nieta,hatun ushushi,hatun ushushi,regla_determinista,caquiona,0.85,1,100.0,100.0,0.0,42.43

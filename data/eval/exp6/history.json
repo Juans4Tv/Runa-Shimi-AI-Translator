@@ -1,0 +1,27 @@
+[
+  {
+    "epoch": 0,
+    "loss": 8.9196,
+    "val_chrf": 10.34
+  },
+  {
+    "epoch": 1,
+    "loss": 7.0471,
+    "val_chrf": 11.73
+  },
+  {
+    "epoch": 2,
+    "loss": 6.0769,
+    "val_chrf": 11.36
+  },
+  {
+    "epoch": 3,
+    "loss": 5.4297,
+    "val_chrf": 11.51
+  },
+  {
+    "epoch": 4,
+    "loss": 5.0636,
+    "val_chrf": 10.89
+  }
+]

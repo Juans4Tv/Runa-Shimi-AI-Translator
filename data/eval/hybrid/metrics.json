@@ -1,0 +1,28 @@
+{
+  "resultados": {
+    "es_kch": {
+      "n": 320,
+      "exact_match_pct": 85.0,
+      "bleu": 85.52,
+      "chrf2": 89.63,
+      "methods": {
+        "diccionario_exacto": 320
+      }
+    },
+    "kch_es": {
+      "n": 307,
+      "exact_match_pct": 80.46,
+      "bleu": 80.49,
+      "chrf2": 86.67,
+      "methods": {
+        "par_inverso": 307
+      }
+    }
+  },
+  "diagnostico_morfologia": {
+    "n_palabras_flexionadas_muestreadas": 2000,
+    "raiz_conocida_pct": 81.75,
+    "lematizadas_a_headword_pct": 81.75
+  },
+  "nota": "Los datos de origen son kichwa_ecuador (referencia). compatible_caquiona siempre unknown salvo overlay caquiona."
+}
